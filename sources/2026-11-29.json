@@ -1,0 +1,2342 @@
+{
+ "generado": "2026-11-30T02:40:18.014Z",
+ "semana": {
+  "desde": "2026-11-23",
+  "hasta": "2026-11-29"
+ },
+ "nota": "Titulares recolectados por un lector RSS propio. Son candidatos: verificar leyendo la fuente antes de usarlos.",
+ "categorias": [
+  "IAM",
+  "Seguridad",
+  "DFIR",
+  "Forense",
+  "CSIRT",
+  "IA",
+  "Sector IT",
+  "Geopolítica",
+  "Defensa",
+  "Argentina"
+ ],
+ "items": [
+  {
+   "fecha": "2026-11-26T19:04:00.000Z",
+   "categoria": "IAM",
+   "fuente": "theregister.com",
+   "titulo": "Microsoft: Hackers in China, N Korea using ARTEX AI tool to break into global tech systems",
+   "resumen": "Chinese and North Korean state-sponsored hacking crews are among the growing number of groups known for using the ARTEX pentesting tool in attacks, Microsoft said this week. ARTEX is an open source, AI-powered penetration testing framework ",
+   "link": "https://www.theregister.com/security/2026/11/26/microsoft-hackers-in-china-n-korea-using-artex-ai-tool-to-break-into-global-tech-systems/5312433"
+  },
+  {
+   "fecha": "2026-11-26T17:15:27.000Z",
+   "categoria": "IAM",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "Fake paid expert interviews impersonate brands to steal Google logins",
+   "resumen": "An ongoing phishing campaign dubbed \"GoodGuys\" impersonates major brands, including Google, Nvidia, Accenture, and SpaceX, to steal corporate Google and Okta credentials using fake invitations to paid expert interviews and webinars. [...]",
+   "link": "https://www.bleepingcomputer.com/news/apple/fake-paid-expert-interviews-impersonate-brands-to-steal-google-logins/"
+  },
+  {
+   "fecha": "2026-11-26T13:22:00.000Z",
+   "categoria": "IAM",
+   "fuente": "theregister.com",
+   "titulo": "Company was religious about backups but sinned by leaving them exposed",
+   "resumen": "Welcome, once again, to PWNED, where we’re thankful every time someone leaves a password sticky note on a monitor or fails to delete a terminated employee’s admin account. But neither of those common occurrences is what we’ll be talking abo",
+   "link": "https://www.theregister.com/security/2026/11/26/company-was-religious-about-backups-but-sinned-by-leaving-them-exposed/5312234"
+  },
+  {
+   "fecha": "2026-11-26T11:02:00.000Z",
+   "categoria": "IAM",
+   "fuente": "theregister.com",
+   "titulo": "Hackers help themselves to 1Password's source code and customer data",
+   "resumen": "1Password is reassuring customers that their vaults remain secure after an attacker breached its systems and stole account information and private source code. The Canadian security biz disclosed this week that an attacker had compromised a",
+   "link": "https://www.theregister.com/security/2026/11/26/hackers-help-themselves-to-1passwords-source-code-and-customer-data/5312317"
+  },
+  {
+   "fecha": "2026-11-25T19:40:17.000Z",
+   "categoria": "IAM",
+   "fuente": "theregister.com",
+   "titulo": "The security of US water systems is even leakier than we thought",
+   "resumen": "American water systems are even less secure than we thought, according to a study of 236 technology vendors that provide gear to US drinking water, wastewater, and industrial water systems. The federal government has issued 4,014 security a",
+   "link": "https://www.theregister.com/security/2026/11/25/the-security-of-us-water-systems-is-even-leakier-than-we-thought/5312243"
+  },
+  {
+   "fecha": "2026-11-25T18:09:06.000Z",
+   "categoria": "IAM",
+   "fuente": "microsoft.com",
+   "titulo": "What defenders need to know about ARTEX, the agentic AI framework threat actors abuse",
+   "resumen": "In this article ARTEX: Publicly available AI-powered offensive security framework AI agent architecture Capabilities Identifying ARTEX network activity Identifying ARTEX system activity Mitigation and protection guidance Microsoft Defender ",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+  },
+  {
+   "fecha": "2026-11-25T17:01:00.000Z",
+   "categoria": "IAM",
+   "fuente": "theregister.com",
+   "titulo": "Microsoft's NTLM security changes trip up third-party logins",
+   "resumen": "Microsoft's November security updates can break authentication in some third-party applications and devices following changes to NTLM message signing. Affected systems include authentication proxy servers, single sign-on (SSO) products, and",
+   "link": "https://www.theregister.com/security/2026/11/25/microsofts-ntlm-security-changes-trip-up-third-party-logins/5312085"
+  },
+  {
+   "fecha": "2026-11-24T20:21:20.000Z",
+   "categoria": "IAM",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "New Inception extortion gang launches large-scale vishing campaign",
+   "resumen": "A newly formed data extortion group named 'Inception' has been linked to a large-scale campaign that targets single sign-on (SSO) credentials of multiple global brands and firms. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/new-inception-extortion-gang-launches-large-scale-vishing-campaign/"
+  },
+  {
+   "fecha": "2026-11-24T20:15:36.000Z",
+   "categoria": "IAM",
+   "fuente": "theregister.com",
+   "titulo": "'We are not ShinyHunters,' says criminal hacking crew that looks and acts just like ShinyHunters",
+   "resumen": "Inception, a new data theft and extortion gang that security researchers have theorized is a rebrand of the ShinyHunters group, “reject[s] this attribution” and claims it has no affiliation with any prior cybercrime enterprise. In a lengthy",
+   "link": "https://www.theregister.com/security/2026/11/24/we-are-not-shinyhunters-says-criminal-hacking-crew-that-looks-and-acts-just-like-shinyhunters/5311978"
+  },
+  {
+   "fecha": "2026-11-24T13:28:21.000Z",
+   "categoria": "IAM",
+   "fuente": "thehackernews.com",
+   "titulo": "Okta Links ShinyHunters-Associated Vishing Group to New INCEPTION Data Leak Site",
+   "resumen": "A threat cluster previously assessed to be affiliated with the ShinyHunters extortion crew may have rebranded and continued operations under a new name called INCEPTION, according to Okta's Threat Intelligence team. The cluster, dubbed O-UN",
+   "link": "https://thehackernews.com/2026/11/okta-links-shinyhunters-associated.html"
+  },
+  {
+   "fecha": "2026-11-24T13:00:54.000Z",
+   "categoria": "IAM",
+   "fuente": "aboutdfir.com",
+   "titulo": "InfoSec News Nuggets – 11/24/2026",
+   "resumen": "Peninsula Energy Halts Trading After Cyber Incident Hits US Uranium Mine Australian uranium producer Peninsula Energy requested a trading halt on the ASX after a cybersecurity incident on Friday night hit its Lance Project in Wyoming. The c",
+   "link": "https://aboutdfir.com/infosec-news-nuggets-11-24-2026/"
+  },
+  {
+   "fecha": "2026-11-24T08:37:00.000Z",
+   "categoria": "IAM",
+   "fuente": "theregister.com",
+   "titulo": "Education software supplier's legacy login system left 355,000 school email addresses exposed",
+   "resumen": "More than 355,000 school staff and pupil email addresses ended up in the hands of hackers who broke into UK education software supplier Bromcom in September. The breach was added to Have I Been Pwned on Monday, revealing that 355,051 unique",
+   "link": "https://www.theregister.com/cyber-crime/2026/11/24/education-software-suppliers-legacy-login-system-left-355000-school-email-addresses-exposed/5311622"
+  },
+  {
+   "fecha": "2026-11-23T21:52:23.000Z",
+   "categoria": "IAM",
+   "fuente": "theregister.com",
+   "titulo": "Inception - possibly a ShinyHunters reboot - claims seven victims in a week",
+   "resumen": "Don't mind the recent arrests. The ShinyHunters extortion gang may still be operating, just under the new name of Inception, according to Okta's threat intelligence group. ShinyHunters is the brash cybercriminal group that, most recently, b",
+   "link": "https://www.theregister.com/security/2026/11/23/inception-possibly-a-shinyhunters-reboot-claims-seven-victims-in-a-week/5311768"
+  },
+  {
+   "fecha": "2026-11-23T12:41:24.000Z",
+   "categoria": "IAM",
+   "fuente": "aboutdfir.com",
+   "titulo": "InfoSec News Nuggets – 11/23/2026",
+   "resumen": "CrowdStrike agrees to buy Zscaler for $43.9bn in an all-stock deal CrowdStrike has agreed to acquire Zscaler in an all-stock transaction valuing the network security company at roughly $43.9 billion, with Zscaler shareholders receiving 1.13",
+   "link": "https://aboutdfir.com/infosec-news-nuggets-11-23-2026/"
+  },
+  {
+   "fecha": "2026-11-23T04:39:19.000Z",
+   "categoria": "IAM",
+   "fuente": "theregister.com",
+   "titulo": "Google claims last week’s critical VMware bug was under attack in September",
+   "resumen": "Google’s Mandiant unit has claimed that the critical flaw VMware last week revealed in its vCenter product was under attack by a China-linked threat actor which knew of the bug in July and exploited it in September. VMware revealed several ",
+   "link": "https://www.theregister.com/virtualization/2026/11/23/google-claims-last-weeks-critical-vmware-bug-was-under-attack-in-september/5311547"
+  },
+  {
+   "fecha": "2026-11-30T02:00:03.000Z",
+   "categoria": "Seguridad",
+   "fuente": "isc.sans.edu",
+   "titulo": "ISC Stormcast For Monday, November 30th, 2026 https://isc.sans.edu/podcastdetail/10196, (Mon, Nov 30th)",
+   "resumen": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
+   "link": "https://isc.sans.edu/diary/rss/33558"
+  },
+  {
+   "fecha": "2026-11-29T21:02:10.000Z",
+   "categoria": "Seguridad",
+   "fuente": "isc.sans.edu",
+   "titulo": "Backdoored PHP Obfuscator, (Sun, Nov 29th)",
+   "resumen": "There are many reasons why someone would obfuscate backdoors. Few of them are \"good\". Many websites offer easy-to-use web-based tools to obfuscate PHP code. One of our readers, Patrick Scholing from DNSBunker.org , spotted an interesting on",
+   "link": "https://isc.sans.edu/diary/rss/33556"
+  },
+  {
+   "fecha": "2026-11-29T15:16:42.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "New Balance Japan suffers breach exposing 3.7 million customer records",
+   "resumen": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/"
+  },
+  {
+   "fecha": "2026-11-29T14:20:29.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "Webz.io launches self-service dark web APIs with free monthly credits",
+   "resumen": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly cred",
+   "link": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/"
+  },
+  {
+   "fecha": "2026-11-29T09:24:12.000Z",
+   "categoria": "Seguridad",
+   "fuente": "isc.sans.edu",
+   "titulo": "Holiday Hack Challenge 2026 is Now Open, (Sun, Nov 29th)",
+   "resumen": "The \"SANS 2026 Holiday Hack Challenge™: The Pyramid on the Ice\" is now open and can be found here . Didier Stevens Senior handler blog.DidierStevens.com (c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Nonco",
+   "link": "https://isc.sans.edu/diary/rss/33544"
+  },
+  {
+   "fecha": "2026-11-29T09:23:32.000Z",
+   "categoria": "Seguridad",
+   "fuente": "isc.sans.edu",
+   "titulo": "&#x26;#xa;YARA-X 1.24.0 &#x26; YARA-X 1.25.0 Release, (Sun, Nov 29th)",
+   "resumen": "YARA-X's 1.24.0 release brings 8 improvements and 15 bugfixes. YARA-X's 1.25.0 release brings 4 improvements and 14 bugfixes. Didier Stevens Senior handler blog.DidierStevens.com (c) SANS Internet Storm Center. https://isc.sans.edu Creative",
+   "link": "https://isc.sans.edu/diary/rss/33542"
+  },
+  {
+   "fecha": "2026-11-29T09:21:14.000Z",
+   "categoria": "Seguridad",
+   "fuente": "isc.sans.edu",
+   "titulo": "Wireshark 4.6.10 Released, (Sun, Nov 29th)",
+   "resumen": "Wireshark release 4.6.10 fixes 39 vulnerabilities and 14 bugs. Didier Stevens Senior handler blog.DidierStevens.com (c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
+   "link": "https://isc.sans.edu/diary/rss/33540"
+  },
+  {
+   "fecha": "2026-11-28T17:45:59.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "College Board confirms data breach after unauthorized password changes",
+   "resumen": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application syste",
+   "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/"
+  },
+  {
+   "fecha": "2026-11-28T15:32:49.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+   "resumen": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/"
+  },
+  {
+   "fecha": "2026-11-28T08:08:11.000Z",
+   "categoria": "Seguridad",
+   "fuente": "thehackernews.com",
+   "titulo": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
+   "resumen": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts. \"A cyber attack targeting pCloud Pass occurred, which was promptly co",
+   "link": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html"
+  },
+  {
+   "fecha": "2026-11-27T19:26:04.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "pCloud confirms password manager hack after suspicious login alerts",
+   "resumen": "The pCloud Pass password manager suffered a cyberattack, with users reporting that unknown devices had connected to their accounts even with two-factor authentication (2FA) enabled. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/"
+  },
+  {
+   "fecha": "2026-11-27T18:57:42.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "New Boston Scientific data breach exposes personal, medical info",
+   "resumen": "Medical technology company Boston Scientific is sending data breach notices to individuals affected by a cyberattack on the firm. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/"
+  },
+  {
+   "fecha": "2026-11-27T17:06:13.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "Unpatched Cacti zero-day with public PoC gives remote code execution",
+   "resumen": "A zero-day vulnerability in the Cacti network monitoring platform has been publicly disclosed, along with a proof-of-concept exploit that lets unauthenticated attackers execute commands on vulnerable servers. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/"
+  },
+  {
+   "fecha": "2026-11-27T16:36:11.000Z",
+   "categoria": "Seguridad",
+   "fuente": "thehackernews.com",
+   "titulo": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
+   "resumen": "A Vietnam-sponsored hacking group has been attributed to attacks targeting Southeast Asian military, government, and legislative organizations with an aim to gather intelligence on South China Sea defense and military agreements. The previo",
+   "link": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html"
+  },
+  {
+   "fecha": "2026-11-27T15:09:40.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "US Air Force cloud platform reportedly hacked in latest federal breach",
+   "resumen": "Hackers have reportedly breached the US Air Force's Cloud One computing platform, adding to a recent wave of cyberattacks affecting US government agencies, including the FBI, CIA, and Treasury Department. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/"
+  },
+  {
+   "fecha": "2026-11-27T15:00:10.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs",
+   "resumen": "Forgotten virtual machines, unpatched servers, and excessive access permissions can create security blind spots across IT infrastructure. ISPsystem explains how centralized infrastructure management, access controls, and resource lifecycle ",
+   "link": "https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/"
+  },
+  {
+   "fecha": "2026-11-27T14:22:06.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "Malwarebytes Antivirus: Get 50% off during Black Friday 2026",
+   "resumen": "Malwarebytes' 2026 Black Friday and Cyber Monday sale is now live, offering 50% off security subscriptions for individuals, families, and small businesses, including its antivirus software, VPN, identity theft protection, and personal data ",
+   "link": "https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/"
+  },
+  {
+   "fecha": "2026-11-27T12:00:00.000Z",
+   "categoria": "Seguridad",
+   "fuente": "cisa.gov",
+   "titulo": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+   "resumen": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-120705 OSGeo GeoServer XML Injection Vulnerability CVE-2026-129243 OSGeo GeoServer Incorrect ",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+  },
+  {
+   "fecha": "2026-11-27T11:49:34.000Z",
+   "categoria": "Seguridad",
+   "fuente": "thehackernews.com",
+   "titulo": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
+   "resumen": "Cybersecurity researchers have disclosed details of a cyber attack in which a threat actor leveraged a Microsoft Store application to deliver a remote access trojan (RAT) called Vinci RAT. The intrusion, according to eSentire, begins with a",
+   "link": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html"
+  },
+  {
+   "fecha": "2026-11-26T21:06:22.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "OpenAI warns GPT-6.2 Astra will hit usage limits 40% faster because it fixed a bug",
+   "resumen": "OpenAI confirmed that it fixed a 'bug' that incorrectly discounted GPT-6.2 usage, which means you'll now hit GPT usage limits 40% faster than before. [...]",
+   "link": "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-warns-gpt-62-astra-will-hit-usage-limits-40-percent-faster-because-it-fixed-a-bug/"
+  },
+  {
+   "fecha": "2026-11-26T19:39:57.000Z",
+   "categoria": "Seguridad",
+   "fuente": "thehackernews.com",
+   "titulo": "ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories",
+   "resumen": "A website can look perfectly fine to the person running it. Log out, visit the same page, and things might look different. Something similar is happening with browser extensions, where even the way you find and install one can change what i",
+   "link": "https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html"
+  },
+  {
+   "fecha": "2026-11-26T17:58:42.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "NordVPN Black Friday Deal: Get 78% off VPN plans in 2026",
+   "resumen": "NordVPN's 2026 Black Friday and Cyber Monday deal is now live, offering savings of up to 78% on VPN subscriptions, plus three extra months of protection. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/nordvpn-black-friday-deal-get-78-percent-off-vpn-plans-in-2026/"
+  },
+  {
+   "fecha": "2026-11-26T15:23:28.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "Remus malware steals Gmail messages via fake Google Sheets extension",
+   "resumen": "The Remus infostealer is stealing Gmail messages through a stealthy malicious Chrome extension, a capability the malware operators marketed as a zero-day exploit in Google's email service. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/remus-malware-steals-gmail-messages-via-fake-google-sheets-extension/"
+  },
+  {
+   "fecha": "2026-11-26T15:13:41.000Z",
+   "categoria": "Seguridad",
+   "fuente": "thehackernews.com",
+   "titulo": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware",
+   "resumen": "The threat actors behind the PolinRider campaign have been observed planting a Python loader in GitHub repositories, as evidence emerges that the activity may have started as far back as February 2025. \"The loader hides in a small utils pac",
+   "link": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html"
+  },
+  {
+   "fecha": "2026-11-26T11:50:17.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "SYS010 malware abuses browser management to spy on Gmail, Outlook",
+   "resumen": "A new version of the SYS01 infostealer malware delivered through Meta ads is enrolling browsers into enterprise-style management to force the installation of an extension that steals sensitive data, including Gmail and Outlook emails. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/sys010-malware-abuses-browser-management-to-spy-on-gmail-outlook/"
+  },
+  {
+   "fecha": "2026-11-26T10:57:55.000Z",
+   "categoria": "Seguridad",
+   "fuente": "thehackernews.com",
+   "titulo": "Most Wanted: The Phishing Kits and Techniques Getting Past Security Controls",
+   "resumen": "Every phishing attack has to get past email security, web filtering, and safe browsing before it reaches an employee. Some kits manage that far more often than others, and those are the kits that security teams need to know about. At Push S",
+   "link": "https://thehackernews.com/2026/11/most-wanted-phishing-kits-and.html"
+  },
+  {
+   "fecha": "2026-11-26T07:02:34.000Z",
+   "categoria": "Seguridad",
+   "fuente": "thehackernews.com",
+   "titulo": "Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation",
+   "resumen": "Drupal has warned of a new \"highly critical\" security flaw impacting Drupal core that it said has been exploited in the wild. The vulnerability, tracked as CVE-2026-136716 (CVSS score: N/A), has been described as a case of improper checking",
+   "link": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html"
+  },
+  {
+   "fecha": "2026-11-26T06:44:46.000Z",
+   "categoria": "Seguridad",
+   "fuente": "thehackernews.com",
+   "titulo": "Hackers Exploit 10 Vulnerabilities Across Mitel, Juniper, Vates, and Danfoss Products",
+   "resumen": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added 10 security flaws to its Known Exploited Vulnerabilities (KEV) catalog, including five vulnerabilities impacting Mitel MiCollab that were disclosed last wee",
+   "link": "https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html"
+  },
+  {
+   "fecha": "2026-11-25T22:05:09.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "Palo Alto Networks warns of Fragnesia flaw exploited in PAN-OS attacks",
+   "resumen": "Threat actors are chaining exploits for the PHP2Shell and Fragnesia vulnerabilities to target Palo Alto Networks devices with management interfaces exposed to the internet. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/palo-alto-networks-warns-of-fragnesia-flaw-exploited-in-pan-os-attacks/"
+  },
+  {
+   "fecha": "2026-11-25T21:33:33.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "1Password customer data stolen after employee GitHub account breach",
+   "resumen": "1Password has disclosed a data breach after a an employee's corporate GitHub account was hacked and used to deploy malicious code to the company's backend services to steal customer data. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/1password-customer-data-stolen-after-employee-github-account-breach/"
+  },
+  {
+   "fecha": "2026-11-25T19:39:31.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "Italy and Switzerland warn of autonomous AI-driven cyberattacks",
+   "resumen": "Swiss and Italian cybersecurity agencies are warning about automated cyberattacks powered by AI agents targeting organizations in the critical infrastructure sector. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/italy-and-switzerland-warn-of-autonomous-ai-driven-cyberattacks/"
+  },
+  {
+   "fecha": "2026-11-25T16:13:40.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "CISA warns of critical unpatched flaw in Danfoss refrigeration controllers",
+   "resumen": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning about a critical vulnerability in Danfoss AK-SM 8xxA Series controllers used by food retailers to manage commercial refrigeration, HVAC, and lighting systems. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-unpatched-flaw-in-danfoss-refrigeration-controllers/"
+  },
+  {
+   "fecha": "2026-11-25T15:00:10.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "More Pentests Without More Pentesters: Where AI Safely Helps",
+   "resumen": "Penetration testers spend a significant portion of their engagements on documentation, reporting, and other tasks outside of testing. PentestPad explains how AI can reduce this workload, help teams handle more engagements, and keep sensitiv",
+   "link": "https://www.bleepingcomputer.com/news/security/more-pentests-without-more-pentesters-where-ai-safely-helps/"
+  },
+  {
+   "fecha": "2026-11-25T15:00:00.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "InfraTrust warns of exploited supply chain flaws in network appliances",
+   "resumen": "Eclypsium's November InfraTrust report warns that most infrastructure security advisories addressing exploited vulnerabilities over the past month involve flaws in third-party software bundled into products rather than code developed by the",
+   "link": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-supply-chain-flaws-in-network-appliances/"
+  },
+  {
+   "fecha": "2026-11-25T12:48:54.000Z",
+   "categoria": "Seguridad",
+   "fuente": "thehackernews.com",
+   "titulo": "Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains",
+   "resumen": "Threat actors are actively exploiting two newly patched security flaws in GeoServer, according to watchTowr. The vulnerabilities in question are CVE-2026-120705 and CVE-2026-129243, details of which are below - CVE-2026-120705 (CVSS score: ",
+   "link": "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html"
+  },
+  {
+   "fecha": "2026-11-25T12:30:08.000Z",
+   "categoria": "Seguridad",
+   "fuente": "thehackernews.com",
+   "titulo": "U.S. Treasury's Financial Crimes Agency Takes Some Systems Offline After Cyber Intrusion",
+   "resumen": "The U.S. Treasury Department's Financial Crimes Enforcement Network (FinCEN) has been hit by a cybersecurity incident that resulted in \"unauthorized access to a limited subset of its systems,\" the bureau said on Tuesday. As a precaution, it",
+   "link": "https://thehackernews.com/2026/11/us-treasurys-fincen-takes-some-systems.html"
+  },
+  {
+   "fecha": "2026-11-25T12:00:00.000Z",
+   "categoria": "Seguridad",
+   "fuente": "cisa.gov",
+   "titulo": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+   "resumen": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2023-25914 Danfoss AK-SM 800A Series Path Traversal Vulnerability CVE-2023-25915 Danfoss AK-SM 800A S",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog"
+  },
+  {
+   "fecha": "2026-11-24T21:37:30.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "Rackspace shuts down Spot cloud platform after security breach",
+   "resumen": "Rackspace is shutting down its Rackspace Spot cloud platform after a security breach allowed hackers to access customer Kubernetes clusters and secrets, giving customers until December 8 to migrate their services and download their data. [.",
+   "link": "https://www.bleepingcomputer.com/news/security/rackspace-shuts-down-spot-cloud-platform-after-security-breach/"
+  },
+  {
+   "fecha": "2026-11-24T18:59:52.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "Turnitin discloses cyberattack affecting customer-facing systems",
+   "resumen": "Turnitin disclosed via a statement from its CEO, Chris Caren, that it recently detected unauthorized activity involving certain customer-facing systems. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/turnitin-discloses-cyberattack-affecting-customer-facing-systems/"
+  },
+  {
+   "fecha": "2026-11-24T17:49:05.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "Radware discloses breach exposing customer cloud access keys",
+   "resumen": "Cybersecurity company Radware says attackers gained access to some of its customers' account details and cloud access keys through an unsecured internal Cloud WAF (Web Application Firewall) management API that was left exposed online. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/radware-discloses-breach-exposing-customer-cloud-access-keys/"
+  },
+  {
+   "fecha": "2026-11-24T16:54:07.000Z",
+   "categoria": "Seguridad",
+   "fuente": "thehackernews.com",
+   "titulo": "Iran-Aligned Volant Manticore Uses IPFS-Based KuboShell Backdoor in Espionage Campaigns",
+   "resumen": "A previously undocumented Iran-aligned cyber espionage group called Volant Manticore has targeted telecommunications companies, airlines, and critical infrastructure in Cyprus. Central to the group's operations is a backdoor called KuboShel",
+   "link": "https://thehackernews.com/2026/11/iran-aligned-volant-manticore-uses-ipfs.html"
+  },
+  {
+   "fecha": "2026-11-24T16:30:19.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "ShinyHunters claims to return after FBI arrests, uses old PGP keys as proof",
+   "resumen": "The ShinyHunters extortion gang claims to have returned in posts on a new data leak site after a series of arrests over the past two months targeting alleged members. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/shinyhunters-resurfaces-after-fbi-arrests-uses-old-pgp-keys-as-proof/"
+  },
+  {
+   "fecha": "2026-11-24T16:22:44.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "European Commission confirms data theft in EU Academy breach",
+   "resumen": "The European Commission, the European Union's main executive body, has confirmed that attackers breached its EU Academy online learning hub and stole the personal data of an undisclosed number of users. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/european-commission-confirms-data-theft-in-eu-academy-breach/"
+  },
+  {
+   "fecha": "2026-11-24T16:15:23.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "Hackers compromise Check Point Servers in 22 organizations",
+   "resumen": "Threat actors have exploited multiple vulnerabilities to compromise two dozen Check Point Security management servers in an ongoing campaign targeting 22 organizations. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-compromise-check-point-servers-in-22-organizations/"
+  },
+  {
+   "fecha": "2026-11-24T15:10:10.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "Police disrupt 57 illegal streaming services with 7.3 million visits",
+   "resumen": "Law enforcement authorities from 11 countries have disrupted 57 illegal streaming services that operated hundreds of websites and drew over 7.3 million visits each year. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/police-disrupt-57-illegal-streaming-services-with-73-million-visits/"
+  },
+  {
+   "fecha": "2026-11-24T15:01:11.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "From Vulnerability Noise to Resilience: Rethinking Security in the AI Era",
+   "resumen": "AI-driven development is adding complexity to software supply chains, leaving security teams overwhelmed by vulnerabilities that may pose little actual risk. RapidFort explains how runtime visibility, container hardening, and automated reme",
+   "link": "https://www.bleepingcomputer.com/news/security/from-vulnerability-noise-to-resilience-rethinking-security-in-the-ai-era/"
+  },
+  {
+   "fecha": "2026-11-23T20:54:51.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "South Korea’s power giant KEPCO confirms data breach impacting 1.5 million",
+   "resumen": "A threat actor breached the internal network of Korea Electric Power Corporation (KEPCO) and accessed two systems containing customer, employee, and contractor data. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/south-koreas-power-giant-kepco-confirms-data-breach-impacting-15-million/"
+  },
+  {
+   "fecha": "2026-11-23T20:00:20.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "OpenRouter drops AI providers over leaked prompts and secrets",
+   "resumen": "OpenRouter removed three AI providers from its platform after discovering that they had violated their stated data-handling policies and exposed sensitive data. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/openrouter-drops-ai-providers-over-leaked-prompts-and-secrets/"
+  },
+  {
+   "fecha": "2026-11-23T19:42:20.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "Microsoft Azure flaw exploited to steal customers' API credentials",
+   "resumen": "Microsoft is warning customers that a security vulnerability in Azure API Management (APIM) Classic tiers was exploited to steal stored API credentials, with Norwegian authorities linking the flaw to cyberattacks against energy companies. [",
+   "link": "https://www.bleepingcomputer.com/news/security/microsoft-azure-flaw-exploited-to-steal-customers-api-credentials/"
+  },
+  {
+   "fecha": "2026-11-23T18:38:40.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "Spanish LaLiga confirms hackers stole soccer fans’ personal data",
+   "resumen": "LaLiga, Spain's top men's football league, disclosed a data breach that exposed personal information belonging to users of its services and those of some affiliated clubs. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/spanish-laliga-confirms-hackers-stole-soccer-fans-personal-data/"
+  },
+  {
+   "fecha": "2026-11-23T17:45:15.000Z",
+   "categoria": "Seguridad",
+   "fuente": "thehackernews.com",
+   "titulo": "Webworm Suspected of Modifying SoftEther VPN to Evade Detection and Hide Remote Access",
+   "resumen": "The China-aligned threat actor known as Webworm is suspected to be using a custom version of the open-source SoftEther VPN Bridge tool in an attempt to remove recognizable detection fingerprints, while disguising it as network-monitoring so",
+   "link": "https://thehackernews.com/2026/11/webworm-suspected-of-modifying.html"
+  },
+  {
+   "fecha": "2026-11-23T16:50:01.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "GlobeTopper loses $2.5 million after hackers steal $70k in gift cards",
+   "resumen": "A cyberattack disrupted operations at B2B top-up solutions provider GlobeTopper, causing an estimated $2.5 million in lost revenue, while the attacker redeemed digital gift cards worth $70,000. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/globetopper-loses-25-million-after-hackers-steal-70k-in-gift-cards/"
+  },
+  {
+   "fecha": "2026-11-23T15:10:48.000Z",
+   "categoria": "Seguridad",
+   "fuente": "thehackernews.com",
+   "titulo": "⚡ Weekly Recap: VMware 0-Day, Java4Shell, NGINX2Root, Ruby2Shell, and a Whole Lot of Shell Trouble",
+   "resumen": "A stolen key. A trusted message. A routine update. None of these looks like the start of a major security problem. That's partly why they work. Attackers don't always need to break down a door. Sometimes they just use one that's already ope",
+   "link": "https://thehackernews.com/2026/11/weekly-recap-vmware-0-day-java4shell.html"
+  },
+  {
+   "fecha": "2026-11-23T15:00:10.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "AI Agents Are Creating a Shared Responsibility Gap",
+   "resumen": "AI agents operate across multiple platforms, creating security gaps when no single vendor can see or control their actions. Token Security examines the shared responsibility problem and explains how organizations can better manage agent ide",
+   "link": "https://www.bleepingcomputer.com/news/security/ai-agents-are-creating-a-shared-responsibility-gap/"
+  },
+  {
+   "fecha": "2026-11-23T13:28:45.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "Microsoft testing fix for Windows 11 Bluetooth audio quality drops",
+   "resumen": "Microsoft is working to fix a long-standing Windows issue that has been causing significant audio quality drops for Bluetooth headphone users. [...]",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-testing-fix-for-windows-11-bluetooth-audio-quality-drops/"
+  },
+  {
+   "fecha": "2026-11-25T15:00:09.000Z",
+   "categoria": "DFIR",
+   "fuente": "unit42.paloaltonetworks.com",
+   "titulo": "The AI Threat Horizon: Why Speed, Edge AI and Baselines Are Our Best Defense",
+   "resumen": "Unit 42 examines the evolution of AI-driven cyberattacks and outlines proactive defense strategies for security teams. The post The AI Threat Horizon: Why Speed, Edge AI and Baselines Are Our Best Defense appeared first on Unit 42 .",
+   "link": "https://unit42.paloaltonetworks.com/ai-threat-horizon/"
+  },
+  {
+   "fecha": "2026-11-25T08:00:00.000Z",
+   "categoria": "DFIR",
+   "fuente": "huntress.com",
+   "titulo": "Three Attacks, Zero Exploits in Microsoft 365",
+   "resumen": "Learn how three real-world attacks turn ordinary user actions into full Microsoft 365 compromise, and what to fix before they land in your inbox.",
+   "link": "https://www.huntress.com/blog/three-attacks-zero-exploits-microsoft-365"
+  },
+  {
+   "fecha": "2026-11-24T23:00:14.000Z",
+   "categoria": "DFIR",
+   "fuente": "unit42.paloaltonetworks.com",
+   "titulo": "NGINX HTTP/2 Use-After-Free: CVE-2026-123633",
+   "resumen": "Technical analysis of CVE-2026-123633, an NGINX HTTP/2 use-after-free flaw, with details on affected versions, sanitizer tests, and patch guidance. The post NGINX HTTP/2 Use-After-Free: CVE-2026-123633 appeared first on Unit 42 .",
+   "link": "https://unit42.paloaltonetworks.com/cve-2026-123633-nginx-http2-vulnerability/"
+  },
+  {
+   "fecha": "2026-11-24T15:00:19.000Z",
+   "categoria": "DFIR",
+   "fuente": "unit42.paloaltonetworks.com",
+   "titulo": "Recent Trends and Tactics of Agentic AI Attacks",
+   "resumen": "We tracked campaigns where attackers deployed autonomous AI agents to automate multi-platform intrusions, using standard tools while leaving distinct operational traces. The post Recent Trends and Tactics of Agentic AI Attacks appeared firs",
+   "link": "https://unit42.paloaltonetworks.com/autonomous-ai-agent-threat-campaigns/"
+  },
+  {
+   "fecha": "2026-11-23T15:00:00.000Z",
+   "categoria": "DFIR",
+   "fuente": "huntress.com",
+   "titulo": "Huntress EU Data Hosting: What Phase 1 Means",
+   "resumen": "Huntress has kicked off EU data hosting. See what’s stored in Frankfurt in Phase 1, what stays in the US, and what’s planned for Phase 2.",
+   "link": "https://www.huntress.com/blog/eu-data-hosting"
+  },
+  {
+   "fecha": "2026-11-23T14:00:00.000Z",
+   "categoria": "DFIR",
+   "fuente": "huntress.com",
+   "titulo": "A Buffet of ClickFix: Lures, Infrastructure & Payloads",
+   "resumen": "Tradecraft Tuesday recap: convincing ClickFix lures, the infrastructure behind fake verification pages, varied payloads, and how to stop the paste.",
+   "link": "https://www.huntress.com/blog/tradecraft-tuesday-clickfix-lures-and-infrastructure"
+  },
+  {
+   "fecha": "2026-11-23T08:00:00.000Z",
+   "categoria": "DFIR",
+   "fuente": "huntress.com",
+   "titulo": "Why Resilience Has to Come First",
+   "resumen": "Recent outages at Microsoft, the FAA and major banks show why recovery planning matters more than blame. Learn how to define downtime, test alternatives and keep the business running.",
+   "link": "https://www.huntress.com/blog/why-resilience-has-to-come-first"
+  },
+  {
+   "fecha": "2026-11-29T11:32:10.000Z",
+   "categoria": "Forense",
+   "fuente": "thisweekin4n6.com",
+   "titulo": "Week 48 – 2026",
+   "resumen": "If your organisation is interested in sponsoring an upcoming post then reach out via the contact form! No sponsor this week",
+   "link": "https://thisweekin4n6.com/2026/11/29/week-48-2026/"
+  },
+  {
+   "fecha": "2026-11-27T10:45:41.000Z",
+   "categoria": "Forense",
+   "fuente": "forensicfocus.com",
+   "titulo": "Forensic Focus Digest, 27 Nov 2026",
+   "resumen": "Discover what’s new on Forensic Focus: meet Andrew O’Malley, developer of Veilio, learn about Dr Fazeelat Duran’s new study on investigator well-being, find out how Techno West 2026 brought the digital investigations community together, and",
+   "link": "https://www.forensicfocus.com/news/forensic-focus-digest-27-nov-2026/"
+  },
+  {
+   "fecha": "2026-11-26T13:51:58.000Z",
+   "categoria": "Forense",
+   "fuente": "forensicfocus.com",
+   "titulo": "Finding Victims Faster: Semantics 21 on the Hidden Clues in Digital Media",
+   "resumen": "Tom Oldroyd of Semantics 21 joins the Forensic Focus Podcast to discuss how digital forensic investigators can uncover geolocation clues, detect AI-generated content and verify the authenticity of images, videos and PDFs.",
+   "link": "https://www.forensicfocus.com/podcast/finding-victims-faster-semantics-21-on-the-hidden-clues-in-digital-media/"
+  },
+  {
+   "fecha": "2026-11-26T12:31:26.000Z",
+   "categoria": "Forense",
+   "fuente": "forensicfocus.com",
+   "titulo": "Automating Forensic Workflows: Atola TaskForce 2 Web API + Autopsy",
+   "resumen": "See how TaskForce 2 and a single Python script automate the acquisition of five evidence drives, from diagnostics and imaging to reporting and Autopsy integration, freeing up your team’s time for analysis.",
+   "link": "https://www.forensicfocus.com/videos/automating-forensic-workflows-atola-taskforce-2-web-api-autopsy/"
+  },
+  {
+   "fecha": "2026-11-25T21:15:28.000Z",
+   "categoria": "Forense",
+   "fuente": "cybertriage.com",
+   "titulo": "Cyber Triage 4.1: Bring Your Own AI and New DFIR Timelines",
+   "resumen": "Cyber Triage 4.1 is out with lots of extensions to our massive 4.0 release last month. This blog post dives into a few of the key new things, which are mainly around the evolving use of AI. As always, the full list of changes is in the user",
+   "link": "https://www.cybertriage.com/blog/cyber-triage-4-1-bring-your-own-ai-and-new-dfir-timelines/"
+  },
+  {
+   "fecha": "2026-11-25T15:12:08.000Z",
+   "categoria": "Forense",
+   "fuente": "forensicfocus.com",
+   "titulo": "UPCOMING WEBINAR – Clearing The Path To Justice: Overcoming Barriers To Digital Evidence",
+   "resumen": "Discover the biggest barriers to digital evidence investigations and how to overcome them in Magnet Forensics’ upcoming webinar on December 2, featuring insights from the 2027 Public Sector Digital Investigations Report.",
+   "link": "https://www.forensicfocus.com/news/upcoming-webinar-clearing-the-path-to-justice-overcoming-barriers-to-digital-evidence/"
+  },
+  {
+   "fecha": "2026-11-25T13:50:52.000Z",
+   "categoria": "Forense",
+   "fuente": "forensicfocus.com",
+   "titulo": "Belkasoft R Enables Remote Acquisition Of Endpoints And Connected Mobile Devices",
+   "resumen": "Discover how Belkasoft R enables corporate investigators to remotely acquire data from computers and connected iOS and Android devices without the need to ship hardware or send investigators on site.",
+   "link": "https://www.forensicfocus.com/news/belkasoft-r-enables-remote-acquisition-of-endpoints-and-connected-mobile-devices/"
+  },
+  {
+   "fecha": "2026-11-25T12:38:11.000Z",
+   "categoria": "Forense",
+   "fuente": "aboutdfir.com",
+   "titulo": "InfoSec News Nuggets – 11/25/2026",
+   "resumen": "An Unclassified CIA System Was Breached in a Cyberattack, AP Source Says An unclassified CIA system that handles open-source intelligence was breached in a cyberattack, according to a person familiar with the incident who said no classified",
+   "link": "https://aboutdfir.com/infosec-news-nuggets-11-25-2026/"
+  },
+  {
+   "fecha": "2026-11-24T11:00:00.000Z",
+   "categoria": "Forense",
+   "fuente": "forensicfocus.com",
+   "titulo": "Techno West 2026 Brings The Digital Investigations Community Together In San Diego",
+   "resumen": "Techno Security & Digital Forensics Conference West brought together 300+ professionals for three days of expert insights, innovative technologies, and valuable connections.",
+   "link": "https://www.forensicfocus.com/event-info/techno-west-2026-brings-the-digital-investigations-community-together-in-san-diego/"
+  },
+  {
+   "fecha": "2026-11-23T20:54:01.000Z",
+   "categoria": "Forense",
+   "fuente": "magnetforensics.com",
+   "titulo": "Who signs the AI permission slip?",
+   "resumen": "By Brandon Epstein Originally published in the November 2026 issue of Magnet Unlocked. Want to be the first to see new content? Sign up for our monthly newsletter, Magnet Unlocked. AI is a revolutionary tool in digital forensics. Let’s prov",
+   "link": "https://www.magnetforensics.com/blog/who-signs-the-ai-permission-slip/"
+  },
+  {
+   "fecha": "2026-11-23T17:05:09.000Z",
+   "categoria": "Forense",
+   "fuente": "forensicfocus.com",
+   "titulo": "Neurodivergence, Trauma And Well-Being: A New Study For Investigators",
+   "resumen": "Dr Fazeelat Duran joins the Forensic Focus Podcast to discuss the impact of traumatic material on investigators’ well-being and her new study exploring neurodiversity, resilience and workplace support.",
+   "link": "https://www.forensicfocus.com/podcast/neurodivergence-trauma-and-well-being-a-new-study-for-investigators/"
+  },
+  {
+   "fecha": "2026-11-23T10:20:35.000Z",
+   "categoria": "Forense",
+   "fuente": "forensicfocus.com",
+   "titulo": "Andrew O’Malley, Developer of Veilio",
+   "resumen": "How can AI help protect investigators from exposure to traumatic content? We spoke to Andrew O’Malley, developer of Veilio, about his innovative technology and the importance of safeguarding investigator well-being.",
+   "link": "https://www.forensicfocus.com/interviews/andrew-omalley-developer-of-veilio/"
+  },
+  {
+   "fecha": "2026-11-25T19:00:00.000Z",
+   "categoria": "CSIRT",
+   "fuente": "blog.talosintelligence.com",
+   "titulo": "Oh, is it Thanksgiving? I hadn’t noticed!",
+   "resumen": "I tried hard not to write another typical “Thanksgiving article.” Obviously, I failed. But you know what? It is Thanksgiving week here in the U.S., and coming up with fun, interesting, short form topics is hard , especially when you’re figh",
+   "link": "https://blog.talosintelligence.com/oh-is-it-thanksgiving-i-hadnt-noticed/"
+  },
+  {
+   "fecha": "2026-11-25T11:00:00.000Z",
+   "categoria": "CSIRT",
+   "fuente": "blog.talosintelligence.com",
+   "titulo": "The Great Escape: Tradecraft insights from an agentic swarm",
+   "resumen": "The OpenAI-linked swarm activity in 2026 is fully traceable through public records and offers an unprecedented view into how multi-agent AI systems operate and coordinate at scale. Distilling and documenting the swarm tradecraft may help de",
+   "link": "https://blog.talosintelligence.com/the-great-escape-tradecraft-insights-from-an-agentic-swarm/"
+  },
+  {
+   "fecha": "2026-11-25T11:00:00.000Z",
+   "categoria": "CSIRT",
+   "fuente": "blog.talosintelligence.com",
+   "titulo": "Securing Grandma's groceries with Pierre Cadieux",
+   "resumen": "This month, Amy is joined by Pierre Cadieux, Research Lead for Intelligence Efficacy at Talos. Pierre takes us back to his early days on help desks in the 90s, where learning to correlate logs between Windows and Unix systems sparked the cu",
+   "link": "https://blog.talosintelligence.com/securing-grandmas-groceries-with-pierre-cadieux/"
+  },
+  {
+   "fecha": "2026-11-29T23:58:09.000Z",
+   "categoria": "IA",
+   "fuente": "simonwillison.net",
+   "titulo": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+   "resumen": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about ",
+   "link": "https://simonwillison.net/2026/Nov/29/lennys-podcast/"
+  },
+  {
+   "fecha": "2026-11-29T22:28:22.000Z",
+   "categoria": "IA",
+   "fuente": "simonwillison.net",
+   "titulo": "sqlite-utils 4.2.2",
+   "resumen": "Release: sqlite-utils 4.2.2 A pretty sizable bugfix release for sqlite-utils , featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Pet",
+   "link": "https://simonwillison.net/2026/Nov/29/sqlite-utils/"
+  },
+  {
+   "fecha": "2026-11-29T21:43:48.000Z",
+   "categoria": "IA",
+   "fuente": "theverge.com",
+   "titulo": "Jensen Huang scheduled to testify before Congress this week",
+   "resumen": "Nvidia's on-again , off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. O",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
+  },
+  {
+   "fecha": "2026-11-28T18:54:58.000Z",
+   "categoria": "IA",
+   "fuente": "theverge.com",
+   "titulo": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+   "resumen": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing ",
+   "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera"
+  },
+  {
+   "fecha": "2026-11-28T17:45:40.000Z",
+   "categoria": "IA",
+   "fuente": "simonwillison.net",
+   "titulo": "Code-driven AI illustrations are more useful than images from dedicated image models",
+   "resumen": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a ",
+   "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+  },
+  {
+   "fecha": "2026-11-28T06:28:23.000Z",
+   "categoria": "IA",
+   "fuente": "simonwillison.net",
+   "titulo": "datasette-charts-pie 0.1a0",
+   "resumen": "Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos",
+   "link": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/"
+  },
+  {
+   "fecha": "2026-11-28T02:50:55.000Z",
+   "categoria": "IA",
+   "fuente": "simonwillison.net",
+   "titulo": "datasette-charts 0.5a0",
+   "resumen": "Release: datasette-charts 0.5a0 After some extensive prototyping, I added three new chart types to Datasette Charts: Calendar heatmaps , where density of dates over a year is represented as a heatmap calendar. Box plots , capturing the vari",
+   "link": "https://simonwillison.net/2026/Nov/28/datasette-charts/"
+  },
+  {
+   "fecha": "2026-11-27T23:57:17.000Z",
+   "categoria": "IA",
+   "fuente": "simonwillison.net",
+   "titulo": "datasette-charts 0.4a0",
+   "resumen": "Release: datasette-charts 0.4a0 The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for anything yet. I had Claude Opus 5.5 build an experimental plugins ju",
+   "link": "https://simonwillison.net/2026/Nov/27/datasette-charts/"
+  },
+  {
+   "fecha": "2026-11-27T14:00:00.000Z",
+   "categoria": "IA",
+   "fuente": "theverge.com",
+   "titulo": "Android’s DIY widgets are a bit of vibe-coding fun",
+   "resumen": "Widgets, your way. | Photo: Allison Johnson / The Verge Aside from dealing with my calendar , there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs to tell me real-time arrivals for the b",
+   "link": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini"
+  },
+  {
+   "fecha": "2026-11-27T00:26:17.000Z",
+   "categoria": "IA",
+   "fuente": "simonwillison.net",
+   "titulo": "datasette-mcp 0.4",
+   "resumen": "Release: datasette-mcp 0.4 Fixed for compatibility with Datasette 1.0a44 . Tags: model-context-protocol , datasette",
+   "link": "https://simonwillison.net/2026/Nov/27/datasette-mcp/"
+  },
+  {
+   "fecha": "2026-11-26T15:09:31.000Z",
+   "categoria": "IA",
+   "fuente": "simonwillison.net",
+   "titulo": "Quoting Jack Despain Zhou",
+   "resumen": "Among the many already existing effects of AI has been a great de-individualization. I open a YouTube video, and I hear Claude. I sit in a conference presentation, and I hear Claude. I open my email inbox, and I find pitches and articles fr",
+   "link": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/"
+  },
+  {
+   "fecha": "2026-11-26T09:54:40.000Z",
+   "categoria": "IA",
+   "fuente": "theverge.com",
+   "titulo": "42 state AGs are trying to stop Character.AI from selling users’ chats",
+   "resumen": "A coalition of 42 state attorneys general is trying to prevent Character.AI from selling off user data as it navigates Chapter 11 bankruptcy proceedings. In a deluge of nearly identical press releases, the various AGs accuse the company of ",
+   "link": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats"
+  },
+  {
+   "fecha": "2026-11-26T06:08:25.000Z",
+   "categoria": "IA",
+   "fuente": "simonwillison.net",
+   "titulo": "sqlite3_rsync: Database Remote-Copy Tool For SQLite",
+   "resumen": "sqlite3_rsync: Database Remote-Copy Tool For SQLite This additional SQLite tool has been around for a while now - it was added as \"experimental\" in SQLite 3.47.0 in October 2024 and enhanced in SQLite 3.50.0 in May 2025 . It was only today ",
+   "link": "https://simonwillison.net/2026/Nov/26/sqlite3-rsync/"
+  },
+  {
+   "fecha": "2026-11-26T05:08:46.000Z",
+   "categoria": "IA",
+   "fuente": "simonwillison.net",
+   "titulo": "The New York Times warns photographers not to update Photoshop over AI features",
+   "resumen": "My comment on The New York Times warns photographers not to update Photoshop over AI features — Hacker News. I had a NYT photographer take my picture at my home earlier this year (for a story about Moltbook, oddly enough). At one point I as",
+   "link": "https://simonwillison.net/2026/Nov/26/hn-50651685/"
+  },
+  {
+   "fecha": "2026-11-25T23:26:32.000Z",
+   "categoria": "IA",
+   "fuente": "simonwillison.net",
+   "titulo": "Quoting Scott Aaronson",
+   "resumen": "It’s now obvious that we’ll be getting, not one-off solutions to this or that complexity question, but a whole new continent of mathematical truth, one that we’d previously only glimpsed through fog. Picture van Leeuwenhoek first training a",
+   "link": "https://simonwillison.net/2026/Nov/25/scott-aaronson/"
+  },
+  {
+   "fecha": "2026-11-25T21:51:26.000Z",
+   "categoria": "IA",
+   "fuente": "theverge.com",
+   "titulo": "Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future",
+   "resumen": "Last year, Google filed a patent for a system called My Channel that's designed to create feeds filled with personalized, AI-generated videos and advertisements based on information the company knows about its users. The patent has been rej",
+   "link": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent"
+  },
+  {
+   "fecha": "2026-11-25T18:16:50.000Z",
+   "categoria": "IA",
+   "fuente": "simonwillison.net",
+   "titulo": "datasette-charts 0.3a0",
+   "resumen": "Release: datasette-charts 0.3a0 I added chart annotations to datasette-charts ! You can now render a chart and then annotate it with lines, shaded areas, labels, or a combination of the three. A chart with annotations looks like this: Here'",
+   "link": "https://simonwillison.net/2026/Nov/25/datasette-charts/"
+  },
+  {
+   "fecha": "2026-11-25T17:44:51.000Z",
+   "categoria": "IA",
+   "fuente": "theverge.com",
+   "titulo": "FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space",
+   "resumen": "In an announcement on Wednesday , the FCC says it authorized SpaceX to deploy up to 1 million AI chip-equipped satellites as part of the Elon Musk-owned company's \"Starmind\" initiative . With several others also pursuing the idea of putting",
+   "link": "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers"
+  },
+  {
+   "fecha": "2026-11-25T16:00:59.000Z",
+   "categoria": "IA",
+   "fuente": "theverge.com",
+   "titulo": "Nothing offers a full look at its AI earbuds and charging case",
+   "resumen": "Nothing is showing off a much more detailed look at its upcoming AI earbuds ahead of their December 8th release. The Ear Note buds can record your calls, while their charging case can record, transcribe, and summarize your conversations. Li",
+   "link": "https://www.theverge.com/gadgets/1042162/nothing-ear-note-ai-earbuds-reveal"
+  },
+  {
+   "fecha": "2026-11-25T14:12:33.000Z",
+   "categoria": "IA",
+   "fuente": "theverge.com",
+   "titulo": "Amazon is reportedly in talks to end Muse AI shopping block",
+   "resumen": "Amazon has held talks about letting Meta's Muse AI agent shop on its online marketplace, according to a report from Fortune . The discussions, which could end Amazon's block on Muse , reportedly center on the kinds of products the AI agent ",
+   "link": "https://www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions"
+  },
+  {
+   "fecha": "2026-11-24T23:02:07.000Z",
+   "categoria": "IA",
+   "fuente": "simonwillison.net",
+   "titulo": "Three LLM inflection points in twelve months",
+   "resumen": "I gave a keynote at the AI Engineer Code Summit a couple of weeks ago, constructed around the idea that there have been three significant inflection points in the abilities of LLMs and coding agents in the past twelve months. Here's the vid",
+   "link": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/"
+  },
+  {
+   "fecha": "2026-11-24T20:02:03.000Z",
+   "categoria": "IA",
+   "fuente": "theverge.com",
+   "titulo": "Jensen Huang reportedly tells Nvidia staff it’s ‘not true’ Trump got him rehired",
+   "resumen": "Nvidia CEO Jensen Huang apologized to staff during his first all-hands since returning to the company, while attempting to distance himself from the narrative that the White House and tech leaders helped him get his job back, according to r",
+   "link": "https://www.theverge.com/tech/1041571/jensen-huang-all-hands-nvidia-apology"
+  },
+  {
+   "fecha": "2026-11-24T18:15:00.000Z",
+   "categoria": "IA",
+   "fuente": "theverge.com",
+   "titulo": "David Fincher is being dragged for suspected use of AI in his latest film",
+   "resumen": "Though David Fincher 's fans had been eagerly anticipating The Further Mis-Adventures of Cliff Booth , early screenings of the Once Upon a Time in Hollywood sequel starring Brad Pitt have raised questions about whether generative AI was use",
+   "link": "https://www.theverge.com/entertainment/1041417/david-fincher-netflix-cliff-booth-ai-interpositive"
+  },
+  {
+   "fecha": "2026-11-24T17:17:09.000Z",
+   "categoria": "IA",
+   "fuente": "theverge.com",
+   "titulo": "Tidal will start banning AI-generated music next month",
+   "resumen": "Tidal is officially banning AI-generated music on December 9th. As a result of this change, Tidal will delete around 29 million AI-generated songs and reject an estimated 80,000 to 85,000 tracks per day, according to Tidal music lead Robert",
+   "link": "https://www.theverge.com/entertainment/1041362/tidal-ai-music-ban"
+  },
+  {
+   "fecha": "2026-11-24T16:53:59.000Z",
+   "categoria": "IA",
+   "fuente": "simonwillison.net",
+   "titulo": "GPT 6.2 Astra Solves a Historical Mystery",
+   "resumen": "GPT 6.2 Astra Solves a Historical Mystery Here's an interesting case-study in using GPT-6.2 Astra for historical research, from history professor Mark Humphries: With only minimal prompting, GPT-6.2 Astra was able to autonomously identify t",
+   "link": "https://simonwillison.net/2026/Nov/24/astra-historical-mystery/"
+  },
+  {
+   "fecha": "2026-11-24T16:30:00.000Z",
+   "categoria": "IA",
+   "fuente": "theverge.com",
+   "titulo": "Jensen Huang deepfakes are the hot new AI slop",
+   "resumen": "Jensen Huang is partying it up in Ibiza. In a video with nearly 6 million views on Instagram, the former CEO of Nvidia is dancing in a crowded club, champagne glass in hand, still wearing his signature black leather jacket. Suddenly, from b",
+   "link": "https://www.theverge.com/tech/1041222/jensen-huang-nvidia-scandal-deepfakes"
+  },
+  {
+   "fecha": "2026-11-23T23:40:49.000Z",
+   "categoria": "IA",
+   "fuente": "simonwillison.net",
+   "titulo": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
+   "resumen": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer GLM 5.4 is now available from Chinese AI lab Z.ai. It's their first model to use a looped transformer architecture, which they describe like this: In a standard Transformer,",
+   "link": "https://simonwillison.net/2026/Nov/23/glm-54/"
+  },
+  {
+   "fecha": "2026-11-23T22:25:12.000Z",
+   "categoria": "IA",
+   "fuente": "theverge.com",
+   "titulo": "Trump engineered a risky comeback for Jensen Huang",
+   "resumen": "After Nvidia's board accepted Jensen Huang's resignation as CEO , following reports that Huang had an affair with an alleged Chinese spy, President Donald Trump, too, appeared to submit to the new reality. Appearing on Stephen A. Smith's ra",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1040652/jensen-huang-nvidia-trump-reinstated"
+  },
+  {
+   "fecha": "2026-11-23T22:10:32.000Z",
+   "categoria": "IA",
+   "fuente": "theverge.com",
+   "titulo": "Nvidia CEO Jensen Huang is back. What happens next?",
+   "resumen": "After the leather-jacketed CEO, president, and co-founder of Nvidia, Jensen Huang, acknowledged an affair with Megaspeed exec Alice Huang, his company initially announced an investigation. However, after The New York Times reported there wa",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1030422/nvidia-jensen-huang-ai-china-alice-huang"
+  },
+  {
+   "fecha": "2026-11-23T22:09:26.000Z",
+   "categoria": "IA",
+   "fuente": "theverge.com",
+   "titulo": "Welcome to elite impunity, Jensen Huang",
+   "resumen": "Too big to fail, the sequel. | Image: The Verge; Getty Images I suppose I must issue a hearty congratulations to Jensen Huang. Huang is CEO of Nvidia again, to the surprise of basically everyone except President Donald Trump and Vice Presid",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1040819/welcome-to-elite-impunity-jensen-huang"
+  },
+  {
+   "fecha": "2026-11-23T21:46:35.000Z",
+   "categoria": "IA",
+   "fuente": "simonwillison.net",
+   "titulo": "Ladybird's first alpha release",
+   "resumen": "Ladybird is an astonishingly ambitious project: a new browser, in 2026, with its own implementation of most of the key components - HTML parsing, CSS engine, layout, JavaScript, even WebAssembly. It still uses a few external components - th",
+   "link": "https://simonwillison.net/2026/Nov/23/ladybird/"
+  },
+  {
+   "fecha": "2026-11-23T21:09:37.000Z",
+   "categoria": "IA",
+   "fuente": "theverge.com",
+   "titulo": "AI data centers throw another wrench into chaotic UN climate talks",
+   "resumen": "People protest outside the plenary ahead of the closing plenary session on the final day of the COP31 UNFCCC climate conference on November 20th in Antalya, Turkey. | Photo: Getty Images The clean energy revolution hinges on electrifying th",
+   "link": "https://www.theverge.com/science/1040497/ai-data-centers-electricity-un-climate-summit"
+  },
+  {
+   "fecha": "2026-11-30T00:00:00.000Z",
+   "categoria": "Sector IT",
+   "fuente": "techcrunch.com",
+   "titulo": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+   "resumen": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.",
+   "link": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/"
+  },
+  {
+   "fecha": "2026-11-29T21:54:57.000Z",
+   "categoria": "Sector IT",
+   "fuente": "techcrunch.com",
+   "titulo": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+   "resumen": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+   "link": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/"
+  },
+  {
+   "fecha": "2026-11-29T21:29:31.000Z",
+   "categoria": "Sector IT",
+   "fuente": "techcrunch.com",
+   "titulo": "Whatever you do with AI, don’t use it to secretly record your dates",
+   "resumen": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+   "link": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/"
+  },
+  {
+   "fecha": "2026-11-29T20:20:12.000Z",
+   "categoria": "Sector IT",
+   "fuente": "techcrunch.com",
+   "titulo": "Is the newsletter business slowing down?",
+   "resumen": "Platforms like Substack and Beehiiv are navigating crowded inboxes, a maturing business, and AI.",
+   "link": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/"
+  },
+  {
+   "fecha": "2026-11-29T19:46:59.000Z",
+   "categoria": "Sector IT",
+   "fuente": "techcrunch.com",
+   "titulo": "SpaceX denies that Starlink was used by Iranian military against U.S.",
+   "resumen": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+   "link": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/"
+  },
+  {
+   "fecha": "2026-11-29T18:38:49.000Z",
+   "categoria": "Sector IT",
+   "fuente": "techcrunch.com",
+   "titulo": "Trump-backed crypto token takes another dive",
+   "resumen": "The WLFI token has fallen more than 90% from its all-time high.",
+   "link": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/"
+  },
+  {
+   "fecha": "2026-11-29T18:23:27.000Z",
+   "categoria": "Sector IT",
+   "fuente": "arstechnica.com",
+   "titulo": "Review: VisionQuest is a satisfying end to WandaVision trilogy",
+   "resumen": "Marvel's so-called Multiverse Saga has struggled to consistently reach the heights the franchise achieved with its earlier Infinity Saga earlier that culminated with Infinity War and Endgame . WandaVision and its sequel, Agatha All Along , ",
+   "link": "https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/"
+  },
+  {
+   "fecha": "2026-11-29T18:00:00.000Z",
+   "categoria": "Sector IT",
+   "fuente": "techcrunch.com",
+   "titulo": "QuietOn 4 noise cancellation buds work well in India’s loud surroundings, but I have one big gripe",
+   "resumen": "At over $300, the QuietOn are a pricey purchase.",
+   "link": "https://techcrunch.com/2026/11/29/quieton-4-noise-cancellation-buds-work-well-in-indias-loud-surroundings-but-i-have-one-big-gripe/"
+  },
+  {
+   "fecha": "2026-11-29T17:35:00.000Z",
+   "categoria": "Sector IT",
+   "fuente": "techcrunch.com",
+   "titulo": "The Cadillac Vistiq is a luxuriously good deal, but maybe not for long",
+   "resumen": "The Cadillac Vistiq is an excellent luxury EV SUV with a surprisingly reasonable price tag. But that advantage may not last.",
+   "link": "https://techcrunch.com/2026/11/29/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long/"
+  },
+  {
+   "fecha": "2026-11-29T17:06:00.000Z",
+   "categoria": "Sector IT",
+   "fuente": "techcrunch.com",
+   "titulo": "TechCrunch Mobility: Uber and Nuro enter Waymo’s turf",
+   "resumen": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+   "link": "https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/"
+  },
+  {
+   "fecha": "2026-11-28T22:28:01.000Z",
+   "categoria": "Sector IT",
+   "fuente": "techcrunch.com",
+   "titulo": "Iran reportedly used Starlink in military operations against U.S.",
+   "resumen": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+   "link": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/"
+  },
+  {
+   "fecha": "2026-11-28T20:45:00.000Z",
+   "categoria": "Sector IT",
+   "fuente": "techcrunch.com",
+   "titulo": "Anthropic denies that Claude is ‘trained to sabotage work’",
+   "resumen": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+   "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+  },
+  {
+   "fecha": "2026-11-28T17:46:47.000Z",
+   "categoria": "Sector IT",
+   "fuente": "techcrunch.com",
+   "titulo": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+   "resumen": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+   "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
+  },
+  {
+   "fecha": "2026-11-28T16:43:39.000Z",
+   "categoria": "Sector IT",
+   "fuente": "techcrunch.com",
+   "titulo": "This new sports app is designed specifically for women’s sports",
+   "resumen": "A new sports app is looking to change the way fans engage with women’s sports — without real-money gambling.",
+   "link": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/"
+  },
+  {
+   "fecha": "2026-11-28T14:00:00.000Z",
+   "categoria": "Sector IT",
+   "fuente": "techcrunch.com",
+   "titulo": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+   "resumen": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+   "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
+  },
+  {
+   "fecha": "2026-11-28T12:00:20.000Z",
+   "categoria": "Sector IT",
+   "fuente": "arstechnica.com",
+   "titulo": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
+   "resumen": "Supply pressures, shortages, and inflation have pushed tech prices relentlessly upward over the last half-decade, and even basic gadgets haven't been immune. That's why you can spend $385 on a Raspberry Pi, or why the cheapest Amazon Kindle",
+   "link": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/"
+  },
+  {
+   "fecha": "2026-11-28T09:24:00.000Z",
+   "categoria": "Sector IT",
+   "fuente": "theregister.com",
+   "titulo": "Quantum: 'Five years, that's all we got…'",
+   "resumen": "SC26 in Chicago had the usual quantum booths, discussions, and hallway optimism. A lot of people were talking about integration with classical HPC and Slurm scheduling for quantum processors, co-design platforms, and GPU-accelerated error c",
+   "link": "https://www.theregister.com/hpc/2026/11/28/quantum-five-years-thats-all-we-got/5312034"
+  },
+  {
+   "fecha": "2026-11-28T08:34:00.000Z",
+   "categoria": "Sector IT",
+   "fuente": "theregister.com",
+   "titulo": "Unkernel and Trynix just transported computing to 2035",
+   "resumen": "What's the difference between just-for-fun demo hacks, and serious carefully designed large-scale software architecture? It's the quick-and-dirty jobs that end up transforming computing. A blog post earlier this week called 2035 came early ",
+   "link": "https://www.theregister.com/software/2026/11/28/unkernel-and-trynix-just-transported-computing-to-2035/5313200"
+  },
+  {
+   "fecha": "2026-11-27T17:05:37.000Z",
+   "categoria": "Sector IT",
+   "fuente": "arstechnica.com",
+   "titulo": "The best Black Friday deals Ars could find",
+   "resumen": "Every year has a Prime Day—some years even have two Prime Days!—where we celebrate the life and achievements of the greatest leader the Autobots have ever known: the inimitable Optimus Prime. But just as every dawn is twinned by a dusk that",
+   "link": "https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/"
+  },
+  {
+   "fecha": "2026-11-27T15:33:00.000Z",
+   "categoria": "Sector IT",
+   "fuente": "theregister.com",
+   "titulo": "Smartphone shipments face another bleak year before modest 2028 comeback",
+   "resumen": "Global smartphone shipments are forecast to fall 14 percent this year and another 6 percent in 2027, with a recovery not expected until 2028. That's the outlook from Counterpoint Research's latest Smartphone Market Outlook Tracker , which p",
+   "link": "https://www.theregister.com/personal-tech/2026/11/27/smartphone-shipments-face-another-bleak-year-before-modest-2028-comeback/5312580"
+  },
+  {
+   "fecha": "2026-11-27T14:03:00.000Z",
+   "categoria": "Sector IT",
+   "fuente": "theregister.com",
+   "titulo": "Bill for Birmingham's Oracle debacle reaches £128M",
+   "resumen": "Birmingham City Council faces a £128.1 million bill for its disastrous transition from SAP to Oracle – more than six times the original estimate for a project that contributed to its financial collapse. Papers presented to its Audit Committ",
+   "link": "https://www.theregister.com/public-sector/2026/11/27/bill-for-birminghams-oracle-debacle-reaches-128m/5312563"
+  },
+  {
+   "fecha": "2026-11-27T12:38:00.000Z",
+   "categoria": "Sector IT",
+   "fuente": "theregister.com",
+   "titulo": "UK government rejects national consultation on AI datacenters",
+   "resumen": "The UK government has rejected calls for a UK-wide public consultation on the environmental impacts of AI datacenters, despite a petition attracting more than 39,000 signatures. Campaign group Protect the Wild launched the petition last mon",
+   "link": "https://www.theregister.com/off-prem/2026/11/27/uk-government-rejects-national-consultation-on-ai-datacenters/5312501"
+  },
+  {
+   "fecha": "2026-11-27T12:05:01.000Z",
+   "categoria": "Sector IT",
+   "fuente": "arstechnica.com",
+   "titulo": "Intel faced a choice: Give Trump 10% or face the consequences",
+   "resumen": "The message from the Trump administration to one of the world’s leading semiconductor companies was clear: Give the US government a chunk of your company. Right now. Or else. Do not make the “mistake of thinking that this is a negotiation,”",
+   "link": "https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/"
+  },
+  {
+   "fecha": "2026-11-27T12:01:27.000Z",
+   "categoria": "Sector IT",
+   "fuente": "theregister.com",
+   "titulo": "Lloyds and Bank of Scotland apps fall over on payday",
+   "resumen": "Lloyds Bank and Bank of Scotland customers reported problems accessing online banking and transferring money on Friday morning. Reports on Downdetector began rising around 1000 UTC. Lloyds also acknowledged problems on its service status pa",
+   "link": "https://www.theregister.com/applications/2026/11/27/lloyds-and-bank-of-scotland-apps-fall-over-on-payday/5312566"
+  },
+  {
+   "fecha": "2026-11-27T11:32:00.000Z",
+   "categoria": "Sector IT",
+   "fuente": "theregister.com",
+   "titulo": "Europe's AI sovereignty push: Lots of cloud, not much silver lining",
+   "resumen": "Europe's IT spending is growing more slowly than the global average, according to Gartner, whose analysts warn that the region's push for tech sovereignty faces commercial and technological obstacles. Gartner forecasts European IT spending ",
+   "link": "https://www.theregister.com/ai-and-ml/2026/11/27/europes-ai-sovereignty-push-lots-of-cloud-not-much-silver-lining/5312120"
+  },
+  {
+   "fecha": "2026-11-27T11:30:04.000Z",
+   "categoria": "Sector IT",
+   "fuente": "arstechnica.com",
+   "titulo": "Books, bikes, and The Burbs: These are Ars staff’s holiday gift picks for 2026",
+   "resumen": "The holiday shopping season is upon us, and as is our custom, we're here with a list of Ars staffers' favorite recent purchases that could make good gifts. (Or maybe they might be a gift you get yourself!) Rather than try to write a definit",
+   "link": "https://arstechnica.com/shopping/2026/11/books-bikes-and-the-burbs-these-are-ars-staffs-holiday-gift-picks-for-2026/"
+  },
+  {
+   "fecha": "2026-11-27T10:45:00.000Z",
+   "categoria": "Sector IT",
+   "fuente": "theregister.com",
+   "titulo": "AI boom leaves network operators waiting up to 18 months for kit",
+   "resumen": "The AI building boom is driving up optical networking equipment prices and stretching delivery times to as much as 18 months, according to network operator RETN. RETN says that network operators and telcos are now directly competing with AI",
+   "link": "https://www.theregister.com/networks/2026/11/27/ai-boom-leaves-network-operators-waiting-up-to-18-months-for-kit/5312366"
+  },
+  {
+   "fecha": "2026-11-26T20:03:54.000Z",
+   "categoria": "Sector IT",
+   "fuente": "techcrunch.com",
+   "titulo": "Nvidia hits pause on chip shipments to Southeast Asia",
+   "resumen": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
+   "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/"
+  },
+  {
+   "fecha": "2026-11-26T20:00:00.000Z",
+   "categoria": "Sector IT",
+   "fuente": "techcrunch.com",
+   "titulo": "Is Alice Huang a spy or not?",
+   "resumen": "The central, still-unproven claim in the Nvidia scandal is that Alice Huang, the former Megaspeed exec with whom Nvidia CEO Jensen Huang had an extramarital affair, is a Chinese spy.",
+   "link": "https://techcrunch.com/2026/11/26/is-alice-huang-a-spy-or-not/"
+  },
+  {
+   "fecha": "2026-11-26T19:31:50.000Z",
+   "categoria": "Sector IT",
+   "fuente": "techcrunch.com",
+   "titulo": "X finally gets parental controls after 20 years",
+   "resumen": "Elon Musk's social network X has finally added parental controls for teenagers, giving parents and guardians a way to manage what their kids see on the platform.",
+   "link": "https://techcrunch.com/2026/11/26/x-finally-gets-parental-controls-after-20-years/"
+  },
+  {
+   "fecha": "2026-11-26T18:15:00.000Z",
+   "categoria": "Sector IT",
+   "fuente": "theregister.com",
+   "titulo": "Indie web browser Ladybird enters alpha testing",
+   "resumen": "The independent Ladybird web browser has reached an important milestone: an alpha test version. What's more, it works well. These may not be the criteria by which some will judge it, though. Earlier this week, the developer behind the Ladyb",
+   "link": "https://www.theregister.com/software/2026/11/26/indie-web-browser-ladybird-enters-alpha-testing/5311914"
+  },
+  {
+   "fecha": "2026-11-26T18:00:29.000Z",
+   "categoria": "Sector IT",
+   "fuente": "arstechnica.com",
+   "titulo": "Ford unveils the GT41 as it hopes to win Le Mans again",
+   "resumen": "Sixty years ago, after two failed attempts, Ford won the 24 Hours of Le Mans with its GT40 race car. In the years since, the Blue Oval has been back to France more than a few times, with varying success. It could never replicate the GT40’s ",
+   "link": "https://arstechnica.com/cars/2026/11/ford-unveils-the-gt41-as-it-hopes-to-win-le-mans-again/"
+  },
+  {
+   "fecha": "2026-11-26T17:09:00.000Z",
+   "categoria": "Sector IT",
+   "fuente": "theregister.com",
+   "titulo": "Tech's outage problem needs maintenance, not conspiracy theories",
+   "resumen": "Years of technical debt, increasingly complex systems, and underinvestment in IT operations have left organizations vulnerable to major outages, according to Forrester. The analyst pointed to a seven-day stretch in November when failures di",
+   "link": "https://www.theregister.com/research/2026/11/26/techs-outage-problem-needs-maintenance-not-conspiracy-theories/5312180"
+  },
+  {
+   "fecha": "2026-11-26T17:00:00.000Z",
+   "categoria": "Sector IT",
+   "fuente": "techcrunch.com",
+   "titulo": "A month with the iPhone Duo has changed how I use my phone",
+   "resumen": "From reading more books to breaking mindless scrolling habits, Apple's foldable has changed my daily routines in ways I didn't anticipate.",
+   "link": "https://techcrunch.com/2026/11/26/a-month-with-the-iphone-duo-has-changed-how-i-use-my-phone/"
+  },
+  {
+   "fecha": "2026-11-26T16:16:00.000Z",
+   "categoria": "Sector IT",
+   "fuente": "theregister.com",
+   "titulo": "UK privacy watchdog faces probe into its workplace culture",
+   "resumen": "Britain's privacy watchdog is getting a taste of its own medicine, with an independent review set to examine the culture, governance, and accountability surrounding the events that led to former Information Commissioner John Edwards' resign",
+   "link": "https://www.theregister.com/public-sector/2026/11/26/uk-privacy-watchdog-faces-probe-into-its-workplace-culture/5312380"
+  },
+  {
+   "fecha": "2026-11-26T16:00:00.000Z",
+   "categoria": "Sector IT",
+   "fuente": "techcrunch.com",
+   "titulo": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
+   "resumen": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
+   "link": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/"
+  },
+  {
+   "fecha": "2026-11-25T22:54:07.000Z",
+   "categoria": "Sector IT",
+   "fuente": "theregister.com",
+   "titulo": "The sky was once full of stars, kids; then the FCC let Elon Musk launch a million datacenter satellites",
+   "resumen": "The United States Federal Communications Commission has approved SpaceX’s plan to launch a million datacenter satellites. The regulator on Wednesday published an order [PDF] allowing SpaceX to operate a “Non-geostationary satellite orbit (N",
+   "link": "https://www.theregister.com/off-prem/2026/11/25/the-sky-was-once-full-of-stars-kids-then-the-fcc-let-elon-musk-launch-a-million-datacenter-satellites/5312268"
+  },
+  {
+   "fecha": "2026-11-25T22:44:32.000Z",
+   "categoria": "Sector IT",
+   "fuente": "techcrunch.com",
+   "titulo": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
+   "resumen": "The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating.",
+   "link": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/"
+  },
+  {
+   "fecha": "2026-11-25T22:36:45.000Z",
+   "categoria": "Sector IT",
+   "fuente": "arstechnica.com",
+   "titulo": "European spacecraft finds chaotic scene after asteroid deflection experiment",
+   "resumen": "Four years ago, NASA dispatched a small spacecraft on a suicide mission to show how humanity might deflect an asteroid on a collision course with Earth. The first-of-its-kind experiment worked beautifully as the solar-powered space probe sl",
+   "link": "https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup/"
+  },
+  {
+   "fecha": "2026-11-25T20:57:09.000Z",
+   "categoria": "Sector IT",
+   "fuente": "arstechnica.com",
+   "titulo": "Google search alternative Kagi launches Gmail rival",
+   "resumen": "Kagi, a small, Palo Alto, California-based software company that provides a subscription-based search engine as an alternative to Google, has launched a Gmail-like e-mail service. Dubbed Kagi Mail, it makes many of the same claims as the se",
+   "link": "https://arstechnica.com/gadgets/2026/11/google-search-alternative-kagi-launches-gmail-rival/"
+  },
+  {
+   "fecha": "2026-11-25T20:56:44.000Z",
+   "categoria": "Sector IT",
+   "fuente": "techcrunch.com",
+   "titulo": "FCC approves SpaceX plan to put AI data centers in space",
+   "resumen": "The FCC dismissed some of the key concerns raised by opponents, including potential threats to scientific research, because the agency determined they fell outside its regulatory authority.",
+   "link": "https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/"
+  },
+  {
+   "fecha": "2026-11-25T20:03:27.000Z",
+   "categoria": "Sector IT",
+   "fuente": "techcrunch.com",
+   "titulo": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
+   "resumen": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences.",
+   "link": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/"
+  },
+  {
+   "fecha": "2026-11-25T19:54:57.000Z",
+   "categoria": "Sector IT",
+   "fuente": "techcrunch.com",
+   "titulo": "Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it",
+   "resumen": "Most codes of conduct serve as a reflection of corporate culture. In Nvidia's case, that could have consequences.",
+   "link": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/"
+  },
+  {
+   "fecha": "2026-11-25T19:54:32.000Z",
+   "categoria": "Sector IT",
+   "fuente": "techcrunch.com",
+   "titulo": "The canceled Tesla Cybertruck is the fastest-selling used truck in America",
+   "resumen": "The Tesla Cybertruck was the fastest-selling used truck last month, averaging just 39.1 days on the market compared to 65.5 days for trucks overall.",
+   "link": "https://techcrunch.com/2026/11/25/the-canceled-tesla-cybertruck-is-the-fastest-selling-used-truck-in-america/"
+  },
+  {
+   "fecha": "2026-11-25T19:44:24.000Z",
+   "categoria": "Sector IT",
+   "fuente": "techcrunch.com",
+   "titulo": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
+   "resumen": "Anthropic CEO Dario Amodei pushes back against rivals’ accusations that he favors surrendering human agency to AI, even as leading AI companies increasingly automate their own research and model development.",
+   "link": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/"
+  },
+  {
+   "fecha": "2026-11-24T22:50:11.000Z",
+   "categoria": "Sector IT",
+   "fuente": "arstechnica.com",
+   "titulo": "Half of NASA's aging Mars fleet knocked offline by technical issues",
+   "resumen": "Two of NASA's four missions operating at Mars have suspended science operations after encountering separate technical issues in recent weeks. The missions affected by the outages — hopefully temporary — are NASA's Perseverance rover and Ody",
+   "link": "https://arstechnica.com/space/2026/11/half-of-nasas-aging-mars-fleet-knocked-offline-by-technical-issues/"
+  },
+  {
+   "fecha": "2026-11-24T22:36:28.000Z",
+   "categoria": "Sector IT",
+   "fuente": "arstechnica.com",
+   "titulo": "Microsoft's historic cloud outage exposed an engineering “fog of war”",
+   "resumen": "According to internal memos reviewed by Reuters , Microsoft has declared a \"Code Red\" overhaul of its engineering response practices after the November 12 outage that lost access to Exchange Online, Teams, and Outlook for users worldwide. P",
+   "link": "https://arstechnica.com/gadgets/2026/11/microsofts-historic-cloud-outage-exposed-an-engineering-fog-of-war/"
+  },
+  {
+   "fecha": "2026-11-24T22:27:52.000Z",
+   "categoria": "Sector IT",
+   "fuente": "techcrunch.com",
+   "titulo": "Jensen Huang still thinks a succession plan creates unnecessary hierarchy",
+   "resumen": "It's a remarkable stance for a company that spent the last two weeks finding out what happens without its founder.",
+   "link": "https://techcrunch.com/2026/11/24/jensen-huang-still-thinks-a-succession-plan-creates-unnecessary-hierarchy/"
+  },
+  {
+   "fecha": "2026-11-24T21:48:27.000Z",
+   "categoria": "Sector IT",
+   "fuente": "techcrunch.com",
+   "titulo": "In all-hands meeting, Jensen Huang thanks White House and says he’s in therapy",
+   "resumen": "The Nvidia founder apologized to his staff on Tuesday and said he was grateful for a second chance to lead the company.",
+   "link": "https://techcrunch.com/2026/11/24/in-all-hands-meeting-jensen-huang-thanks-white-house-and-says-hes-in-therapy/"
+  },
+  {
+   "fecha": "2026-11-24T21:33:29.000Z",
+   "categoria": "Sector IT",
+   "fuente": "techcrunch.com",
+   "titulo": "Even the best AI agents struggle with everyday life",
+   "resumen": "As millions embrace personal AI assistants, a new benchmark reveals that even the most advanced AI models struggle to complete everyday tasks reliably and safely without introducing potential new problems.",
+   "link": "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/"
+  },
+  {
+   "fecha": "2026-11-24T21:32:38.000Z",
+   "categoria": "Sector IT",
+   "fuente": "techcrunch.com",
+   "titulo": "Walmart teams up with Meta to bring Black Friday deals to AI agent Muse",
+   "resumen": "Walmart now lets customers shop Black Friday deals through Muse, Meta’s AI agent.",
+   "link": "https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/"
+  },
+  {
+   "fecha": "2026-11-24T21:19:52.000Z",
+   "categoria": "Sector IT",
+   "fuente": "techcrunch.com",
+   "titulo": "Maple raises $5.3M to build AI products that protect your data, even from itself",
+   "resumen": "The startup's encrypted AI architecture is designed to prevent even the company itself from accessing users' private data.",
+   "link": "https://techcrunch.com/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself/"
+  },
+  {
+   "fecha": "2026-11-24T21:09:04.000Z",
+   "categoria": "Sector IT",
+   "fuente": "techcrunch.com",
+   "titulo": "Dozens of oil and shipping tankers hacked in recent weeks, per report",
+   "resumen": "Iran is the chief suspect behind the dozens of cyberattacks targeting oil and chemical shipping vessels.",
+   "link": "https://techcrunch.com/2026/11/24/dozens-of-oil-and-shipping-tankers-hacked-in-recent-weeks-per-report/"
+  },
+  {
+   "fecha": "2026-11-24T20:57:08.000Z",
+   "categoria": "Sector IT",
+   "fuente": "theregister.com",
+   "titulo": "AI godfather Yann LeCun torches Anthropic CEO over AI gatekeeping",
+   "resumen": "Anthropic CEO Dario Amodei is taking heat from AI luminary Yann LeCun, one of the founding fathers of modern machine learning, because of the Claudefather's fear-mongering around open-weights models, which also happen to compete with his pr",
+   "link": "https://www.theregister.com/ai-and-ml/2026/11/24/ai-godfather-yann-lecun-torches-anthropic-ceo-over-ai-gatekeeping/5311986"
+  },
+  {
+   "fecha": "2026-11-23T23:07:49.000Z",
+   "categoria": "Sector IT",
+   "fuente": "techcrunch.com",
+   "titulo": "Figma employee sues, alleging company forced her to confront harassers",
+   "resumen": "Figma and its CEO are being sued by a current employee for alleged sexual harassment and discrimination.",
+   "link": "https://techcrunch.com/2026/11/23/figma-employee-sues-alleging-company-forced-her-to-confront-harassers/"
+  },
+  {
+   "fecha": "2026-11-23T22:05:50.000Z",
+   "categoria": "Sector IT",
+   "fuente": "techcrunch.com",
+   "titulo": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes",
+   "resumen": "As AI-generated code piles up, Anthropic's new developer tools aim to eliminate another bottleneck by letting agents handle routine approvals.",
+   "link": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/"
+  },
+  {
+   "fecha": "2026-11-23T22:02:05.000Z",
+   "categoria": "Sector IT",
+   "fuente": "techcrunch.com",
+   "titulo": "Supertake raises $20M to let AI agents turn your market predictions into stock portfolios",
+   "resumen": "Think you know where the market is headed? A startup called Supertake lets you put money behind your ideas without having to pick the stocks yourself.",
+   "link": "https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios/"
+  },
+  {
+   "fecha": "2026-11-23T21:58:34.000Z",
+   "categoria": "Sector IT",
+   "fuente": "arstechnica.com",
+   "titulo": "Trump halts Iowa detonation, says new governor to blame if it blows accidentally",
+   "resumen": "President Trump took to social media Monday afternoon to announce that he has ordered the US military to halt plans to detonate 68 deteriorating barrels of lead azide at an Army ammunition plant in Middletown, Iowa. Trump claimed that the f",
+   "link": "https://arstechnica.com/health/2026/11/trump-halts-iowa-detonation-says-new-governor-to-blame-if-it-blows-accidentally/"
+  },
+  {
+   "fecha": "2026-11-23T21:47:41.000Z",
+   "categoria": "Sector IT",
+   "fuente": "techcrunch.com",
+   "titulo": "Elon Musk and others rejoice as Jensen Huang is reinstated at Nvidia amid scandal",
+   "resumen": "\"The mistake has been corrected,\" Elon Musk chimed in.",
+   "link": "https://techcrunch.com/2026/11/23/elon-musk-and-others-rejoice-as-jensen-huang-is-reinstated-at-nvidia-amid-scandal/"
+  },
+  {
+   "fecha": "2026-11-23T21:30:44.000Z",
+   "categoria": "Sector IT",
+   "fuente": "arstechnica.com",
+   "titulo": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
+   "resumen": "On Monday, Virginia and Oregon became the first states to sue SpaceX, alleging that Grok continues to sexualize, unchecked, real photos of mostly women and children. SpaceX acquired xAI in February and now must handle the ongoing reckoning ",
+   "link": "https://arstechnica.com/tech-policy/2026/11/states-sue-spacex-to-stop-grok-from-generating-child-sex-images-revenge-porn/"
+  },
+  {
+   "fecha": "2026-11-23T21:25:42.000Z",
+   "categoria": "Sector IT",
+   "fuente": "techcrunch.com",
+   "titulo": "Megaspeed, the company at the center of the Jensen Huang scandal, appears headed for a US blacklist",
+   "resumen": "Megaspeed, which was previously led by Alice Huang, would be barred from doing business with U.S. companies unless those companies attained a special license from the federal government.",
+   "link": "https://techcrunch.com/2026/11/23/megaspeed-the-company-at-the-center-of-the-jensen-huang-scandal-appears-headed-for-a-u-s-blacklist/"
+  },
+  {
+   "fecha": "2026-11-23T21:17:15.000Z",
+   "categoria": "Sector IT",
+   "fuente": "theregister.com",
+   "titulo": "Amazon scoops up AI accelerator tech to keep chips busy at all times",
+   "resumen": "Amazon has agreed to buy AI optimization technology from an Israeli startup in a bid to speed up its inference operations. The house of Bezos on Monday announced a deal to purchase proprietary AI acceleration tech from Decart AI, known as t",
+   "link": "https://www.theregister.com/ai-and-ml/2026/11/23/amazon-scoops-up-ai-accelerator-tech-to-keep-chips-busy-at-all-times/5311754"
+  },
+  {
+   "fecha": "2026-11-23T20:38:53.000Z",
+   "categoria": "Sector IT",
+   "fuente": "techcrunch.com",
+   "titulo": "Nvidia employees greet Jensen Huang like a hero as he returns to company’s HQ",
+   "resumen": "\"I'm going to be a better CEO the second time around,\" Huang told employees.",
+   "link": "https://techcrunch.com/2026/11/23/nvidia-employees-greet-jensen-huang-like-a-hero-as-he-returns-to-companys-hq/"
+  },
+  {
+   "fecha": "2026-11-27T14:15:00.000Z",
+   "categoria": "Geopolítica",
+   "fuente": "therecord.media",
+   "titulo": "Japan’s education ministry discloses breach of government procurement system",
+   "resumen": "Japan’s education ministry disclosed earlier this week that hackers breached its government procurement system, potentially exposing records containing business information and email addresses.",
+   "link": "https://therecord.media/japan-education-ministry-cyberattack"
+  },
+  {
+   "fecha": "2026-11-27T13:15:00.000Z",
+   "categoria": "Geopolítica",
+   "fuente": "therecord.media",
+   "titulo": "Software giant SAP confirms cyber incident amid reports of source code breach",
+   "resumen": "German software giant SAP confirmed a cybersecurity incident following reports that hackers infiltrated its software development infrastructure, potentially gaining access to the company’s source code.",
+   "link": "https://therecord.media/sap-germany-cyberattack-github"
+  },
+  {
+   "fecha": "2026-11-27T00:00:00.000Z",
+   "categoria": "Geopolítica",
+   "fuente": "therecord.media",
+   "titulo": "Cyberattack disrupts global news distribution platform at France’s AFP",
+   "resumen": "French international news agency Agence France-Presse was hit by a cyberattack Thursday, forcing it to take offline one of its main platforms for distributing news content to media organizations worldwide.",
+   "link": "https://therecord.media/france-afp-hit-by-cyberattack"
+  },
+  {
+   "fecha": "2026-11-27T00:00:00.000Z",
+   "categoria": "Geopolítica",
+   "fuente": "therecord.media",
+   "titulo": "British government takes services offline following ‘cyber incident’",
+   "resumen": "The Department for Work and Pensions said Friday that it had experienced a cyber incident, with several services taken down as a precaution.",
+   "link": "https://therecord.media/uk-department-work-pensions-cyber-incident"
+  },
+  {
+   "fecha": "2026-11-26T00:00:00.000Z",
+   "categoria": "Geopolítica",
+   "fuente": "therecord.media",
+   "titulo": "UK’s long-awaited National Cyber Action Plan delayed until December",
+   "resumen": "Officials, who had planned to publish the document in mid-November, now aim to unveil the strategy for defending the wider economy against state-backed and criminal hackers on December 9.",
+   "link": "https://therecord.media/britain-delays-national-cyber-action-plan-again"
+  },
+  {
+   "fecha": "2026-11-25T21:18:00.000Z",
+   "categoria": "Geopolítica",
+   "fuente": "therecord.media",
+   "titulo": "Microsoft: China’s Salt Typhoon hackers are using Artex",
+   "resumen": "An AI tool implicated in several high-profile breaches is rapidly being integrated into the hacking suites of groups from China and North Korea, Microsoft said.",
+   "link": "https://therecord.media/microsoft-china-salt-typhoon-using-artex-ai-tool"
+  },
+  {
+   "fecha": "2026-11-25T20:40:00.000Z",
+   "categoria": "Geopolítica",
+   "fuente": "therecord.media",
+   "titulo": "FIFA says hackers accessed ‘limited set of personal and business information’",
+   "resumen": "The Switzerland-based international governing body for soccer says it's working with relevant authorities and law enforcement to investigate a recent breach.",
+   "link": "https://therecord.media/fifa-data-breach-limited"
+  },
+  {
+   "fecha": "2026-11-25T17:30:00.000Z",
+   "categoria": "Geopolítica",
+   "fuente": "therecord.media",
+   "titulo": "Florida ransomware recovery CEO indicted for allegedly paying hacker ransoms",
+   "resumen": "The CEO of a ransomware recovery firm was indicted by a federal grand jury over allegations he lied about his services and paid out ransoms to cybercriminals.",
+   "link": "https://therecord.media/ransomware-doj-indictment-recovery"
+  },
+  {
+   "fecha": "2026-11-25T17:07:00.000Z",
+   "categoria": "Geopolítica",
+   "fuente": "therecord.media",
+   "titulo": "Australia passes tough legislation requiring big tech to preempt foreseeable harms",
+   "resumen": "The Digital Duty of Care Act sailed through Australia's Parliament. It will mandate that online providers establish protocols to protect users from threats of violence and rape as well as behavior that could cause significant harms.",
+   "link": "https://therecord.media/australia-passes-online-safety-legislation-preempt-harms"
+  },
+  {
+   "fecha": "2026-11-25T13:30:00.000Z",
+   "categoria": "Geopolítica",
+   "fuente": "therecord.media",
+   "titulo": "Suspected ransomware attack disrupts cancer treatments, surgeries at Guadeloupe hospital",
+   "resumen": "France’s national cybersecurity agency is investigating a suspected ransomware attack that impaired the computer systems of the University Hospital of Guadeloupe, forcing doctors to postpone surgeries, suspend some cancer treatments and rev",
+   "link": "https://therecord.media/guadeloupe-ransomware-hospital-cyber"
+  },
+  {
+   "fecha": "2026-11-24T20:52:00.000Z",
+   "categoria": "Geopolítica",
+   "fuente": "therecord.media",
+   "titulo": "Colorado says cyberattack took down myColorado app, warns 150,000 had data stolen",
+   "resumen": "Cybercriminals likely stole data from 150,000 users of myColorado, which residents typically use for digital identification, document storage and accessing state government services.",
+   "link": "https://therecord.media/mycolorado-app-down-data-breach"
+  },
+  {
+   "fecha": "2026-11-24T19:30:00.000Z",
+   "categoria": "Geopolítica",
+   "fuente": "therecord.media",
+   "titulo": "California privacy agency director Kemp to leave after two-year tenure",
+   "resumen": "The director of the trailblazing California Privacy Protection Agency announced his departure following implementation of a first-in-the-nation platform allowing consumers to easily opt out of data sharing.",
+   "link": "https://therecord.media/california-privacy-agency-kemp"
+  },
+  {
+   "fecha": "2026-11-24T17:49:00.000Z",
+   "categoria": "Geopolítica",
+   "fuente": "therecord.media",
+   "titulo": "Lawmakers warn ID verification companies to bolster security after September hack",
+   "resumen": "A bicameral, bipartisan letter from lawmakers said identity verification companies still have significant security work to do in the wake of a data breach at IDscan in September.",
+   "link": "https://therecord.media/idscan-data-breach-warning-congressional-letter"
+  },
+  {
+   "fecha": "2026-11-24T16:00:00.000Z",
+   "categoria": "Geopolítica",
+   "fuente": "therecord.media",
+   "titulo": "Carnegie Endowment for International Peace says third-party breach leaked donation info",
+   "resumen": "Some donors to the Carnegie Endowment for International Peace had their information leaked due to a cyberattack on a third-party vendor named Soapbox Engage.",
+   "link": "https://therecord.media/carnegie-endowment-data-breach"
+  },
+  {
+   "fecha": "2026-11-24T15:00:00.000Z",
+   "categoria": "Geopolítica",
+   "fuente": "therecord.media",
+   "titulo": "CISA warns of exploited N-able bug as company restores email platform",
+   "resumen": "The U.S. cyber agency is giving government departments until Thanksgiving to patch a vulnerability impacting a critical email security platform that blocks spam, malware and other threats.",
+   "link": "https://therecord.media/cisa-nable-cybersecurity-bug"
+  },
+  {
+   "fecha": "2026-11-23T18:37:00.000Z",
+   "categoria": "Geopolítica",
+   "fuente": "therecord.media",
+   "titulo": "Signal blocks screenshots by Apple, Google operating systems to protect data from AI agents",
+   "resumen": "Google’s Gemini Intelligence and Apple's Siri AI \"are changing this environment in a way that’s making it increasingly hostile to privacy,\" Signal said.",
+   "link": "https://therecord.media/signal-no-screenshots-by-apple-google-operating-systems"
+  },
+  {
+   "fecha": "2026-11-23T18:30:00.000Z",
+   "categoria": "Geopolítica",
+   "fuente": "therecord.media",
+   "titulo": "FBI reportedly facing second data breach involving National Crime Information Center",
+   "resumen": "The FBI is reportedly investigating a data breach involving the National Crime Information Center, a database used by U.S. law enforcement agencies that contains information on criminals, fugitives and missing people.",
+   "link": "https://therecord.media/fbi-cyberattack-data-breach"
+  },
+  {
+   "fecha": "2026-11-23T17:14:00.000Z",
+   "categoria": "Geopolítica",
+   "fuente": "therecord.media",
+   "titulo": "CrowdStrike to purchase Zscaler for $43.9 billion",
+   "resumen": "“We see a path to become the largest AI safety and security company the world has ever seen,” CrowdStrike CEO George Kurtz said.",
+   "link": "https://therecord.media/crowdstrike-zscaler"
+  },
+  {
+   "fecha": "2026-11-23T15:45:00.000Z",
+   "categoria": "Geopolítica",
+   "fuente": "therecord.media",
+   "titulo": "Norway says hackers exploited Microsoft security flaw to attack energy firms Equinor, Skagerak Energi",
+   "resumen": "Norwegian energy companies Equinor and Skagerak Energi were affected by a Microsoft cloud security vulnerability that hackers have exploited to target sensitive credentials, Norway's cybersecurity authorities said.",
+   "link": "https://therecord.media/norway-microsoft-cyberattack-equinor"
+  },
+  {
+   "fecha": "2026-11-23T15:14:00.000Z",
+   "categoria": "Geopolítica",
+   "fuente": "therecord.media",
+   "titulo": "'Overwhelming' support leads Trump to lock in Davies for national cyber czar",
+   "resumen": "The Pentagon's chief information officer, who has filled in as the acting national cyber director, is the president's likely pick for the full nomination.",
+   "link": "https://therecord.media/kirsten-davies-trump-intends-nominate-national-cyber-director"
+  },
+  {
+   "fecha": "2026-11-30T06:30:00.000Z",
+   "categoria": "Defensa",
+   "fuente": "defensa.com",
+   "titulo": "Grecia e Israel negocian otros 1.000 millones de euros en acuerdos de defensa",
+   "resumen": "Grecia e Israel &nbsp;habrían abierto conversaciones para cerrar hasta 1.000 millones de euros en nuevos acuerdos de defensa, mediante los cuales la tecnología israelí cubrirá necesidades de defensa griegas en los campos de la guerra electr",
+   "link": "http://www.defensa.com/otan-y-europa/grecia-israel-negocian-otros-1-000-millones-euros-acuerdos"
+  },
+  {
+   "fecha": "2026-11-30T03:20:00.000Z",
+   "categoria": "Defensa",
+   "fuente": "defensa.com",
+   "titulo": "K-DEX de Corea del Sur suma en la misma feria a las anteriores DX Korea y KADEX",
+   "resumen": "El KINTEX Exhibition Center, cerca de Seúl, integrará las ferias DX Korea y KADEX, canceladas tras cambios de previsión. Los promotores, entre ellos la Korea Defense Industry Association y el Ministerio de Defensa Nacional, prevén más de 50",
+   "link": "http://www.defensa.com/africa-asia-pacifico/k-dex-corea-sur-suma-misma-feria-anteriores-dx-korea-kadex"
+  },
+  {
+   "fecha": "2026-11-30T01:00:00.000Z",
+   "categoria": "Defensa",
+   "fuente": "breakingdefense.com",
+   "titulo": "New regional alliances are forming, and how the GCC can expand its local industry",
+   "resumen": "Middle East Bureau Chief Agnes Helou breaks down new relationships that are forming in the region.",
+   "link": "https://breakingdefense.com/2026/11/new-regional-alliances-are-forming-and-how-the-gcc-can-expand-its-local-industry/"
+  },
+  {
+   "fecha": "2026-11-29T22:14:00.000Z",
+   "categoria": "Defensa",
+   "fuente": "defensa.com",
+   "titulo": "La US Navy invierte 1.030 millones de euros en tres aviones de prueba E-130J Phoenix II para relevar al \"avión del juicio final\" E-6B",
+   "resumen": "La US Navy ha adjudicado a Northrop Grumman una modificación de contrato de 1.130 millones de dólares (unos 1.030 millones de euros) para diseñar, desarrollar y entregar tres aviones de demostración E-130J Phoenix II y sus repuestos inicial",
+   "link": "http://www.defensa.com/otan-y-europa/us-navy-invierte-1-030-millones-euros-tres-aviones-prueba-130j"
+  },
+  {
+   "fecha": "2026-11-29T22:00:00.000Z",
+   "categoria": "Defensa",
+   "fuente": "zona-militar.com",
+   "titulo": "Embraer apunta a África y América Latina con ventas de gobierno a gobierno del KC-390 y el A-29 Super Tucano",
+   "resumen": "Con el objetivo de ampliar sus exportaciones y llegar a nuevos clientes en África y América Latina, la compañía brasileña Embraer firmó el 25 de noviembre un acuerdo marco con ALADA, empresa estatal de Brasil especializada en el desarrollo ",
+   "link": "https://www.zona-militar.com/2026/11/29/embraer-apunta-a-africa-y-america-latina-con-ventas-de-gobierno-a-gobierno-del-kc-390-y-el-a-29-super-tucano/"
+  },
+  {
+   "fecha": "2026-11-29T21:16:00.000Z",
+   "categoria": "Defensa",
+   "fuente": "defensa.com",
+   "titulo": "Debemos prepararnos para la guerra en Europa",
+   "resumen": "La percepción de seguridad en el Continente europeo ha sufrido una metamorfosis radical en el último año. Tras décadas de priorizar el dividendo de la paz y reducir los presupuestos de defensa territorial, la proliferación de tácticas híbri",
+   "link": "http://www.defensa.com/opinion/debemos-prepararnos-para-guerra"
+  },
+  {
+   "fecha": "2026-11-29T21:00:00.000Z",
+   "categoria": "Defensa",
+   "fuente": "zona-militar.com",
+   "titulo": "Chile alcanzó el nivel de 2 de catalogación OTAN: un hito que puede proyectar su Industria de Defensa Nacional",
+   "resumen": "El reconocimiento de Chile como país de Nivel 2 (Tier 2) del Sistema de Catalogación de la OTAN constituye un avance que, aunque tiene un carácter eminentemente logístico, puede generar efectos relevantes en el desarrollo de la industria de",
+   "link": "https://www.zona-militar.com/2026/11/29/chile-alcanzo-el-nivel-de-2-de-catalogacion-otan-un-hito-que-puede-proyectar-su-industria-de-defensa-nacional/"
+  },
+  {
+   "fecha": "2026-11-29T20:34:00.000Z",
+   "categoria": "Defensa",
+   "fuente": "defensa.com",
+   "titulo": "50 años de aeronaves de la Policía Nacional: del Alouette II al PC-24",
+   "resumen": "El pasado 13 de noviembre se celebró el 50 aniversario de la creación de la Unidad Aérea de la Policía Nacional , que a lo largo de estos años ha empleado aeronaves que van desde los iniciales helicópteros Aérospatiale SA-318C Alouette II i",
+   "link": "http://www.defensa.com/galeria/n-50-anos-aeronaves-policia-nacional-alouette-ii-pc-24"
+  },
+  {
+   "fecha": "2026-11-29T20:00:00.000Z",
+   "categoria": "Defensa",
+   "fuente": "zona-militar.com",
+   "titulo": "Helicópteros, KC-390 y sistemas antidrones: el giro contractual que redefine la modernización militar de Colombia",
+   "resumen": "Tres proyectos clave de las Fuerzas Militares de Colombia atraviesan un momento decisivo con el cambio de gobierno: la compra de 19 helicópteros para el Ejército avanza entre cuestionamientos; el contrato de dos transportes Embraer KC-390 e",
+   "link": "https://www.zona-militar.com/2026/11/29/helicopteros-kc-390-y-sistemas-antidrones-el-giro-contractual-que-redefine-la-modernizacion-militar-de-colombia/"
+  },
+  {
+   "fecha": "2026-11-28T21:00:00.000Z",
+   "categoria": "Defensa",
+   "fuente": "zona-militar.com",
+   "titulo": "El Ejército Brasileño impulsa el desarrollo de nuevos drones armados y sistemas no tripulados",
+   "resumen": "El Ejército Brasileño viene ampliando su participación en el desarrollo de sistemas no tripulados en colaboración con empresas de la Base Industrial de Defensa. Las iniciativas abarcan vehículos terrestres operados a distancia, sistemas aér",
+   "link": "https://www.zona-militar.com/2026/11/28/el-ejercito-brasileno-impulsa-el-desarrollo-de-nuevos-drones-armados-y-sistemas-no-tripulados/"
+  },
+  {
+   "fecha": "2026-11-28T20:30:00.000Z",
+   "categoria": "Defensa",
+   "fuente": "defensa.com",
+   "titulo": "Estados Unidos compra los primeros drones Squire de Regent: un \"hidroavión\" autónomo que vigilará Oriente Medio en 2027",
+   "resumen": "El Squire , que ya analizamos como una posible revolución del combate aeronaval , tiene su primer cliente militar. La estadounidense Regent Craft ha confirmado el primer contrato de producción de este dron híbrido-eléctrico que navega, se e",
+   "link": "http://www.defensa.com/otan-y-europa/estados-unidos-compra-primeros-drones-squire-regent-hidroavion"
+  },
+  {
+   "fecha": "2026-11-28T20:00:00.000Z",
+   "categoria": "Defensa",
+   "fuente": "zona-militar.com",
+   "titulo": "De Córdoba a Jerusalén: a 37 años del día en que Israel evaluó al IA-63 Pampa",
+   "resumen": "Tras su presentación en el Salón de Le Bourget, dos prototipos del IA-63 Pampa llegaron a Israel en junio de 1989 para que la Fuerza Aérea Israelí evaluara al entrenador argentino como posible reemplazo de sus Fouga Magister. El viaje daba ",
+   "link": "https://www.zona-militar.com/2026/11/28/de-cordoba-a-jerusalen-a-37-anos-del-dia-en-que-israel-evaluo-al-ia-63-pampa/"
+  },
+  {
+   "fecha": "2026-11-28T19:00:00.000Z",
+   "categoria": "Defensa",
+   "fuente": "zona-militar.com",
+   "titulo": "El Ejército Argentino evaluará dos propuestas para la modernización de sus vehículos blindados TAM VCTP",
+   "resumen": "Tras incorporar un segundo escuadrón de tanques TAM 2C-A2, el Ejército Argentino estudia cómo avanzar con la modernización de los vehículos blindados VCTP que transportan a la infantería mecanizada. Una de las posibilidades es llevar dos pr",
+   "link": "https://www.zona-militar.com/2026/11/28/el-ejercito-argentino-evaluara-dos-propuestas-para-la-modernizacion-de-sus-vehiculos-blindados-tam-vctp/"
+  },
+  {
+   "fecha": "2026-11-28T18:38:59.000Z",
+   "categoria": "Defensa",
+   "fuente": "twz.com",
+   "titulo": "Ukrainian Mothership That Launched Benghazi Sea Drone Attacks Hunted By Russia: Report",
+   "resumen": "Russia is reportedly stepping up efforts to find the mothership Ukraine said it used to launch uncrewed surface vessels (USVs) to strike ships in and near a port in Libya. Security at the Benghazi facility is also being beefed up to help pr",
+   "link": "https://www.twz.com/news-features/ukrainian-mothership-that-launched-benghazi-sea-drone-attacks-hunted-by-russia-report"
+  },
+  {
+   "fecha": "2026-11-28T18:00:00.000Z",
+   "categoria": "Defensa",
+   "fuente": "zona-militar.com",
+   "titulo": "Es presentado el primero de 15 nuevos Leonardo M-346 para la Frecce Tricolori, el Escuadrón Acrobático de la Fuerza Aérea Italiana",
+   "resumen": "La renovación de la unidad Frecce Tricolori, mismo que se erige como el escuadrón acrobático de la Fuerza Aérea Italiana, ha alcanzado un nuevo hito con la presentación oficial del primero de los 15 nuevos aviones Leonardo M-346 PAN que ree",
+   "link": "https://www.zona-militar.com/2026/11/28/es-presentado-el-primero-de-15-nuevos-leonardo-m-346-para-la-frecce-tricolori-el-escuadron-acrobatico-de-la-fuerza-aerea-italiana/"
+  },
+  {
+   "fecha": "2026-11-27T22:43:10.000Z",
+   "categoria": "Defensa",
+   "fuente": "zona-militar.com",
+   "titulo": "Helisul presentó en BID su propuesta para modernizar la aviónica del A-29 Super Tucano de la Fuerza Aérea Brasileña",
+   "resumen": "La modernización de la aviónica de los A-29 Super Tucano de la Fuerza Aérea Brasileña (FAB) comienza a despertar el interés de distintas empresas de la Base Industrial de Defensa, que buscan participar en la actualización de una de las prin",
+   "link": "https://www.zona-militar.com/2026/11/27/helisul-presento-en-bid-su-propuesta-para-modernizar-la-avionica-del-a-29-super-tucano-de-la-fuerza-aerea-brasilena/"
+  },
+  {
+   "fecha": "2026-11-27T22:31:00.000Z",
+   "categoria": "Defensa",
+   "fuente": "twz.com",
+   "titulo": "Bunker Talk: Let’s Talk About All The Things We Did And Didn’t Cover This Week",
+   "resumen": "Welcome to Bunker Talk. This is a weekend open discussion post for the best commenting crew on the net, in which we can chat about all the stuff that went on this week that we didn’t cover. We can also talk about the stuff we did or whateve",
+   "link": "https://www.twz.com/news-features/bunker-talk-lets-talk-about-all-the-things-we-did-and-didnt-cover-this-week-217"
+  },
+  {
+   "fecha": "2026-11-27T21:30:00.000Z",
+   "categoria": "Defensa",
+   "fuente": "defensa.com",
+   "titulo": "Malasia quiere otros 36 cañones ligeros de KNDS: el plan para ampliar su artillería de 105 mm",
+   "resumen": "Malasia ha entregado a KNDS una carta de intenciones para la posible adquisición de 36 sistemas de artillería ligera 105LG, una operación que contempla la participación de su industria nacional en el montaje y la integración de los cañones.",
+   "link": "http://www.defensa.com/africa-asia-pacifico/malasia-quiere-otros-36-canones-ligeros-knds-plan-para-ampliar"
+  },
+  {
+   "fecha": "2026-11-27T21:14:53.000Z",
+   "categoria": "Defensa",
+   "fuente": "zona-militar.com",
+   "titulo": "El Ministerio de Defensa oficializó al ATMOS como el nuevo sistema de artillería del Ejército Argentino",
+   "resumen": "El Ministerio de Defensa oficializó la selección del sistema de artillería autopropulsada ATMOS de 155 mm y 52 calibres, desarrollado por la empresa israelí Elbit Systems, como parte del proceso de modernización de los medios de apoyo de fu",
+   "link": "https://www.zona-militar.com/2026/11/27/el-ministerio-de-defensa-oficializo-al-atmos-como-el-nuevo-sistema-de-artilleria-del-ejercito-argentino/"
+  },
+  {
+   "fecha": "2026-11-27T21:03:00.000Z",
+   "categoria": "Defensa",
+   "fuente": "defensa.com",
+   "titulo": "Revista DEFENSA edición diciembre 2026",
+   "resumen": "F110, el buen rumbo de la apuesta de la Armada por&nbsp;fragatas técnicamente muy avanzadas Las F-110 , que sobresalen por su baja firma acústica y radárica, se concibieron como escoltas polivalentes, en los que destaca su potencial antisub",
+   "link": "http://www.defensa.com/revista-defensa/revista-defensa-edicion-diciembre-2026"
+  },
+  {
+   "fecha": "2026-11-27T20:28:44.000Z",
+   "categoria": "Defensa",
+   "fuente": "twz.com",
+   "titulo": "Unique AIM-9X Sidewinders Now Seen On USAF F-35As In The Middle East",
+   "resumen": "U.S. Air Force F-35A Joint Strike Fighters in the Middle East have started carrying AIM-9X Sidewinders painted almost entirely white or light gray. This is a scheme that does not appear to have been previously seen on these missiles. This, ",
+   "link": "https://www.twz.com/air/unique-aim-9x-sidewinders-now-seen-on-usaf-f-35as-in-the-middle-east"
+  },
+  {
+   "fecha": "2026-11-26T21:10:00.000Z",
+   "categoria": "Defensa",
+   "fuente": "zona-militar.com",
+   "titulo": "El Ejército Argentino proyecta contar con sus primeros sistemas de artillería ATMOS durante la primer mitad de 2027",
+   "resumen": "En el marco de la finalización del Ejercicio Conjunto Fénix 2026, el ministro de Defensa, Carlos Presti, confirmó que el Ejército Argentino espera recibir sus primeros sistemas de artillería autopropulsada ATMOS durante el primer semestre d",
+   "link": "https://www.zona-militar.com/2026/11/26/el-ejercito-argentino-proyecta-contar-con-sus-primeros-sistemas-de-artilleria-atmos-durante-la-primer-mitad-de-2027/"
+  },
+  {
+   "fecha": "2026-11-26T21:00:00.000Z",
+   "categoria": "Defensa",
+   "fuente": "zona-militar.com",
+   "titulo": "Uno de los patrulleros británicos que operan en Malvinas sería equipado con nuevos helicópteros no tripulados",
+   "resumen": "La posibilidad de ampliar el alcance de las misiones de vigilancia marítima de los patrulleros británicos clase River Batch 2 ha cobrado fuerza tras la experiencia operativa de la Real Armada británica (Royal Navy) con sus nuevos helicópter",
+   "link": "https://www.zona-militar.com/2026/11/26/uno-de-los-patrulleros-britanicos-que-operan-en-malvinas-seria-equipado-con-nuevos-helicopteros-no-tripulados/"
+  },
+  {
+   "fecha": "2026-11-26T20:53:29.000Z",
+   "categoria": "Defensa",
+   "fuente": "zona-militar.com",
+   "titulo": "Diez bases de ocho países: Argentina comparte la isla 25 de Mayo en la Antártida con la rusa Bellingshausen y la china Gran Muralla",
+   "resumen": "En una isla de la Antártida que la Argentina reclama como propia funcionan diez bases de ocho países durante el invierno austral. En la isla 25 de Mayo, llamada Rey Jorge por otras naciones, la base argentina Carlini convive con la rusa Bel",
+   "link": "https://www.zona-militar.com/2026/11/26/diez-bases-de-ocho-paises-argentina-comparte-la-isla-25-de-mayo-en-la-antartida-con-la-rusa-bellingshausen-y-la-china-gran-muralla/"
+  },
+  {
+   "fecha": "2026-11-26T20:15:00.000Z",
+   "categoria": "Defensa",
+   "fuente": "zona-militar.com",
+   "titulo": "El arribo de los primeros helicópteros UH-60L Black Hawk del Ejército Argentino al país ya tiene fecha",
+   "resumen": "La llegada de los primeros dos helicópteros Sikorsky UH-60 Black Hawk destinados al Ejército Argentino ya tiene fecha. Según confirmó durante la jornada de hoy el ministro de Defensa, el teniente general Carlos Alberto Presti, las aeronaves",
+   "link": "https://www.zona-militar.com/2026/11/26/el-ejercito-argentino-recibira-sus-dos-primeros-helicopteros-black-hawk-el-proximo-18-de-diciembre/"
+  },
+  {
+   "fecha": "2026-11-26T19:50:00.000Z",
+   "categoria": "Defensa",
+   "fuente": "defensa.com",
+   "titulo": "S2Grupo se alía con Airbus para blindar la ciberseguridad de los aviones y plataformas militares europeas",
+   "resumen": "S2Grupo , compañía española especializada en ciberseguridad, ciberinteligencia y ciberdefensa, ha alcanzado un acuerdo estratégico con Airbus Defence and Space . El pacto establece un marco de colaboración entre ambas empresas en cibersegur",
+   "link": "http://www.defensa.com/cyberseguridad/s2grupo-alia-airbus-para-blindar-ciberseguridad-aviones-europeas"
+  },
+  {
+   "fecha": "2026-11-26T19:00:00.000Z",
+   "categoria": "Defensa",
+   "fuente": "zona-militar.com",
+   "titulo": "Con 2.000 efectivos movilizados, las Fuerzas Armadas desarrollan la fase final del Ejercicio Conjunto Fénix en Buenos Aires",
+   "resumen": "Con la participación de alrededor de 2.000 efectivos y un amplio despliegue de medios terrestres, navales y aéreos, las Fuerzas Armadas Argentinas desarrollan durante esta semana el Ejercicio Conjunto Fénix 2026 en Puerto Belgrano y Batería",
+   "link": "https://www.zona-militar.com/2026/11/26/con-2-000-efectivos-movilizados-las-fuerzas-armadas-desarrollan-la-fase-final-del-ejercicio-conjunto-fenix-en-buenos-aires/"
+  },
+  {
+   "fecha": "2026-11-25T22:37:00.000Z",
+   "categoria": "Defensa",
+   "fuente": "defensa.com",
+   "titulo": "El navío de los Estados Unidos USS \"Lewis B. Puller\" será sometido a trabajos de mantenimiento en Málaga",
+   "resumen": "En el dique de Levante del puerto de Málag a se puede ver el curioso navío de la Marina de Estados Unidos (US Navy) USS \"Lewis B. Puller\" , en esta ocasión, además de para descanso de la dotación y reaprovisionamiento, va a ser sometido a t",
+   "link": "http://www.defensa.com/otan-y-europa/navio-estados-unidos-uss-lewis-b-puller-sera-sometido-trabajos"
+  },
+  {
+   "fecha": "2026-11-25T22:00:00.000Z",
+   "categoria": "Defensa",
+   "fuente": "zona-militar.com",
+   "titulo": "Misión cumplida: el primer submarino modernizado de la Marina de Guerra del Perú completó su despliegue en EE.UU. con su regreso al Callao",
+   "resumen": "A través de la publicación de un breve comunicado en canales oficiales, la Marina de Guerra del Perú confirmó que su primer submarino Tipo 209/1200 modernizado ha completado su despliegue en los EE.UU. tras la culminación del ejercicio SUBD",
+   "link": "https://www.zona-militar.com/2026/11/25/mision-cumplida-el-primer-submarino-modernizado-de-la-marina-de-guerra-del-peru-completo-su-despliegue-en-ee-uu-con-su-regreso-al-callao/"
+  },
+  {
+   "fecha": "2026-11-25T21:26:00.000Z",
+   "categoria": "Defensa",
+   "fuente": "twz.com",
+   "titulo": "Bunker Talk: Have A Magical Turkey Day Edition!",
+   "resumen": "I hope everyone who celebrates has a great Thanksgiving. I am thankful for all of you! Enjoy a relaxing day and time with friends and family. This week’s caption reads: The family fallout shelter represents the public policy assumptions of ",
+   "link": "https://www.twz.com/news-features/bunker-talk-have-a-magical-turkey-day-edition"
+  },
+  {
+   "fecha": "2026-11-25T21:00:00.000Z",
+   "categoria": "Defensa",
+   "fuente": "zona-militar.com",
+   "titulo": "La Marina de Brasil ordenaría la construcción de su quinta fragata Tamandaré durante el próximo mes de diciembre",
+   "resumen": "Una investigación del corresponsal de Zona Militar en Brasil, Angelo Nicolaci, junto a proveedores del programa indica que los procedimientos para la incorporación de la quinta unidad ya están concluidos, restando la formalización de la ade",
+   "link": "https://www.zona-militar.com/2026/11/25/la-marina-de-brasil-ordenaria-la-construccion-de-su-quinta-fragata-tamandare-durante-el-proximo-mes-de-diciembre/"
+  },
+  {
+   "fecha": "2026-11-25T20:47:03.000Z",
+   "categoria": "Defensa",
+   "fuente": "twz.com",
+   "titulo": "Drone Threats Prompt RAF To Install Netting At Bases To Protect Aircraft: Reports",
+   "resumen": "Faced with increasing threats from drones, the Royal Air Force (RAF) is reportedly increasing passive defensive measures to protect its aircraft. The service is setting up protective netting for planes that cannot be placed in hangars or ha",
+   "link": "https://www.twz.com/news-features/drone-threats-prompt-raf-to-install-netting-at-bases-to-protect-aircraft-reports"
+  },
+  {
+   "fecha": "2026-11-25T20:45:58.000Z",
+   "categoria": "Defensa",
+   "fuente": "navalnews.com",
+   "titulo": "Australia Receives First Virginia-Class Submarine Simulator at HMAS Stirling",
+   "resumen": "Australia has received its first Virginia-class submarine training systems, including the VSCOT ship control simulator, at HMAS Stirling under AUKUS. Australian Submarine Agency press release A coordinated effort spanning air, land and sea ",
+   "link": "https://www.navalnews.com/naval-news/2026/11/australia-first-virginia-class-submarine-simulator-hmas-stirling/"
+  },
+  {
+   "fecha": "2026-11-24T22:39:54.000Z",
+   "categoria": "Defensa",
+   "fuente": "twz.com",
+   "titulo": "Lynx KF41 Fighting Vehicles, Newly Arrived In Ukraine, Will Take On Counter-Drone Mission",
+   "resumen": "Ukraine has finally received its first batch of Lynx KF41 Infantry Fighting Vehicles from Germany. While the role of armor in the Ukraine war has been drastically diminished due to the proliferation of drone threats, it’s somewhat ironic th",
+   "link": "https://www.twz.com/land/lynx-kf41-fighting-vehicles-newly-arrived-in-ukraine-will-take-on-counter-drone-mission"
+  },
+  {
+   "fecha": "2026-11-24T22:00:00.000Z",
+   "categoria": "Defensa",
+   "fuente": "zona-militar.com",
+   "titulo": "La Ministerio de Defensa fija 2027 para la puesta en funciones del radar INVAP RPA-240T emplazado en Tierra del Fuego",
+   "resumen": "Con la reciente publicación del Informe N°146 de la Jefatura de Gabinete de Ministros (JGM) dirigido al Congreso, el Ministerio de Defensa ha confirmado que la Argentina continúa avanzando con el establecimiento de un nuevo radar RPA-240T e",
+   "link": "https://www.zona-militar.com/2026/11/24/el-ministerio-de-defensa-confirmo-avances-en-la-instalacion-de-un-radar-rpa-200-en-tierra-del-fuego/"
+  },
+  {
+   "fecha": "2026-11-24T21:24:50.000Z",
+   "categoria": "Defensa",
+   "fuente": "twz.com",
+   "titulo": "Seoul Scrambles F-15Ks As Russian Warplanes Come Within Seconds Of Crossing Into South Korean Airspace",
+   "resumen": "Russian military aircraft came exceptionally close to South Korean sovereign airspace on November 24, prompting an emergency response from Seoul and a formal diplomatic protest to Moscow. The encounter unfolded as Russia’s Aerospace Forces ",
+   "link": "https://www.twz.com/air/seoul-scrambles-f-15ks-as-russian-warplanes-come-within-seconds-of-crossing-into-south-korean-airspace"
+  },
+  {
+   "fecha": "2026-11-24T21:17:04.000Z",
+   "categoria": "Defensa",
+   "fuente": "zona-militar.com",
+   "titulo": "La industria de Defensa de Brasil muestra sus nuevas capacidades: drones, misiles y vehículos blindados en la 9.ª Mostra BID",
+   "resumen": "El corresponsal de Zona Militar en Brasil, Angelo Nicolaci, se encuentra en Brasilia para seguir las novedades de la Base Industrial de Defensa brasileña, en una edición marcada por la presencia de sistemas no tripulados, la evolución de pl",
+   "link": "https://www.zona-militar.com/2026/11/24/la-industria-de-defensa-de-brasil-muestra-sus-nuevas-capacidades-drones-misiles-y-vehiculos-blindados-en-la-9-a-mostra-bid/"
+  },
+  {
+   "fecha": "2026-11-24T20:30:00.000Z",
+   "categoria": "Defensa",
+   "fuente": "defensa.com",
+   "titulo": "Entra en servicio el cuarto de los submarinos de ataque de la clase Suffren de la Marina Nacional de Francia",
+   "resumen": "El cuarto submarino de ataque de propulsión nuclear (SSN) de la clase Suffren de la Marina Nacional francesa, el \"De Grasse\", fue admitido oficialmente al servicio activo.&nbsp;",
+   "link": "http://www.defensa.com/defensa-naval/entra-servicio-cuarto-submarinos-ataque-clase-suffren-marina"
+  },
+  {
+   "fecha": "2026-11-24T20:15:00.000Z",
+   "categoria": "Defensa",
+   "fuente": "militaryembedded.com",
+   "titulo": "DARPA provides proof of concept for in-space assembly of large systems",
+   "resumen": "ARLINGTON, Va. The U.S. Defense Advanced Research Projects Agency (DARPA) Novel Orbital and Moon Manufacturing, Materials, and Mass-efficient Design (NOM4D, called \"NOMAD\") -- a project meant to provide proof of concept to inform future spa",
+   "link": "https://militaryembedded.com/comms/satellites/darpa-provides-proof-of-concept-for-in-space-assembly-of-large-systems"
+  },
+  {
+   "fecha": "2026-11-23T22:12:53.000Z",
+   "categoria": "Defensa",
+   "fuente": "twz.com",
+   "titulo": "Did Ukraine Use A Mothership To Launch Its Sea Drone Attack On Russian Ships in Benghazi?",
+   "resumen": "The uncrewed surface vessels (USVs) that attacked a Russian Navy corvette and a cargo ship on Sunday were launched from a mothership at sea, the Security Service of Ukraine (SBU) claimed on Monday . The SBU’s comments appear to be the first",
+   "link": "https://www.twz.com/sea/did-ukraine-use-a-mothership-to-launch-its-sea-drone-attack-on-russian-ships-in-benghazi"
+  },
+  {
+   "fecha": "2026-11-23T21:43:59.000Z",
+   "categoria": "Defensa",
+   "fuente": "breakingdefense.com",
+   "titulo": "$16 billion propulsion mega-contract posted in error, Air Force says",
+   "resumen": "The Air Force is planning to award the $16.1 billion Advanced Propulsion Acquisition Contract, but has not yet done so, the service told Breaking Defense.",
+   "link": "https://breakingdefense.com/2026/11/propulsion-mega-contract-posted-in-error-air-force-says/"
+  },
+  {
+   "fecha": "2026-11-23T21:19:50.000Z",
+   "categoria": "Defensa",
+   "fuente": "zona-militar.com",
+   "titulo": "Mientras avanza con la transición del Abrams al Stryker, el US Army aseguró un nuevo contrato de apoyo por más de US$ 330 millones para sus flota de 8×8",
+   "resumen": "El Ejército de Estados Unidos (US Army) adjudicó a General Dynamics Land Systems un nuevo contrato por US$ 332,5 millones destinado a brindar servicios de sostenimiento a la familia de vehículos de combate blindado a rueda (VCBR) 8×8 Stryke",
+   "link": "https://www.zona-militar.com/2026/11/23/mientras-avanza-con-la-transicion-del-abrams-al-stryker-el-us-army-aseguro-un-nuevo-contrato-de-apoyo-por-mas-de-us-330-millones-para-sus-flota-de-8x8/"
+  },
+  {
+   "fecha": "2026-11-23T20:50:00.000Z",
+   "categoria": "Defensa",
+   "fuente": "defensa.com",
+   "titulo": "El radar Sea Giraffe 1X dotará de capacidad contra UAS a las patrulleras manejadas remotamente de la Real Marina británica",
+   "resumen": "La Real Marina británica ha adjudicado a Saab un contrato de 15 millones de libras para dotar a sus nuevos vehículos navales de superficie no tripulados con el sistema de radar Sea Giraffe 1X , como parte del desarrollo de una capacidad aut",
+   "link": "http://www.defensa.com/defensa-naval/saab-dotara-capacidad-contra-uas-radar-sea-giraffe-1x-manejadas"
+  },
+  {
+   "fecha": "2026-11-23T20:03:19.000Z",
+   "categoria": "Defensa",
+   "fuente": "zona-militar.com",
+   "titulo": "El Ejército Argentino exhibió al tanque TAM 2C-A2 modificado con una nueva red anti-drones",
+   "resumen": "Durante la ceremonia central por el Día de Arsenales, el Ejército Argentino exhibió a uno de sus nuevos tanques TAM 2C-A2 equipado con una red anti-drones. La modificación forma parte de pruebas que realizará la institución a los fines de m",
+   "link": "https://www.zona-militar.com/2026/11/23/el-ejercito-argentino-exhibio-al-tanque-tam-2c-a2-modificado-con-una-nueva-red-anti-drones/"
+  },
+  {
+   "fecha": "2026-11-23T19:45:00.000Z",
+   "categoria": "Defensa",
+   "fuente": "breakingdefense.com",
+   "titulo": "Colombia races for counter-drone tech as militant groups embrace drones as frontline weapons",
+   "resumen": "“As knowledge of drone tactics proliferates faster than governments can deploy countermeasures, it seems likely we will begin to see them crop up in more countries in the region,” one analyst told Breaking Defense.",
+   "link": "https://breakingdefense.com/2026/11/colombia-races-for-counter-drone-tech-as-militant-groups-embrace-drones-as-frontline-weapons/"
+  },
+  {
+   "fecha": "2026-11-29T22:00:00.000Z",
+   "categoria": "Argentina",
+   "fuente": "iprofesional.com",
+   "titulo": "Por debajo de los $430.000: los 3 celulares más vendidos en Mercado Libre",
+   "resumen": "El comprador promedio privilegia el precio, la financiación y las prestaciones básicas por encima de la potencia o de funciones avanzadas.",
+   "link": "https://www.iprofesional.com/tecnologia/470226-3-celulares-mas-vendidos-en-mercado-libre-argentina-en-noviembre-2026"
+  },
+  {
+   "fecha": "2026-11-29T13:54:00.000Z",
+   "categoria": "Argentina",
+   "fuente": "iprofesional.com",
+   "titulo": "La trampa de ChatGPT: te resuelve todo, pero apaga el 55% de tu cerebro",
+   "resumen": "Un estudio del MIT puso nombre al costo oculto de delegar el pensamiento en la IA. De acuerdo a los resultados, se convierte en asunto de Estado",
+   "link": "https://www.iprofesional.com/tecnologia/470381-la-trampa-de-chatgpt-te-resuelve-todo-pero-apaga-el-55-de-tu-cerebro"
+  },
+  {
+   "fecha": "2026-11-29T06:11:00.000Z",
+   "categoria": "Argentina",
+   "fuente": "ambito.com",
+   "titulo": "Dólar hoy: a cuánto cotiza este domingo 29 de noviembre",
+   "resumen": "Conocé las cotizaciones dólar blue, el oficial, el MEP y el CCL.",
+   "link": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-domingo-29-noviembre-n6350455"
+  },
+  {
+   "fecha": "2026-11-29T06:11:00.000Z",
+   "categoria": "Argentina",
+   "fuente": "ambito.com",
+   "titulo": "Dólar blue hoy: a cuánto opera este domingo 29 de noviembre",
+   "resumen": "Conocé las cotizaciones dólar blue, el oficial, el MEP y el CCL.",
+   "link": "https://www.ambito.com/finanzas/dolar-blue-hoy-cuanto-opera-este-domingo-29-noviembre-n6350456"
+  },
+  {
+   "fecha": "2026-11-28T14:22:00.000Z",
+   "categoria": "Argentina",
+   "fuente": "iprofesional.com",
+   "titulo": "Si te roban el celular, estos son los pasos para proteger tus cuentas y WhatsApp",
+   "resumen": "Qué hacer inmediatamente para proteger tus datos, bloquear accesos bancarios y evitar que usen tus cuentas de Mercado Pago, MODO o homebanking",
+   "link": "https://www.iprofesional.com/tecnologia/470353-robo-celular-como-bloquear-cuentas-bancarias-mercado-pago"
+  },
+  {
+   "fecha": "2026-11-28T10:50:00.000Z",
+   "categoria": "Argentina",
+   "fuente": "iprofesional.com",
+   "titulo": "El icónico Tamagotchi está de vuelta: cuántos días puede vivir y cuánto sale",
+   "resumen": "La mascota virtual tiene más de 30 años en el mercado y continúa sumando adeptos. Los distintos modelos y qué tener en cuenta al comprarlos",
+   "link": "https://www.iprofesional.com/tecnologia/469849-cuantos-dias-puede-vivir-un-tamagotchi-y-cuanto-sale"
+  },
+  {
+   "fecha": "2026-11-28T07:06:00.000Z",
+   "categoria": "Argentina",
+   "fuente": "ambito.com",
+   "titulo": "Dólar blue hoy: a cuánto opera este sábado 28 de noviembre",
+   "resumen": "Conocé las cotizaciones dólar blue, el oficial, el MEP y el CCL.",
+   "link": "https://www.ambito.com/finanzas/dolar-blue-hoy-cuanto-opera-este-sabado-28-noviembre-n6350293"
+  },
+  {
+   "fecha": "2026-11-28T07:06:00.000Z",
+   "categoria": "Argentina",
+   "fuente": "ambito.com",
+   "titulo": "Dólar hoy: a cuánto cotiza este sábado 28 de noviembre",
+   "resumen": "Conocé las cotizaciones dólar blue, el oficial, el MEP y el CCL.",
+   "link": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-sabado-28-noviembre-n6350292"
+  },
+  {
+   "fecha": "2026-11-27T21:21:00.000Z",
+   "categoria": "Argentina",
+   "fuente": "ambito.com",
+   "titulo": "Dólar: el BCRA retomó las compras, pero las reservas sufrieron la mayor caída semanal en más de 2 meses",
+   "resumen": "La autoridad monetaria adquirió u$s61 millones tras cuatro jornadas sin intervención, en un mercado donde la demanda de cobertura impulsó al mayorista a nuevos máximos históricos. Pese al repunte del oro, el stock de divisas volvió a retroc",
+   "link": "https://www.ambito.com/finanzas/dolar-el-bcra-retomo-las-compras-pero-las-reservas-sufrieron-la-mayor-caida-semanal-mas-2-meses-n6350200"
+  },
+  {
+   "fecha": "2026-11-27T21:18:00.000Z",
+   "categoria": "Argentina",
+   "fuente": "ambito.com",
+   "titulo": "La compra de dólar ahorro trepó 15% en octubre, superó los u$s3.300 millones y creció el atesoramiento \"bajo el colchón\"",
+   "resumen": "Cuatro de cada diez dólares adquiridos por personas y empresas se destinaron a la formación de activos externos, la mayor proporción desde la salida del cepo. Pese a la creciente demanda de cobertura, la cuenta corriente cambiaria anotó su ",
+   "link": "https://www.ambito.com/finanzas/la-compra-dolar-ahorro-trepo-15-octubre-supero-los-us3300-millones-y-crecio-el-atesoramiento-bajo-el-colchon-n6350206"
+  },
+  {
+   "fecha": "2026-11-27T21:00:00.000Z",
+   "categoria": "Argentina",
+   "fuente": "iprofesional.com",
+   "titulo": "Hisense consolida su liderazgo en el mercado de TV pantalla grande en el tercer trimestre",
+   "resumen": "La marca líder a nivel mundial sigue fortaleciendo su posición en el mercado, con nuevos datos de la industria y el reconocimiento de consumidores",
+   "link": "https://www.iprofesional.com/tecnologia/470300-hisense-consolida-liderazgo-mundial-en-mercado-de-televisores-pantalla-grande-en-tercer-trimestre-2026"
+  },
+  {
+   "fecha": "2026-11-27T20:53:00.000Z",
+   "categoria": "Argentina",
+   "fuente": "ambito.com",
+   "titulo": "El dólar blue retrocedió por segunda rueda consecutiva y cerró debajo de los $1.700",
+   "resumen": "La divisa informal cedió $5 este viernes, tras haber tocado un máximo intradiario de $1.730 durante la semana, en la que acumuló un avance de $20. La brecha cambiaria se redujo al 5,6%.",
+   "link": "https://www.ambito.com/finanzas/el-dolar-blue-retrocedio-segunda-rueda-consecutiva-y-cerro-debajo-los-1700-n6350194"
+  },
+  {
+   "fecha": "2026-11-27T19:50:00.000Z",
+   "categoria": "Argentina",
+   "fuente": "iprofesional.com",
+   "titulo": "Empresas petroleras usarán tecnología inédita en el país para producir gas en el mar",
+   "resumen": "El proyecto Alberdi incorporará sistemas submarinos concebidos para 1.500 metros de profundidad a solo 70 metros bajo el mar frente a Tierra del Fuego",
+   "link": "https://www.iprofesional.com/energia/470298-llega-tecnologia-inedita-para-producir-gas-en-el-mar-argentino"
+  },
+  {
+   "fecha": "2026-11-27T19:22:00.000Z",
+   "categoria": "Argentina",
+   "fuente": "ambito.com",
+   "titulo": "Estos son los 38 Cedears que reparten dividendos en dólares en diciembre",
+   "resumen": "Estos Cedears, que replican la cotización de las acciones de grandes compañías y ETF, se adquieren en pesos y se encuentran atados al dólar CCL.",
+   "link": "https://www.ambito.com/finanzas/estos-son-los-38-cedears-que-reparten-dividendos-dolares-diciembre-n6350104"
+  },
+  {
+   "fecha": "2026-11-26T23:12:00.000Z",
+   "categoria": "Argentina",
+   "fuente": "ambito.com",
+   "titulo": "El BCRA encadenó cuatro ruedas sin comprar dólares: ya es la pausa más larga del año",
+   "resumen": "La autoridad monetaria volvió a mantenerse al margen del mercado oficial y completó su mayor racha sin compras desde el inicio del programa de acumulación a principios de 2026. En tanto, las reservas cayeron u$s15 millones, mientras el dóla",
+   "link": "https://www.ambito.com/finanzas/el-bcra-encadeno-cuatro-ruedas-comprar-dolares-ya-es-la-pausa-mas-larga-del-ano-n6349808"
+  },
+  {
+   "fecha": "2026-11-26T20:29:00.000Z",
+   "categoria": "Argentina",
+   "fuente": "iprofesional.com",
+   "titulo": "La FIFA fue víctima de un ciberataque y hackers publicaron documentos internos",
+   "resumen": "El acceso no autorizado permitió a grupos criminales difundir datos confidenciales y expedientes de importancia institucional en el contexto electoral",
+   "link": "https://www.iprofesional.com/tecnologia/470172-la-fifa-fue-victima-de-un-ciberataque-y-hackers-publicaron-documentos-internos"
+  },
+  {
+   "fecha": "2026-11-26T20:04:00.000Z",
+   "categoria": "Argentina",
+   "fuente": "ambito.com",
+   "titulo": "El dólar blue bajó por primera vez en 10 ruedas, pero se mantuvo en los $1.700",
+   "resumen": "El paralelo retrocedió hasta $1.700, aunque acumula una fuerte suba en noviembre. El mayorista también corrigió levemente y la diferencia entre ambas cotizaciones permaneció arriba del 6% por tercera jornada consecutiva.",
+   "link": "https://www.ambito.com/finanzas/el-dolar-blue-primera-vez-10-ruedas-pero-se-mantuvo-los-1700-n6349787"
+  },
+  {
+   "fecha": "2026-11-26T19:09:46.000Z",
+   "categoria": "Argentina",
+   "fuente": "ambito.com",
+   "titulo": "Dólar blue hoy: a cuánto cerró este jueves 26 de noviembre",
+   "resumen": "Conocé las cotizaciones dólar blue, el oficial, el MEP y el CCL.",
+   "link": "https://www.ambito.com/finanzas/dolar-blue-hoy-cuanto-cerro-este-jueves-26-noviembre-n6349769"
+  },
+  {
+   "fecha": "2026-11-26T19:09:35.000Z",
+   "categoria": "Argentina",
+   "fuente": "ambito.com",
+   "titulo": "Dólar hoy: a cuánto cerró este jueves 26 de noviembre",
+   "resumen": "Conocé las cotizaciones dólar blue, el oficial, el MEP y el CCL.",
+   "link": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cerro-este-jueves-26-noviembre-n6349768"
+  },
+  {
+   "fecha": "2026-11-26T18:44:00.000Z",
+   "categoria": "Argentina",
+   "fuente": "iprofesional.com",
+   "titulo": "Anillo inteligente, el gadget viral que busca reemplazar al smartwatch",
+   "resumen": "Aina se propone como reemplazo del teléfono en tareas cotidianas. Cómo funciona el nuevo Smart Ring con pantalla y joystick y cuánto cuesta",
+   "link": "https://www.iprofesional.com/tecnologia/470147-anillo-inteligente-el-gadget-viral-que-busca-reemplazar-al-smartwatch"
+  },
+  {
+   "fecha": "2026-11-25T23:00:00.000Z",
+   "categoria": "Argentina",
+   "fuente": "iprofesional.com",
+   "titulo": "Starlink desafía a las telefónicas con red propia de 15.000 satélites",
+   "resumen": "La compañía de Elon Musk invierte sumas multimillonarias en espectro y antenas 5G terrestres para disputar el negocio móvil del futuro.",
+   "link": "https://www.iprofesional.com/tecnologia/469840-starlink-desafia-a-las-telefonicas-con-15-000-satelites-5g"
+  },
+  {
+   "fecha": "2026-11-25T22:33:00.000Z",
+   "categoria": "Argentina",
+   "fuente": "iprofesional.com",
+   "titulo": "Cinco nuevas funciones de Google Photos para aprovechar en las Fiestas y vacaciones",
+   "resumen": "La aplicación de Google donde se almacenan todos los contenidos multimedia de millones de usuarios sigue sumando más funcionalidades con IA",
+   "link": "https://www.iprofesional.com/tecnologia/470066-cinco-nuevas-funciones-de-google-photos-para-aprovechar-en-las-fiestas-y-vacaciones"
+  },
+  {
+   "fecha": "2026-11-25T22:16:00.000Z",
+   "categoria": "Argentina",
+   "fuente": "ambito.com",
+   "titulo": "El dólar superó los $1.630 en los bancos, pero MEP y CCL cayeron con volumen récord ante presunta intervención oficial",
+   "resumen": "La creciente dolarización de carteras, las dudas sobre el programa financiero de 2027 y la depreciación de las monedas de la región impulsaron las cotizaciones en los últimos días.",
+   "link": "https://www.ambito.com/finanzas/el-dolar-vuelve-marcar-records-nominales-y-se-recalienta-la-brecha-el-mayorista-ya-roza-los-1600-n6349017"
+  },
+  {
+   "fecha": "2026-11-25T21:33:00.000Z",
+   "categoria": "Argentina",
+   "fuente": "ambito.com",
+   "titulo": "Luis Caputo reveló que pidió a China usar una parte del swap y detalló cómo pagará la deuda de enero",
+   "resumen": "En medio de la escalada del dólar y del riesgo país, que alcanzó un máximo anual de 1.131 puntos básicos, el ministro de Economía buscó despejar las dudas sobre el programa financiero de 2027. Además, confirmó que el Tesoro le comprará u$s1",
+   "link": "https://www.ambito.com/finanzas/luis-caputo-revelo-que-pidio-china-usar-una-parte-del-swap-y-detallo-como-pagara-la-deuda-enero-n6349364"
+  },
+  {
+   "fecha": "2026-11-25T21:06:00.000Z",
+   "categoria": "Argentina",
+   "fuente": "ambito.com",
+   "titulo": "En medio de la tensión cambiaria, el BCRA dejó las compras en pausa por tercera rueda consecutiva",
+   "resumen": "La autoridad monetaria volvió a mantenerse al margen del mercado oficial, mientras el dólar mayorista acumuló siete subas consecutivas y alcanzó nuevos máximos históricos. Las reservas apenas aumentaron u$s4 millones y el volumen negociado ",
+   "link": "https://www.ambito.com/finanzas/en-medio-la-tension-cambiaria-el-bcra-dejo-las-compras-pausa-tecera-rueda-consecutiva-n6349347"
+  },
+  {
+   "fecha": "2026-11-25T20:54:00.000Z",
+   "categoria": "Argentina",
+   "fuente": "ambito.com",
+   "titulo": "El dólar blue marcó otro máximo nominal y superó por primera vez los $1.700",
+   "resumen": "El billete informal llegó a negociarse a $1.730 durante la rueda, aunque luego recortó parte de la suba. Pese al nuevo récord, la brecha con el tipo de cambio oficial se redujo al 6,6%.",
+   "link": "https://www.ambito.com/finanzas/el-dolar-blue-marco-otro-maximo-nominal-y-supero-primera-vez-los-1700-n6349346"
+  },
+  {
+   "fecha": "2026-11-24T23:46:00.000Z",
+   "categoria": "Argentina",
+   "fuente": "ambito.com",
+   "titulo": "El dólar no da tregua: el oficial llegó a $1.615 en el Banco Nación, mientras el CCL se disparó y cerró cerca de $1.800",
+   "resumen": "Tras el fin de semana largo, los inversores ponen el foco en la evolución del tipo de cambio, las compras del BCRA y los bonos soberanos. El viernes, el dólar mayorista cerró en $1.593, mientras que el riesgo país alcanzó los 1.094 puntos b",
+   "link": "https://www.ambito.com/finanzas/dolar-el-mercado-vuelve-operar-el-feriado-y-todas-las-miradas-apuntan-la-brecha-cambiaria-n6348489"
+  },
+  {
+   "fecha": "2026-11-24T21:16:00.000Z",
+   "categoria": "Argentina",
+   "fuente": "ambito.com",
+   "titulo": "Con otro retroceso de los bonos, el riesgo país trepó casi 6% y rozó los 1.100 puntos",
+   "resumen": "Los títulos soberanos en dólares cerraron otra vez con pérdidas generalizadas. Los Globales de mayor plazo encabezaron las bajas, mientras los inversores siguen de cerca la evolución de las reservas del BCRA y las perspectivas de financiami",
+   "link": "https://www.ambito.com/finanzas/los-bonos-argentinos-vuelven-caer-wall-street-y-crece-la-presion-el-riesgo-pais-n6348600"
+  },
+  {
+   "fecha": "2026-11-24T21:07:00.000Z",
+   "categoria": "Argentina",
+   "fuente": "ambito.com",
+   "titulo": "El BCRA no compró dólares por segunda rueda en fila y las reservas cayeron al menor nivel en más de un mes",
+   "resumen": "La autoridad monetaria se mantuvo al margen de la rueda, mientras las reservas se desplomaron u$s618 millones y quedaron en u$s48.744 millones, afectadas parcialmente por el oro. El dólar mayorista saltó $13 y alcanzó un nuevo máximo nimina",
+   "link": "https://www.ambito.com/finanzas/el-bcra-no-compro-dolares-segunda-rueda-fila-y-las-reservas-cayeron-al-menor-nivel-mas-un-mes-n6348885"
+  },
+  {
+   "fecha": "2026-11-24T20:43:00.000Z",
+   "categoria": "Argentina",
+   "fuente": "ambito.com",
+   "titulo": "El dólar blue saltó $25, alcanzó los $1.700, y marcó un nuevo récord",
+   "resumen": "Conocé las cotizaciones dólar blue, el oficial, el MEP y el CCL.",
+   "link": "https://www.ambito.com/finanzas/el-dolar-blue-salto-25-alcanzo-los-1700-y-marco-un-nuevo-record-n6348832"
+  },
+  {
+   "fecha": "2026-11-24T20:42:00.000Z",
+   "categoria": "Argentina",
+   "fuente": "ambito.com",
+   "titulo": "Dólar hoy y dólar blue hoy minuto a minuto: a cuánto opera este martes 24 de noviembre",
+   "resumen": "Conocé las cotizaciones dólar blue, el oficial, el MEP y el CCL.",
+   "link": "https://www.ambito.com/finanzas/dolar-hoy-y-dolar-blue-hoy-minuto-minuto-cuanto-opera-este-martes-24-noviembre-n6348482"
+  },
+  {
+   "fecha": "2026-11-24T19:12:43.000Z",
+   "categoria": "Argentina",
+   "fuente": "ambito.com",
+   "titulo": "Dólar blue hoy: a cuánto cerró este martes 24 de noviembre",
+   "resumen": "Conocé las cotizaciones dólar blue, el oficial, el MEP y el CCL.",
+   "link": "https://www.ambito.com/finanzas/dolar-blue-hoy-cuanto-cerro-este-martes-24-noviembre-n6348826"
+  },
+  {
+   "fecha": "2026-11-23T19:54:00.000Z",
+   "categoria": "Argentina",
+   "fuente": "iprofesional.com",
+   "titulo": "Qué es Nvidia y por qué es tan relevante en la economía digital mundial",
+   "resumen": "Con avances en inteligencia artificial y supercomputación, redefinió los negocios digitales y ahora impulsa innovaciones en todo el planeta",
+   "link": "https://www.iprofesional.com/negocios/469807-que-es-nvidia-y-por-que-es-tan-relevante-en-la-economia-digital-mundial"
+  },
+  {
+   "fecha": "2026-11-23T19:05:00.000Z",
+   "categoria": "Argentina",
+   "fuente": "ambito.com",
+   "titulo": "Dólar hoy: a cuánto cerró este lunes 23 de noviembre",
+   "resumen": "Conocé las cotizaciones dólar blue, el oficial, el MEP y el CCL.",
+   "link": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cerro-este-lunes-23-noviembre-n6348367"
+  },
+  {
+   "fecha": "2026-11-23T19:05:00.000Z",
+   "categoria": "Argentina",
+   "fuente": "ambito.com",
+   "titulo": "Dólar blue hoy: a cuánto cerró este lunes 23 de noviembre",
+   "resumen": "Conocé las cotizaciones dólar blue, el oficial, el MEP y el CCL.",
+   "link": "https://www.ambito.com/finanzas/dolar-blue-hoy-cuanto-cerro-este-lunes-23-noviembre-n6348368"
+  },
+  {
+   "fecha": "2026-11-23T17:52:00.000Z",
+   "categoria": "Argentina",
+   "fuente": "ambito.com",
+   "titulo": "Dólar blue hoy: a cuánto opera este lunes 23 de noviembre",
+   "resumen": "Conocé las cotizaciones dólar blue, el oficial, el MEP y el CCL.",
+   "link": "https://www.ambito.com/finanzas/dolar-blue-hoy-cuanto-opera-este-lunes-23-noviembre-n6348177"
+  },
+  {
+   "fecha": "2026-11-23T17:52:00.000Z",
+   "categoria": "Argentina",
+   "fuente": "ambito.com",
+   "titulo": "Dólar hoy: a cuánto cotiza este lunes 23 de noviembre",
+   "resumen": "Conocé las cotizaciones dólar blue, el oficial, el MEP y el CCL.",
+   "link": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-lunes-23-noviembre-n6348176"
+  },
+  {
+   "fecha": "2026-11-23T15:17:00.000Z",
+   "categoria": "Argentina",
+   "fuente": "iprofesional.com",
+   "titulo": "El índice tecnológico Nasdaq de Wall Street se dispara de la mano de Nvidia",
+   "resumen": "La reacción del mercado impulsó a gigantes tecnológicos tras un fuerte respaldo político que devolvió optimismo a la industria de chips en baja",
+   "link": "https://www.iprofesional.com/tecnologia/469789-nvidia-salto-historico-wall-street-arrastra-acciones-tecnologicas"
+  }
+ ]
+}
