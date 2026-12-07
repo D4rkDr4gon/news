@@ -1,0 +1,2558 @@
+{
+ "generado": "2026-12-07T02:40:18.022Z",
+ "semana": {
+  "desde": "2026-11-30",
+  "hasta": "2026-12-06"
+ },
+ "nota": "Titulares recolectados por un lector RSS propio. Son candidatos: verificar leyendo la fuente antes de usarlos.",
+ "categorias": [
+  "IAM",
+  "Seguridad",
+  "DFIR",
+  "Forense",
+  "CSIRT",
+  "IA",
+  "Sector IT",
+  "Geopolítica",
+  "Defensa",
+  "Argentina"
+ ],
+ "items": [
+  {
+   "fecha": "2026-12-04T14:01:00.000Z",
+   "categoria": "IAM",
+   "fuente": "theregister.com",
+   "titulo": "Microsoft 365 phishers make themselves at home in hundreds of corporate networks",
+   "resumen": "More than 300 organizations had some unwelcome additions to their Microsoft 365 environments in November: devices registered by phishers intent on sticking around. Researchers at Huntress said on Thursday they'd spotted 468 instances of mis",
+   "link": "https://www.theregister.com/security/2026/12/04/microsoft-365-phishers-make-themselves-at-home-in-hundreds-of-corporate-networks/5314595"
+  },
+  {
+   "fecha": "2026-12-03T16:30:00.000Z",
+   "categoria": "IAM",
+   "fuente": "theregister.com",
+   "titulo": "Amazon watched AI agent complete a 94-action intrusion attempt in 12.7 minutes",
+   "resumen": "An AI agent took just 12.7 minutes to carry out a full intrusion attempt – including 94 separate actions – with little human involvement, according to Amazon. Luckily, the target was an AWS MadPot honeypot sensor configured to look like an ",
+   "link": "https://www.theregister.com/security/2026/12/03/amazon-watched-ai-agent-complete-a-94-action-intrusion-attempt-in-127-minutes/5314115"
+  },
+  {
+   "fecha": "2026-12-03T14:14:17.000Z",
+   "categoria": "IAM",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
+   "resumen": "Hackers in an ongoing device code phishing campaign registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/"
+  },
+  {
+   "fecha": "2026-12-03T14:00:00.000Z",
+   "categoria": "IAM",
+   "fuente": "huntress.com",
+   "titulo": "M365 Device Code Phishing Campaign Leads to Hundreds of Rogue Entra ID Registrations",
+   "resumen": "Huntress is tracking an active device code phishing campaign resulting in hundreds of rogue device registrations in M365 environments",
+   "link": "https://www.huntress.com/blog/device-code-phishing-m365-registrations"
+  },
+  {
+   "fecha": "2026-12-03T12:34:55.000Z",
+   "categoria": "IAM",
+   "fuente": "thehackernews.com",
+   "titulo": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
+   "resumen": "Having multi-factor authentication (MFA) in place doesn't mean your organization is safe from account takeover. Attackers are using AI to create phishing kits, carry out voice phishing attacks, and trick users into giving up access to their",
+   "link": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html"
+  },
+  {
+   "fecha": "2026-12-03T11:00:00.000Z",
+   "categoria": "IAM",
+   "fuente": "blog.talosintelligence.com",
+   "titulo": "Countering AI with AI: Reconstructing UAT-10147’s observed operational attack chain",
+   "resumen": "Cisco Talos analyzed 6,360 files from an exposed UAT-10147 server. The files included target lists, exploit scripts, password dictionaries, execution logs, and web shells. The data included target lists and scanning activity associated with",
+   "link": "https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/"
+  },
+  {
+   "fecha": "2026-12-02T19:16:07.000Z",
+   "categoria": "IAM",
+   "fuente": "isc.sans.edu",
+   "titulo": "SSH Bots Are Guessing Passwords for AI Agents' Accounts, (Wed, Dec 2nd)",
+   "resumen": "People who've set up an AI agent on a Linux server in 2026 may have created a local account for it using the account name from a setup guide. Bots that guess SSH passwords on %%port:22%% have been trying two of those usernames, claude and o",
+   "link": "https://isc.sans.edu/diary/rss/33570"
+  },
+  {
+   "fecha": "2026-12-02T11:35:30.000Z",
+   "categoria": "IAM",
+   "fuente": "aboutdfir.com",
+   "titulo": "InfoSec News Nuggets – 12/02/2026",
+   "resumen": "CISA warns of ‘numerous’ AI attacks on US government, critical infrastructure systems The Cybersecurity and Infrastructure Security Agency says that as of November it had responded to numerous incidents in which attackers used agentic offen",
+   "link": "https://aboutdfir.com/infosec-news-nuggets-12-02-2026/"
+  },
+  {
+   "fecha": "2026-12-01T22:34:57.000Z",
+   "categoria": "IAM",
+   "fuente": "microsoft.com",
+   "titulo": "Threat actors use AI-assisted framework to target Linux systems",
+   "resumen": "In this article Inside the CyberStrikeAI-linked ISP intrusion Enterprise-data access within minutes Similar operating patterns in seven other intrusions Why it matters Mitigation and protection guidance References Learn more Microsoft inves",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/"
+  },
+  {
+   "fecha": "2026-12-01T19:15:38.000Z",
+   "categoria": "IAM",
+   "fuente": "theregister.com",
+   "titulo": "CISA warns of 'numerous' AI attacks on US government, critical infrastructure systems",
+   "resumen": "Crims with AI tools up their sleeves are able to add speed and scale to their attacks, according to a warning from the US Cybersecurity and Infrastructure Security Agency (CISA). And these attacks have been taking place against US assets. T",
+   "link": "https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752"
+  },
+  {
+   "fecha": "2026-12-01T16:30:00.000Z",
+   "categoria": "IAM",
+   "fuente": "theregister.com",
+   "titulo": "AWS presents a new way to rein in rogue agents",
+   "resumen": "Amazon, as per usual at its re:Invent conference, announced a ton of new products and services, including several focused on security. One of them attempts to solve the issue troubling every corporation deploying AI agents: how to have them",
+   "link": "https://www.theregister.com/ai-and-ml/2026/12/01/aws-presents-a-new-way-to-rein-in-rogue-agents/5313531"
+  },
+  {
+   "fecha": "2026-12-01T11:56:28.000Z",
+   "categoria": "IAM",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
+   "resumen": "Microsoft is rolling out new Entra ID defenses to block automated fraud targeting accounts that use telephony-based multifactor authentication (MFA). [...]",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/"
+  },
+  {
+   "fecha": "2026-11-30T14:23:43.000Z",
+   "categoria": "IAM",
+   "fuente": "theregister.com",
+   "titulo": "Norway's biggest universities resist an identity crisis made in America",
+   "resumen": "Norway's two biggest universities are doing their best to ensure a government order to replace their in-house identity and access management systems with an expensive US-owned alternative is withdrawn. The Norwegian University of Science an",
+   "link": "https://www.theregister.com/security/2026/11/30/norways-biggest-universities-resist-an-identity-crisis-made-in-america/5313264"
+  },
+  {
+   "fecha": "2026-11-30T12:23:02.000Z",
+   "categoria": "IAM",
+   "fuente": "thehackernews.com",
+   "titulo": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
+   "resumen": "A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plugin's OAuth2 login. The maintainers discl",
+   "link": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html"
+  },
+  {
+   "fecha": "2026-11-30T12:00:00.000Z",
+   "categoria": "IAM",
+   "fuente": "cisa.gov",
+   "titulo": "Defending Against Malicious Use of Agentic Offensive Frameworks",
+   "resumen": "Purpose CISA has observed cyber threat actors using agentic offensive frameworks (AOFs), such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI, to increase the speed and scale of intrusions relative to traditional offensive cyber ca",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks"
+  },
+  {
+   "fecha": "2026-12-07T02:15:11.000Z",
+   "categoria": "Seguridad",
+   "fuente": "isc.sans.edu",
+   "titulo": "ISC Stormcast For Monday, December 7th, 2026 https://isc.sans.edu/podcastdetail/10206, (Mon, Dec 7th)",
+   "resumen": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
+   "link": "https://isc.sans.edu/diary/rss/33580"
+  },
+  {
+   "fecha": "2026-12-06T21:27:55.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+   "resumen": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/"
+  },
+  {
+   "fecha": "2026-12-06T21:21:01.000Z",
+   "categoria": "Seguridad",
+   "fuente": "isc.sans.edu",
+   "titulo": "Wireshark 5.0.0 Released, (Sun, Dec 6th)",
+   "resumen": "A new major Wireshark version was released: version 5 . One thing I like is that Wireshark can record which processes on the capturing host sent or received each packet. Didier Stevens Senior handler blog.DidierStevens.com (c) SANS Internet",
+   "link": "https://isc.sans.edu/diary/rss/33578"
+  },
+  {
+   "fecha": "2026-12-06T21:01:30.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "Liberty Mutual investigates data breach after hackers email customers",
+   "resumen": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/"
+  },
+  {
+   "fecha": "2026-12-06T18:36:49.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "Principal Financial Group hit by cyberattack, takes systems offline",
+   "resumen": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/"
+  },
+  {
+   "fecha": "2026-12-06T17:23:14.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "FBI urges automated defenses against AI-powered cyberattacks",
+   "resumen": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these ",
+   "link": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/"
+  },
+  {
+   "fecha": "2026-12-06T15:13:25.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "Monash IVF data breach exposes fertility, patient data",
+   "resumen": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/"
+  },
+  {
+   "fecha": "2026-12-05T20:33:30.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "Mixpanel discloses new security breach impacting customers",
+   "resumen": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/"
+  },
+  {
+   "fecha": "2026-12-05T19:29:11.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+   "resumen": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/"
+  },
+  {
+   "fecha": "2026-12-05T18:12:30.000Z",
+   "categoria": "Seguridad",
+   "fuente": "thehackernews.com",
+   "titulo": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+   "resumen": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in so",
+   "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
+  },
+  {
+   "fecha": "2026-12-05T17:28:53.000Z",
+   "categoria": "Seguridad",
+   "fuente": "thehackernews.com",
+   "titulo": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+   "resumen": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaig",
+   "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html"
+  },
+  {
+   "fecha": "2026-12-05T15:05:15.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "GL.iNet admits using reverse shells on routers during breach response",
+   "resumen": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/"
+  },
+  {
+   "fecha": "2026-12-05T14:10:19.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "CTM360: Fake Google Play and App Store pages push casino scams",
+   "resumen": "[...]",
+   "link": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/"
+  },
+  {
+   "fecha": "2026-12-05T11:16:48.000Z",
+   "categoria": "Seguridad",
+   "fuente": "thehackernews.com",
+   "titulo": "The State of Cybersecurity in the Age of AI",
+   "resumen": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surf",
+   "link": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html"
+  },
+  {
+   "fecha": "2026-12-05T11:04:59.000Z",
+   "categoria": "Seguridad",
+   "fuente": "thehackernews.com",
+   "titulo": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+   "resumen": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
+  },
+  {
+   "fecha": "2026-12-05T05:55:22.000Z",
+   "categoria": "Seguridad",
+   "fuente": "thehackernews.com",
+   "titulo": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+   "resumen": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatori",
+   "link": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html"
+  },
+  {
+   "fecha": "2026-12-04T21:56:42.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "G.SKILL website hacked to distribute malware in software downloads",
+   "resumen": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/"
+  },
+  {
+   "fecha": "2026-12-04T19:18:19.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+   "resumen": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/"
+  },
+  {
+   "fecha": "2026-12-04T18:09:49.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+   "resumen": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/"
+  },
+  {
+   "fecha": "2026-12-04T17:26:31.000Z",
+   "categoria": "Seguridad",
+   "fuente": "isc.sans.edu",
+   "titulo": "Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)",
+   "resumen": "About two weeks ago, the \"Java4Shell\" vulnerability was announced and patched (CVE-2026-114938). This memory corruption vulnerability in Java's BASE64 decoder can be exploited by passing specially crafted BASE64 strings to a Java applicatio",
+   "link": "https://isc.sans.edu/diary/rss/33576"
+  },
+  {
+   "fecha": "2026-12-04T16:16:11.000Z",
+   "categoria": "Seguridad",
+   "fuente": "thehackernews.com",
+   "titulo": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+   "resumen": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024. The plugin, called HiveMind, sup",
+   "link": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html"
+  },
+  {
+   "fecha": "2026-12-04T15:00:10.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+   "resumen": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monito",
+   "link": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/"
+  },
+  {
+   "fecha": "2026-12-04T14:15:23.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+   "resumen": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/"
+  },
+  {
+   "fecha": "2026-12-04T13:05:24.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "OpenEMR healthcare software bugs exploited for credential theft",
+   "resumen": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/"
+  },
+  {
+   "fecha": "2026-12-04T12:02:04.000Z",
+   "categoria": "Seguridad",
+   "fuente": "thehackernews.com",
+   "titulo": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+   "resumen": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history has",
+   "link": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html"
+  },
+  {
+   "fecha": "2026-12-03T22:54:45.000Z",
+   "categoria": "Seguridad",
+   "fuente": "isc.sans.edu",
+   "titulo": "'Yes&#x21;': A Look, a Nod, and a Nudge to Dig Deeper, (Thu, Dec 3rd)",
+   "resumen": "The first time I met Dr. Ullrich was on a call about an internship with the Internet Storm Center. I already knew the ISC through its many publications, skilled handlers, and daily Stormcast. It was my first time diving deeply into honeypot",
+   "link": "https://isc.sans.edu/diary/rss/33568"
+  },
+  {
+   "fecha": "2026-12-03T22:14:03.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
+   "resumen": "Apple has removed 19 fake ad management apps from the App Store that impersonated Meta's Ad Manager to steal access to Facebook accounts. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/"
+  },
+  {
+   "fecha": "2026-12-03T21:39:06.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "American Bar Association battles AI-powered cyberattack",
+   "resumen": "The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/"
+  },
+  {
+   "fecha": "2026-12-03T21:04:26.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "Critical vBulletin flaw lets attackers run commands without logging in",
+   "resumen": "A critical remote code execution flaw in the vBulletin forum software allows unauthenticated attackers to run PHP functions or OS commands with a single request to the vulnerable server. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/"
+  },
+  {
+   "fecha": "2026-12-03T19:21:39.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
+   "resumen": "A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/"
+  },
+  {
+   "fecha": "2026-12-03T18:23:43.000Z",
+   "categoria": "Seguridad",
+   "fuente": "thehackernews.com",
+   "titulo": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+   "resumen": "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block. The bug, tracked as CVE-2026-139281, is rated 9",
+   "link": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html"
+  },
+  {
+   "fecha": "2026-12-03T17:45:35.000Z",
+   "categoria": "Seguridad",
+   "fuente": "thehackernews.com",
+   "titulo": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
+   "resumen": "It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how differently they go about it. Some are using AI t",
+   "link": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html"
+  },
+  {
+   "fecha": "2026-12-03T17:43:10.000Z",
+   "categoria": "Seguridad",
+   "fuente": "thehackernews.com",
+   "titulo": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+   "resumen": "A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code on a controller without a password and without user action. The one requirement i",
+   "link": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html"
+  },
+  {
+   "fecha": "2026-12-03T17:24:41.000Z",
+   "categoria": "Seguridad",
+   "fuente": "thehackernews.com",
+   "titulo": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+   "resumen": "An \"active and evolving\" campaign targeting the Python Package Index (PyPI) repository has been found to employ a novel technique dubbed DevGating that uses the victim's Python dependencies as a key to unlock the payload. The campaign, acco",
+   "link": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html"
+  },
+  {
+   "fecha": "2026-12-02T22:32:39.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "Osaic Wealth data breach impacts personal info of 3.3 million people",
+   "resumen": "Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/"
+  },
+  {
+   "fecha": "2026-12-02T21:06:22.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
+   "resumen": "Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/"
+  },
+  {
+   "fecha": "2026-12-02T20:57:23.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "New TZRat Android malware silently livestreams victims’ screens",
+   "resumen": "A newly discovered Android remote access trojan (RAT) called TZRat can livestream everything displayed on a device without triggering a sharing prompt or showing an indicator in the status bar. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/"
+  },
+  {
+   "fecha": "2026-12-02T19:30:57.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
+   "resumen": "Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP shells. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/"
+  },
+  {
+   "fecha": "2026-12-02T19:28:48.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "Foxconn confirms security breach after hackers demand $15 million",
+   "resumen": "Electronics manufacturing giant Foxconn has confirmed a security breach after a threat actor known as WhiteArmor claimed it stole 55 GB of data from the company and demanded a $15 million ransom. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/"
+  },
+  {
+   "fecha": "2026-12-02T17:18:56.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "AI Agents Are Turning the Open Web Into a Checkpoint Web",
+   "resumen": "AI agents and automated traffic are changing the open web, with platforms increasingly requiring proof of identity to protect their services. Token Security examines the emergence of the \"checkpoint web\" and why AI agents need distinct iden",
+   "link": "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/"
+  },
+  {
+   "fecha": "2026-12-02T16:06:23.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "pCloud confirms hackers accessed encrypted password vaults",
+   "resumen": "pCloud Pass has notified users that encrypted copies of their vault data were exposed during the recently disclosed cyberattack. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/"
+  },
+  {
+   "fecha": "2026-12-02T15:30:43.000Z",
+   "categoria": "Seguridad",
+   "fuente": "thehackernews.com",
+   "titulo": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
+   "resumen": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them. They sit among 85 flaws the company disclosed yesterday in t",
+   "link": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html"
+  },
+  {
+   "fecha": "2026-12-02T15:17:48.000Z",
+   "categoria": "Seguridad",
+   "fuente": "krebsonsecurity.com",
+   "titulo": "Lawmakers Probe Data Security at ID Verification Firms",
+   "resumen": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers lic",
+   "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/"
+  },
+  {
+   "fecha": "2026-12-01T21:59:05.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "Docker Sandboxes bug could leak AI API keys via malicious updates",
+   "resumen": "A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an attacker distributing malicious updates to third-party agent kits. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/"
+  },
+  {
+   "fecha": "2026-12-01T20:35:25.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
+   "resumen": "Fake Windows applications disguised as two-factor authentication tools and an AI image upscaler were available on the Microsoft Store between September and November. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/"
+  },
+  {
+   "fecha": "2026-12-01T19:59:41.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "UK probes suspected AI-powered cyberattack on pensions department",
+   "resumen": "The Department for Work and Pensions (DWP) in the UK was compromised last week in a cyberattack that likely relied on artificial intelligence tools. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/"
+  },
+  {
+   "fecha": "2026-12-01T18:07:57.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "Canada says AI-driven attack breached its export permit system",
+   "resumen": "Canada's federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/"
+  },
+  {
+   "fecha": "2026-12-01T17:50:15.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "Anthropic cryptography disclosure draws backlash after RSA panic",
+   "resumen": "Anthropic is facing criticism over how it handled its latest AI-assisted cryptography research after days of widespread speculation that a frontier AI model had cracked RSA-2048 encryption [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/"
+  },
+  {
+   "fecha": "2026-12-01T16:50:26.000Z",
+   "categoria": "Seguridad",
+   "fuente": "thehackernews.com",
+   "titulo": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
+   "resumen": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions of the mobile operating system. \"A vulnerabi",
+   "link": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html"
+  },
+  {
+   "fecha": "2026-12-01T16:31:45.000Z",
+   "categoria": "Seguridad",
+   "fuente": "thehackernews.com",
+   "titulo": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+   "resumen": "AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before its October disclosure, the two companies said in accounts published last week and on Monday. The 18-year-old bug, tracked as ",
+   "link": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html"
+  },
+  {
+   "fecha": "2026-12-01T16:10:33.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "Google lets users opt out of AI training on Search activity without disabling Search history",
+   "resumen": "Google is rolling out a new privacy setting that lets you stop your Search activity from being used to train its generative AI models without having to turn off Search history entirely. [...]",
+   "link": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/"
+  },
+  {
+   "fecha": "2026-12-01T15:40:23.000Z",
+   "categoria": "Seguridad",
+   "fuente": "thehackernews.com",
+   "titulo": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+   "resumen": "A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent's reach. After one approval from the developer",
+   "link": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html"
+  },
+  {
+   "fecha": "2026-11-30T23:16:29.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "New Google Authenticator update locks iOS 27 users out of accounts",
+   "resumen": "A new Google Authenticator update released today is causing the app to crash immediately upon launch on iPhones running iOS 27, preventing users from accessing their two-factor authentication (2FA) codes and locking some out of their online",
+   "link": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/"
+  },
+  {
+   "fecha": "2026-11-30T21:26:26.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "Turnitin confirms student data exposed in education platform breach",
+   "resumen": "Education technology company Turnitin has issued an update on last week's cyberattack, confirming that threat actors gained unauthorized access to certain systems between October 1 and November 23. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/"
+  },
+  {
+   "fecha": "2026-11-30T20:18:59.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "German drugstore dm discloses Bazaarvoice customer data breach",
+   "resumen": "German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party service it uses to collect and manage product reviews. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/"
+  },
+  {
+   "fecha": "2026-11-30T17:53:41.000Z",
+   "categoria": "Seguridad",
+   "fuente": "thehackernews.com",
+   "titulo": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+   "resumen": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behavior. The demonstration,",
+   "link": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html"
+  },
+  {
+   "fecha": "2026-11-30T16:38:52.000Z",
+   "categoria": "Seguridad",
+   "fuente": "thehackernews.com",
+   "titulo": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+   "resumen": "A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, said today. A typical infected box quietly run",
+   "link": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html"
+  },
+  {
+   "fecha": "2026-11-30T16:20:14.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+   "resumen": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/"
+  },
+  {
+   "fecha": "2026-11-30T16:02:56.000Z",
+   "categoria": "Seguridad",
+   "fuente": "thehackernews.com",
+   "titulo": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+   "resumen": "A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password hashes from its easyMail service. The company said it found an unauthorized log",
+   "link": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html"
+  },
+  {
+   "fecha": "2026-11-30T15:16:38.000Z",
+   "categoria": "Seguridad",
+   "fuente": "thehackernews.com",
+   "titulo": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+   "resumen": "A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam, and a trusted developer account can become a way into product",
+   "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+  },
+  {
+   "fecha": "2026-11-30T15:01:11.000Z",
+   "categoria": "Seguridad",
+   "fuente": "bleepingcomputer.com",
+   "titulo": "AI agents can cut security corners—and you wouldn’t even notice",
+   "resumen": "AI agents can inadvertently expose corporate credentials and circumvent security restrictions while carrying out routine employee requests. NordLayer examines two real-world incidents and explains why organizations need greater visibility i",
+   "link": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/"
+  },
+  {
+   "fecha": "2026-12-04T21:00:00.000Z",
+   "categoria": "DFIR",
+   "fuente": "huntress.com",
+   "titulo": "Huntress Selected to Help Protect America's Critical Infrastructure",
+   "resumen": "Huntress was named a Blue Team provider for the TSA’s Resilient SI initiative—alongside CrowdStrike, Palo Alto Networks, and Cloudflare—providing 24/7 cybersecurity for US critical infrastructure.",
+   "link": "https://www.huntress.com/blog/huntress-blue-team-resilient-si"
+  },
+  {
+   "fecha": "2026-12-04T14:00:00.000Z",
+   "categoria": "DFIR",
+   "fuente": "huntress.com",
+   "titulo": "ClickFix Incident Response: A No-Shame Playbook | Huntress",
+   "resumen": "ClickFix incident response starts with one click. See Huntress data on repeat clicks, a real fake-Docker lure, and what users should do next.",
+   "link": "https://www.huntress.com/blog/clickfix-incident-response"
+  },
+  {
+   "fecha": "2026-12-03T23:00:13.000Z",
+   "categoria": "DFIR",
+   "fuente": "unit42.paloaltonetworks.com",
+   "titulo": "The Risk of Consumer-to-Corporate Re-Sent Emails",
+   "resumen": "Automated rules re-sending personal email to corporate inboxes can allow phishing messages to bypass secure email gateways. The post The Risk of Consumer-to-Corporate Re-Sent Emails appeared first on Unit 42 .",
+   "link": "https://unit42.paloaltonetworks.com/resent-email-phishing-bypass/"
+  },
+  {
+   "fecha": "2026-12-03T18:00:00.000Z",
+   "categoria": "DFIR",
+   "fuente": "huntress.com",
+   "titulo": "Operation Broken Ledger: Scrambaiters Take on Cybercrime",
+   "resumen": "Operation Broke Ledger put 60+ scrambaiters, hackers, and law enforcement in Tampa for a week. See what Huntress learned fighting cybercrime as a network.",
+   "link": "https://www.huntress.com/blog/operation-broken-ledger"
+  },
+  {
+   "fecha": "2026-12-02T23:00:38.000Z",
+   "categoria": "DFIR",
+   "fuente": "unit42.paloaltonetworks.com",
+   "titulo": "Perspectives on the Cryptographic Threat Horizon",
+   "resumen": "Quantum readiness requires moving past single-algorithm encryption. With threat actors already preparing, operationalizing crypto-agility is essential. The post Perspectives on the Cryptographic Threat Horizon appeared first on Unit 42 .",
+   "link": "https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/"
+  },
+  {
+   "fecha": "2026-12-02T15:45:18.000Z",
+   "categoria": "DFIR",
+   "fuente": "huntress.com",
+   "titulo": "AD RMS Part 3: The Forgery Crosses the Trust",
+   "resumen": "A stolen AD RMS licensor private key is not a one-deployment problem. Across a trust, it forges identities that any trusting deployment honors, opening that deployment's own documents, which were never protected with the stolen key.",
+   "link": "https://www.huntress.com/blog/ad-rms-the-forgery-crosses-the-trust"
+  },
+  {
+   "fecha": "2026-12-02T15:00:42.000Z",
+   "categoria": "DFIR",
+   "fuente": "unit42.paloaltonetworks.com",
+   "titulo": "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems",
+   "resumen": "We analyze Neural Override, an AI-powered Windows RAT using Telegram for communication to run ransomware, DDoS, credential theft and SCADA commands. The post Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attack",
+   "link": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/"
+  },
+  {
+   "fecha": "2026-12-01T23:00:43.000Z",
+   "categoria": "DFIR",
+   "fuente": "unit42.paloaltonetworks.com",
+   "titulo": "Pushing the Boundaries of PPL: EDR Tampering via PPLhost",
+   "resumen": "We made PPLhost as a PoC for BYOVSDLL and Custom Service Routine, allowing bypass of Windows Protected Process Light after admin compromise. The post Pushing the Boundaries of PPL: EDR Tampering via PPLhost appeared first on Unit 42 .",
+   "link": "https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost/"
+  },
+  {
+   "fecha": "2026-12-01T21:45:59.000Z",
+   "categoria": "DFIR",
+   "fuente": "unit42.paloaltonetworks.com",
+   "titulo": "Black October and This Moment in Cybersecurity",
+   "resumen": "Unit 42 addresses how AI is increasing the speed and volume of cyberattacks, urging organizations to adopt AI-powered defenses and autonomous containment. The post Black October and This Moment in Cybersecurity appeared first on Unit 42 .",
+   "link": "https://unit42.paloaltonetworks.com/black-october/"
+  },
+  {
+   "fecha": "2026-12-01T21:45:59.000Z",
+   "categoria": "DFIR",
+   "fuente": "unit42.paloaltonetworks.com",
+   "titulo": "Incident Response at a Tipping Point: Why Agentic Attacks Demand Faster Decisions",
+   "resumen": "Unit 42 addresses how AI is increasing the speed and volume of cyberattacks, urging organizations to adopt AI-powered defenses and autonomous containment. The post Incident Response at a Tipping Point: Why Agentic Attacks Demand Faster Deci",
+   "link": "https://unit42.paloaltonetworks.com/incident-response-tipping-point/"
+  },
+  {
+   "fecha": "2026-12-01T15:00:00.000Z",
+   "categoria": "DFIR",
+   "fuente": "huntress.com",
+   "titulo": "Endpoint Attack Prevention with Huntress Managed ESPM",
+   "resumen": "Managed ESPM is now available for endpoint attack prevention. Block ClickFix and rogue RMMs, and see what the internet sees before attackers get in.",
+   "link": "https://www.huntress.com/blog/managed-espm-endpoint-attack-prevention"
+  },
+  {
+   "fecha": "2026-11-30T22:00:04.000Z",
+   "categoria": "DFIR",
+   "fuente": "unit42.paloaltonetworks.com",
+   "titulo": "The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting",
+   "resumen": "We identified and analyzed a campaign by a threat actor group targeting internet-exposed industrial control systems (ICS). The post The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting appeared first on Unit 42 .",
+   "link": "https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/"
+  },
+  {
+   "fecha": "2026-12-06T08:59:03.000Z",
+   "categoria": "Forense",
+   "fuente": "thisweekin4n6.com",
+   "titulo": "Week 49 – 2026",
+   "resumen": "If your organisation is interested in sponsoring an upcoming post then reach out via the contact form! No sponsor this week",
+   "link": "https://thisweekin4n6.com/2026/12/06/week-49-2026/"
+  },
+  {
+   "fecha": "2026-12-04T16:18:42.000Z",
+   "categoria": "Forense",
+   "fuente": "forensicfocus.com",
+   "titulo": "Forensic Focus Digest, 04 Dec 2026",
+   "resumen": "Discover what’s new on Forensic Focus: explore how Atola’s 25G Fiber Extension boosts TaskForce imaging speeds over fiber, learn about proprietary CCTV video formats with Amped Software, find out how Passware Kit Mobile 2027 v1 expands Sams",
+   "link": "https://www.forensicfocus.com/news/forensic-focus-digest-04-dec-2026/"
+  },
+  {
+   "fecha": "2026-12-04T11:25:34.000Z",
+   "categoria": "Forense",
+   "fuente": "aboutdfir.com",
+   "titulo": "InfoSec News Nuggets – 12/04/2026",
+   "resumen": "Woolworths suspends loyalty program as 14 million members’ PII compromised Australian supermarket giant Woolworths restricted access to its Everyday Rewards app and website after identifying unauthorised access by cyber criminals to its cus",
+   "link": "https://aboutdfir.com/infosec-news-nuggets-12-04-2026/"
+  },
+  {
+   "fecha": "2026-12-03T21:32:46.000Z",
+   "categoria": "Forense",
+   "fuente": "magnetforensics.com",
+   "titulo": "Digital forensics for internal investigations: Seven key questions answered",
+   "resumen": "Key takeaways Bring digital forensics in at the start of an internal investigation, before interviews begin, so evidence is preserved before logs roll over or a subject is tipped off. Scope collection around the allegation and the time peri",
+   "link": "https://www.magnetforensics.com/blog/digital-forensics-for-internal-investigations-seven-key-questions-answered/"
+  },
+  {
+   "fecha": "2026-12-03T14:03:08.000Z",
+   "categoria": "Forense",
+   "fuente": "forensicfocus.com",
+   "titulo": "Proprietary Video Formats – The Quick Start Guide",
+   "resumen": "Discover the complexities of proprietary CCTV video formats, why they matter in forensic investigations, and how Amped Software helps you process them while preserving evidential integrity.",
+   "link": "https://www.forensicfocus.com/articles/proprietary-video-formats-the-quick-start-guide/"
+  },
+  {
+   "fecha": "2026-12-03T13:32:01.000Z",
+   "categoria": "Forense",
+   "fuente": "magnetforensics.com",
+   "titulo": "The Safe Cloud Storage Act and its impact on modern digital evidence management",
+   "resumen": "Key takeaways Approved vendors get clear legal protection. The Safe Cloud Storage Act shields qualifying vendors from civil and criminal liability when they store CSAM evidence or provide forensic support under an approved agency contract. ",
+   "link": "https://www.magnetforensics.com/blog/the-safe-cloud-storage-act-and-its-impact-on-modern-digital-evidence-management/"
+  },
+  {
+   "fecha": "2026-12-03T10:47:32.000Z",
+   "categoria": "Forense",
+   "fuente": "aboutdfir.com",
+   "titulo": "InfoSec News Nuggets – 12/03/2026",
+   "resumen": "Chrome 158 Update Patches 229 Vulnerabilities Google released a Chrome 158 security update that fixes 229 vulnerabilities: 21 critical, 182 high, 21 medium and 5 low severity. Use-after-free bugs were the most common type at 101, including ",
+   "link": "https://aboutdfir.com/infosec-news-nuggets-12-03-2026/"
+  },
+  {
+   "fecha": "2026-12-02T17:28:23.000Z",
+   "categoria": "Forense",
+   "fuente": "forensicfocus.com",
+   "titulo": "UPCOMING WEBINAR – Mobile Unpacked S4:E9 // Siri-ous Intelligence: What iOS 27 Means for Digital Forensics",
+   "resumen": "Discover what iOS 27 and the latest Apple Intelligence features mean for digital forensics with Magnet Forensics’ Chris Vance on December 9.",
+   "link": "https://www.forensicfocus.com/news/upcoming-webinar-s4e9-siri-ous-intelligence-what-ios-27-means-for-digital-forensics/"
+  },
+  {
+   "fecha": "2026-12-02T10:37:31.000Z",
+   "categoria": "Forense",
+   "fuente": "forensicfocus.com",
+   "titulo": "Passware Kit Mobile 2027 v1 Decrypts Samsung Galaxy S22 and S23 FE",
+   "resumen": "Passware Kit Mobile 2027 v1 expands Samsung decryption support to the Galaxy S22 series and more, brings total device coverage to 1,230 models, and improves decryption success rates with smarter Batch mode password recovery.",
+   "link": "https://www.forensicfocus.com/news/passware-kit-mobile-2027-v1-decrypts-samsung-galaxy-s22-and-s23-fe/"
+  },
+  {
+   "fecha": "2026-12-01T12:24:35.000Z",
+   "categoria": "Forense",
+   "fuente": "aboutdfir.com",
+   "titulo": "InfoSec News Nuggets – 12/01/2026",
+   "resumen": "College Board says ‘sophisticated AI tools’ used to breach user accounts The nonprofit behind the SAT and AP exams disclosed a cyberattack last week in which hackers used what it called sophisticated AI tools to access the systems students ",
+   "link": "https://aboutdfir.com/infosec-news-nuggets-12-01-2026/"
+  },
+  {
+   "fecha": "2026-11-30T15:44:33.000Z",
+   "categoria": "Forense",
+   "fuente": "forensicfocus.com",
+   "titulo": "Atola 25G Fiber Extension for TaskForce Imagers: Up to 50 Gb/s Imaging Over Fiber",
+   "resumen": "Discover how the 25G Fiber Extension enables TaskForce and TaskForce 2 to leverage your lab’s fiber network with up to 50 Gb/s connectivity, making imaging to network storage 2–3 times faster than built-in 10Gb Ethernet ports.",
+   "link": "https://www.forensicfocus.com/videos/atola-25g-fiber-extension-for-taskforce-imagers-up-to-50-gb-s-imaging-over-fiber/"
+  },
+  {
+   "fecha": "2026-11-30T11:56:37.000Z",
+   "categoria": "Forense",
+   "fuente": "aboutdfir.com",
+   "titulo": "InfoSec News Nuggets – 11/30/2026",
+   "resumen": "1Password Hacked, Customer Data and Source Code Stolen in GitHub Account Breach 1Password has disclosed that an attacker who compromised an employee’s corporate GitHub account used it to copy private source code, reach the company’s CI/CD s",
+   "link": "https://aboutdfir.com/infosec-news-nuggets-11-30-2026/"
+  },
+  {
+   "fecha": "2026-12-03T19:00:00.000Z",
+   "categoria": "CSIRT",
+   "fuente": "blog.talosintelligence.com",
+   "titulo": "The Good Chocolate",
+   "resumen": "I’m 41 and my mum still sends me an advent calendar every year. Shame? I have none. Because, and I don’t like to think about this too much, there is a day on the horizon where she won’t send me a calendar anymore. Until then, I will indulge",
+   "link": "https://blog.talosintelligence.com/the-good-chocolate/"
+  },
+  {
+   "fecha": "2026-12-03T02:34:26.000Z",
+   "categoria": "CSIRT",
+   "fuente": "microsoft.com",
+   "titulo": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
+   "resumen": "In this article Activity Overview Attack chain overview Technical analysis Mitigation and protection guidance Learn more As of November 9, 2026, Microsoft Threat Intelligence investigated a software supply chain compromise affecting Q-Dir a",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/"
+  },
+  {
+   "fecha": "2026-12-01T11:00:00.000Z",
+   "categoria": "CSIRT",
+   "fuente": "blog.talosintelligence.com",
+   "titulo": "The times, they are a-changing: A look at evolving third-party testing in the agentic AI era",
+   "resumen": "Security product testing requirements are changing rapidly. AI agents change how vulnerabilities are discovered, validated, and weaponized. The barrier to entry is being lowered as AI can reduce both the expertise and effort required in the",
+   "link": "https://blog.talosintelligence.com/the-times-they-are-a-changing-a-look-at-evolving-third-party-testing-in-the-agentic-ai-era/"
+  },
+  {
+   "fecha": "2026-12-06T21:40:29.000Z",
+   "categoria": "IA",
+   "fuente": "simonwillison.net",
+   "titulo": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+   "resumen": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6) Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run qu",
+   "link": "https://simonwillison.net/2026/Dec/6/datasette-apps/"
+  },
+  {
+   "fecha": "2026-12-06T19:11:59.000Z",
+   "categoria": "IA",
+   "fuente": "theverge.com",
+   "titulo": "Apple could build an App Store for AI agents",
+   "resumen": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But th",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+  },
+  {
+   "fecha": "2026-12-06T16:21:15.000Z",
+   "categoria": "IA",
+   "fuente": "theverge.com",
+   "titulo": "YouTube is demonetizing AI music",
+   "resumen": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launchin",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
+  },
+  {
+   "fecha": "2026-12-05T23:57:34.000Z",
+   "categoria": "IA",
+   "fuente": "simonwillison.net",
+   "titulo": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+   "resumen": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo als",
+   "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/"
+  },
+  {
+   "fecha": "2026-12-05T23:12:52.000Z",
+   "categoria": "IA",
+   "fuente": "simonwillison.net",
+   "titulo": "datasette-llm 0.2a0",
+   "resumen": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands a",
+   "link": "https://simonwillison.net/2026/Dec/5/datasette-llm/"
+  },
+  {
+   "fecha": "2026-12-05T22:46:47.000Z",
+   "categoria": "IA",
+   "fuente": "theverge.com",
+   "titulo": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+   "resumen": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against ",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party"
+  },
+  {
+   "fecha": "2026-12-05T19:49:32.000Z",
+   "categoria": "IA",
+   "fuente": "theverge.com",
+   "titulo": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+   "resumen": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The comp",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+  },
+  {
+   "fecha": "2026-12-05T18:13:53.000Z",
+   "categoria": "IA",
+   "fuente": "simonwillison.net",
+   "titulo": "Quoting Joint statement from OpenAI and Anthropic",
+   "resumen": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always exis",
+   "link": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/"
+  },
+  {
+   "fecha": "2026-12-05T15:00:00.000Z",
+   "categoria": "IA",
+   "fuente": "theverge.com",
+   "titulo": "How to train your robot, with Odyssey CEO Oliver Cameron",
+   "resumen": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical d",
+   "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation"
+  },
+  {
+   "fecha": "2026-12-04T23:54:46.000Z",
+   "categoria": "IA",
+   "fuente": "simonwillison.net",
+   "titulo": "Talk Python: Hello Python 3.15, now we can use 3.11",
+   "resumen": "Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent , my post about why Py",
+   "link": "https://simonwillison.net/2026/Dec/4/talk-python/"
+  },
+  {
+   "fecha": "2026-12-04T23:34:10.000Z",
+   "categoria": "IA",
+   "fuente": "simonwillison.net",
+   "titulo": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+   "resumen": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide . Here's a video ",
+   "link": "https://simonwillison.net/2026/Dec/4/datasette-lite/"
+  },
+  {
+   "fecha": "2026-12-04T18:48:52.000Z",
+   "categoria": "IA",
+   "fuente": "simonwillison.net",
+   "titulo": "November sponsors-only newsletter",
+   "resumen": "I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's ",
+   "link": "https://simonwillison.net/2026/Dec/4/november/"
+  },
+  {
+   "fecha": "2026-12-04T18:45:03.000Z",
+   "categoria": "IA",
+   "fuente": "theverge.com",
+   "titulo": "Trump is flip-flopping on Jensen Huang — or is he?",
+   "resumen": "President Donald Trump greets Nvidia CEO Jensen Huang during an AI briefing outside the White House in September. | Photo: Getty Images President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after",
+   "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth"
+  },
+  {
+   "fecha": "2026-12-04T13:57:34.000Z",
+   "categoria": "IA",
+   "fuente": "theverge.com",
+   "titulo": "DoorDash systems were hacked using ‘automated AI tools’",
+   "resumen": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash , hackers accessed its systems using \"automated AI ",
+   "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
+  },
+  {
+   "fecha": "2026-12-04T12:00:00.000Z",
+   "categoria": "IA",
+   "fuente": "theverge.com",
+   "titulo": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+   "resumen": "Bo Moore, the author of this story, accurately depicted in his living room — from a camera angle where no real camera exists. | Image by Bo Moore / The Verge AI-generated video isn't real. But how would you feel about a video that started w",
+   "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat"
+  },
+  {
+   "fecha": "2026-12-03T23:59:21.000Z",
+   "categoria": "IA",
+   "fuente": "simonwillison.net",
+   "titulo": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+   "resumen": "Creating tables and data entry in Datasette (Datasette Advent Day 3) Today's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. It also feature",
+   "link": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/"
+  },
+  {
+   "fecha": "2026-12-03T23:15:00.000Z",
+   "categoria": "IA",
+   "fuente": "theverge.com",
+   "titulo": "Silicon Valley, is this your king?",
+   "resumen": "This guy is a genius? Him? | Bloomberg via Getty Images You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was fer",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress"
+  },
+  {
+   "fecha": "2026-12-03T22:59:14.000Z",
+   "categoria": "IA",
+   "fuente": "theverge.com",
+   "titulo": "Rumors of the encryption AI apocalypse keep coming",
+   "resumen": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X . \"hearing … it's probably over for [Bitcoin],\" read a popular X post . More advanced encryption standards are needed \"as",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors"
+  },
+  {
+   "fecha": "2026-12-03T20:22:46.000Z",
+   "categoria": "IA",
+   "fuente": "theverge.com",
+   "titulo": "OpenAI slapped with a human rights complaint over its climate pollution",
+   "resumen": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that Op",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate"
+  },
+  {
+   "fecha": "2026-12-03T19:04:57.000Z",
+   "categoria": "IA",
+   "fuente": "simonwillison.net",
+   "titulo": "datasette-graphql 3.1a0",
+   "resumen": "Release: datasette-graphql 3.1a0 The most notable features in this release for the Datasette GraphQL API endpoint plugin: GraphQL queries now run as the signed-in actor, so they work on instances and tables that require authentication - whe",
+   "link": "https://simonwillison.net/2026/Dec/3/datasette-graphql/"
+  },
+  {
+   "fecha": "2026-12-03T18:00:00.000Z",
+   "categoria": "IA",
+   "fuente": "theverge.com",
+   "titulo": "Google has a new game-making tool for ‘co-creation’ with AI",
+   "resumen": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post . Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and publ",
+   "link": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming"
+  },
+  {
+   "fecha": "2026-12-02T23:59:03.000Z",
+   "categoria": "IA",
+   "fuente": "simonwillison.net",
+   "titulo": "Datasette Charts: Datasette Advent Day 2",
+   "resumen": "Datasette Charts: Datasette Advent Day 2 Datasette Charts is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data. I recorded a new video demo where I take iNaturalist sightings of brown peli",
+   "link": "https://simonwillison.net/2026/Dec/2/datasette-charts/"
+  },
+  {
+   "fecha": "2026-12-02T20:09:05.000Z",
+   "categoria": "IA",
+   "fuente": "simonwillison.net",
+   "titulo": "datasette 1.0a47",
+   "resumen": "Release: datasette 1.0a47 Several neat new features in today's Datasette alpha: Incoming many-to-one rows are now represented on the table page in the same way as many-to-many rows in Datasette 1.046 . You can now re-arrange the order in wh",
+   "link": "https://simonwillison.net/2026/Dec/2/datasette/"
+  },
+  {
+   "fecha": "2026-12-02T19:01:43.000Z",
+   "categoria": "IA",
+   "fuente": "theverge.com",
+   "titulo": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+   "resumen": "Google is launching Gemini 4 Live , the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to deve",
+   "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
+  },
+  {
+   "fecha": "2026-12-02T16:00:00.000Z",
+   "categoria": "IA",
+   "fuente": "theverge.com",
+   "titulo": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+   "resumen": "Creators will be notified if Instagram detects and restricts unlabeled AI content. | Image: Meta Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In ne",
+   "link": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked"
+  },
+  {
+   "fecha": "2026-12-02T14:30:00.000Z",
+   "categoria": "IA",
+   "fuente": "theverge.com",
+   "titulo": "OpenAI just dropped the cost of Dots by $80 a month",
+   "resumen": "Screenshots of the new activity tracker coming to OpenAI’s Dots. OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced . OpenAI originally launched Dots in September, but they ",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign"
+  },
+  {
+   "fecha": "2026-12-02T12:27:57.000Z",
+   "categoria": "IA",
+   "fuente": "theverge.com",
+   "titulo": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
+   "resumen": "Favorite sources will be marked with a blue tick badge in Google’s AI Mode and AI Overviews results. | Image: Google Google is rolling out Search updates that aim to surface more of your preferred websites and help publishers see how often ",
+   "link": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries"
+  },
+  {
+   "fecha": "2026-12-01T23:59:01.000Z",
+   "categoria": "IA",
+   "fuente": "simonwillison.net",
+   "titulo": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+   "resumen": "Large CSV imports in Datasette (Datasette Advent Day 1) My open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent",
+   "link": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/"
+  },
+  {
+   "fecha": "2026-12-01T23:08:10.000Z",
+   "categoria": "IA",
+   "fuente": "simonwillison.net",
+   "titulo": "datasette 1.0a46",
+   "resumen": "Release: datasette 1.0a46 The big new feature in this alpha is large CSV imports, which I demonstrate in the first video in a new advent calendar series that I'm planning on running up to Christmas. Also in this release: row pages now list ",
+   "link": "https://simonwillison.net/2026/Dec/1/datasette-2/"
+  },
+  {
+   "fecha": "2026-12-01T22:15:33.000Z",
+   "categoria": "IA",
+   "fuente": "theverge.com",
+   "titulo": "Google will allow you to opt out of AI training without losing your search history",
+   "resumen": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch . It's a reversal of a policy change from earlier this year, whi",
+   "link": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history"
+  },
+  {
+   "fecha": "2026-12-01T21:53:09.000Z",
+   "categoria": "IA",
+   "fuente": "simonwillison.net",
+   "titulo": "ty 1.0",
+   "resumen": "ty 1.0 Astral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\". ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Pytho",
+   "link": "https://simonwillison.net/2026/Dec/1/ty/"
+  },
+  {
+   "fecha": "2026-12-01T21:07:43.000Z",
+   "categoria": "IA",
+   "fuente": "theverge.com",
+   "titulo": "Anthropic seemed poised to end privacy — then its research dropped",
+   "resumen": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 20",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped"
+  },
+  {
+   "fecha": "2026-12-01T20:48:54.000Z",
+   "categoria": "IA",
+   "fuente": "simonwillison.net",
+   "titulo": "AT Protocol: The Spaces Public Beta is Now Live",
+   "resumen": "AT Protocol: The Spaces Public Beta is Now Live Huge new feature for AT Protocol, the open protocol standard and network used by Bluesky. Up until now everything you publish on AT Protocol has been public (and extensively mirrored across th",
+   "link": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/"
+  },
+  {
+   "fecha": "2026-11-30T23:06:28.000Z",
+   "categoria": "IA",
+   "fuente": "theverge.com",
+   "titulo": "Anthropic says its AI hasn’t broken current encryption standards",
+   "resumen": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website . The site listed \"a group of cryptographe",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world"
+  },
+  {
+   "fecha": "2026-11-30T20:32:52.000Z",
+   "categoria": "IA",
+   "fuente": "theverge.com",
+   "titulo": "The College Board says SAT test taker data was breached with help from AI",
+   "resumen": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR . In a blog post , the College",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach"
+  },
+  {
+   "fecha": "2026-11-30T19:57:27.000Z",
+   "categoria": "IA",
+   "fuente": "simonwillison.net",
+   "titulo": "Week Progress",
+   "resumen": "Tool: Week Progress Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through my allowance and it's Monday a",
+   "link": "https://simonwillison.net/2026/Nov/30/week-progress/"
+  },
+  {
+   "fecha": "2026-11-30T19:14:07.000Z",
+   "categoria": "IA",
+   "fuente": "theverge.com",
+   "titulo": "OpenAI countersues Apple for allegedly stealing trade secrets",
+   "resumen": "I think we’ve heard this one before. | Image: Cath Virginia / The Verge, Getty Images Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information ",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit"
+  },
+  {
+   "fecha": "2026-11-30T18:19:07.000Z",
+   "categoria": "IA",
+   "fuente": "technologyreview.com",
+   "titulo": "AI has helped crack the No. 1 problem in math. What now?",
+   "resumen": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here . At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the Un",
+   "link": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/"
+  },
+  {
+   "fecha": "2026-11-30T16:40:30.000Z",
+   "categoria": "IA",
+   "fuente": "technologyreview.com",
+   "titulo": "Here’s what you need to know about AI’s potential threat to encryption",
+   "resumen": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here . A frontier lab is rumored to be sitting on a mat",
+   "link": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/"
+  },
+  {
+   "fecha": "2026-12-07T00:32:33.000Z",
+   "categoria": "Sector IT",
+   "fuente": "theregister.com",
+   "titulo": "Infosys founder says not hiring entry-level staff due to AI is a business-killer",
+   "resumen": "Infosys founder Narayana Murthy has urged Indian tech businesses to continue hiring entry-level staff, arguing that relying on AI instead is counterproductive. Murthy last Friday delivered a lecture in honor of Prof. Vaidyeswaran Rajaraman,",
+   "link": "https://www.theregister.com/channel/2026/12/07/infosys-founder-says-not-hiring-entry-level-staff-due-to-ai-is-a-business-killer/5314871"
+  },
+  {
+   "fecha": "2026-12-06T21:42:49.000Z",
+   "categoria": "Sector IT",
+   "fuente": "techcrunch.com",
+   "titulo": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+   "resumen": "Anything is recommending that its app-building customers migrate to rival Replit.",
+   "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+  },
+  {
+   "fecha": "2026-12-06T21:03:40.000Z",
+   "categoria": "Sector IT",
+   "fuente": "techcrunch.com",
+   "titulo": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+   "resumen": "This was probably inevitable.",
+   "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/"
+  },
+  {
+   "fecha": "2026-12-06T20:29:22.000Z",
+   "categoria": "Sector IT",
+   "fuente": "techcrunch.com",
+   "titulo": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+   "resumen": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+   "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
+  },
+  {
+   "fecha": "2026-12-06T17:29:12.000Z",
+   "categoria": "Sector IT",
+   "fuente": "arstechnica.com",
+   "titulo": "Prime Video drops Vought Rising trailer at CCXP Brazil",
+   "resumen": "Prime Video's The Boys ended its five-season run in May and just a few days later the streaming platform released a teaser for the prequel series, Vought Rising . We haven't heard much about it since, but now we have the full trailer, which",
+   "link": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/"
+  },
+  {
+   "fecha": "2026-12-06T17:05:00.000Z",
+   "categoria": "Sector IT",
+   "fuente": "techcrunch.com",
+   "titulo": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
+   "resumen": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+   "link": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/"
+  },
+  {
+   "fecha": "2026-12-06T16:32:36.000Z",
+   "categoria": "Sector IT",
+   "fuente": "techcrunch.com",
+   "titulo": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+   "resumen": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+   "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
+  },
+  {
+   "fecha": "2026-12-06T16:00:00.000Z",
+   "categoria": "Sector IT",
+   "fuente": "techcrunch.com",
+   "titulo": "Done obsessing over Spotify Wrapped? Meet the copycats",
+   "resumen": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
+   "link": "https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats/"
+  },
+  {
+   "fecha": "2026-12-06T12:15:42.000Z",
+   "categoria": "Sector IT",
+   "fuente": "arstechnica.com",
+   "titulo": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
+   "resumen": "After years of work on Encave , the four-person Lithuanian development studio Imagination Port was counting on Steam’s Next Fest to provide the final visibility boost ahead of an Early Access release in May. The team had already decided aga",
+   "link": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/"
+  },
+  {
+   "fecha": "2026-12-06T11:45:00.000Z",
+   "categoria": "Sector IT",
+   "fuente": "theregister.com",
+   "titulo": "Lisp machines refuse to stay consigned to the parentheses of history",
+   "resumen": "Lisp machines are enjoying a revival, with emulators bringing old software to modern hardware as Symbolics resumes development of its Genera environment. On November 19, the Computer Conservation Society organized and hosted a talk by Dr St",
+   "link": "https://www.theregister.com/os-platforms/2026/12/06/lisp-machines-refuse-to-stay-consigned-to-the-parentheses-of-history/5314377"
+  },
+  {
+   "fecha": "2026-12-05T20:24:32.000Z",
+   "categoria": "Sector IT",
+   "fuente": "arstechnica.com",
+   "titulo": "US official: China tested a new kind of space weapon nobody else has",
+   "resumen": "The circumstances of China's recent test of a space-based weapon, first revealed earlier this week, was surprising to US officials tracking the Chinese military's rapid buildup in orbit. Adm. Samuel Paparo, commander of US Pacific Command, ",
+   "link": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/"
+  },
+  {
+   "fecha": "2026-12-05T20:22:40.000Z",
+   "categoria": "Sector IT",
+   "fuente": "techcrunch.com",
+   "titulo": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+   "resumen": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+   "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+  },
+  {
+   "fecha": "2026-12-05T18:51:03.000Z",
+   "categoria": "Sector IT",
+   "fuente": "techcrunch.com",
+   "titulo": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+   "resumen": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+   "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+  },
+  {
+   "fecha": "2026-12-05T17:00:00.000Z",
+   "categoria": "Sector IT",
+   "fuente": "techcrunch.com",
+   "titulo": "XGIMI Elfin Flip 4K projector review: Impressive picture quality in a compact package",
+   "resumen": "The Elfin Flip 4K is cheaper than most 4K triple-laser projectors, which I think makes it a great option for those just getting started with laser projectors.",
+   "link": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/"
+  },
+  {
+   "fecha": "2026-12-05T16:45:11.000Z",
+   "categoria": "Sector IT",
+   "fuente": "techcrunch.com",
+   "titulo": "Jensen Huang does not recall",
+   "resumen": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+   "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
+  },
+  {
+   "fecha": "2026-12-05T16:15:00.000Z",
+   "categoria": "Sector IT",
+   "fuente": "techcrunch.com",
+   "titulo": "Pebble’s $75 ring puts AI agents at your fingertips",
+   "resumen": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
+   "link": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/"
+  },
+  {
+   "fecha": "2026-12-05T15:18:36.000Z",
+   "categoria": "Sector IT",
+   "fuente": "techcrunch.com",
+   "titulo": "8 more iPhone Duo apps that put its foldable screen to good use",
+   "resumen": "With 400,000 apps now optimized for the iPhone Duo, indie developers continue to surprise us with creative uses for Apple's foldable.",
+   "link": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/"
+  },
+  {
+   "fecha": "2026-12-05T14:00:00.000Z",
+   "categoria": "Sector IT",
+   "fuente": "theregister.com",
+   "titulo": "Excel world title changes hands with less than a minute on the clock",
+   "resumen": "There's a new Excel whiz in town. China's Zhang Yunyi was crowned 2026 Microsoft Excel World Champion at a Las Vegas event this week. The three-day competition whittled down the hopefuls to 12, including last year's champion, Ireland's Diar",
+   "link": "https://www.theregister.com/offbeat/2026/12/05/excel-world-title-changes-hands-with-less-than-a-minute-on-the-clock/5314686"
+  },
+  {
+   "fecha": "2026-12-05T12:33:00.000Z",
+   "categoria": "Sector IT",
+   "fuente": "theregister.com",
+   "titulo": "In-flight entertainment chickens out halfway to Doha",
+   "resumen": "There are several forbidden words on aircraft. \"Crash\" is frowned upon, which can create problems for makers of in-flight entertainment systems. We'd call it the c-bomb, but that also has unfortunate connotations. Luckily, there are workaro",
+   "link": "https://www.theregister.com/offbeat/2026/12/05/in-flight-entertainment-chickens-out-halfway-to-doha/5314332"
+  },
+  {
+   "fecha": "2026-12-04T22:52:03.000Z",
+   "categoria": "Sector IT",
+   "fuente": "arstechnica.com",
+   "titulo": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+   "resumen": "Starting January 1, 2027, Californians will have the right to speak to a real, live, actual, embodied, human customer service agent. The request must be met within 15 minutes of requesting a human or it can be scheduled within one business ",
+   "link": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/"
+  },
+  {
+   "fecha": "2026-12-04T22:22:13.000Z",
+   "categoria": "Sector IT",
+   "fuente": "techcrunch.com",
+   "titulo": "Yo is back to remind us of a time when the internet was fun",
+   "resumen": "Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more.",
+   "link": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/"
+  },
+  {
+   "fecha": "2026-12-04T22:14:15.000Z",
+   "categoria": "Sector IT",
+   "fuente": "arstechnica.com",
+   "titulo": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
+   "resumen": "The Los Angeles Fire Department does not typically trash social media creators in public, but after this week's massive flooding, the LAFD made an exception for Jacob Hillhouse. Hillhouse is a Canadian influencer who suggests that followers",
+   "link": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/"
+  },
+  {
+   "fecha": "2026-12-04T22:07:35.000Z",
+   "categoria": "Sector IT",
+   "fuente": "techcrunch.com",
+   "titulo": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+   "resumen": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+   "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+  },
+  {
+   "fecha": "2026-12-04T21:50:23.000Z",
+   "categoria": "Sector IT",
+   "fuente": "theregister.com",
+   "titulo": "Attackers batter open source medical record system a day after bugs disclosed",
+   "resumen": "OpenEMR, an open source electronic medical record system, contained multiple bugs that attackers are exploiting in unpatched versions to steal database credentials and plant webshells. The attacks began just a day after the first vulnerabil",
+   "link": "https://www.theregister.com/security/2026/12/04/attackers-batter-open-source-medical-record-system-a-day-after-bugs-disclosed/5314810"
+  },
+  {
+   "fecha": "2026-12-04T21:12:07.000Z",
+   "categoria": "Sector IT",
+   "fuente": "arstechnica.com",
+   "titulo": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
+   "resumen": "It has not been the easiest week for Nvidia CEO Jensen Huang, whom senators accused of contradicting himself on the stand over a three-hour hearing before the Senate Banking, Housing, and Urban Affairs Committee yesterday. As Huang defended",
+   "link": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/"
+  },
+  {
+   "fecha": "2026-12-04T21:02:42.000Z",
+   "categoria": "Sector IT",
+   "fuente": "techcrunch.com",
+   "titulo": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+   "resumen": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+   "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+  },
+  {
+   "fecha": "2026-12-04T20:51:06.000Z",
+   "categoria": "Sector IT",
+   "fuente": "techcrunch.com",
+   "titulo": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+   "resumen": "Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India.",
+   "link": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/"
+  },
+  {
+   "fecha": "2026-12-04T20:46:21.000Z",
+   "categoria": "Sector IT",
+   "fuente": "theregister.com",
+   "titulo": "Researchers try and pin down exactly how fickle AI is with its changing answers",
+   "resumen": "Computing output is generally expected to be repeatable under identical conditions. Provide the same input repeatedly, and you should expect exactly the same output, though AI models can produce different results under certain circumstances",
+   "link": "https://www.theregister.com/ai-and-ml/2026/12/04/researchers-try-and-pin-down-exactly-how-fickle-ai-is-with-its-changing-answers/5314777"
+  },
+  {
+   "fecha": "2026-12-03T23:49:46.000Z",
+   "categoria": "Sector IT",
+   "fuente": "techcrunch.com",
+   "titulo": "Inference startup Baseten raises $3B at $30B valuation",
+   "resumen": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.",
+   "link": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/"
+  },
+  {
+   "fecha": "2026-12-03T22:51:23.000Z",
+   "categoria": "Sector IT",
+   "fuente": "theregister.com",
+   "titulo": "Upgrading encryption is Y2K without a deadline – but even more painful",
+   "resumen": "When the world became aware of the Year 2000 bug, we had years to prepare and a hard deadline to meet. We’ve been given no such luxury by the urgent call on Wednesday to hurry up and move to post-quantum cryptography . Those who remember th",
+   "link": "https://www.theregister.com/ai-and-ml/2026/12/03/upgrading-encryption-is-y2k-without-a-deadline-but-even-more-painful/5314456"
+  },
+  {
+   "fecha": "2026-12-03T22:46:16.000Z",
+   "categoria": "Sector IT",
+   "fuente": "arstechnica.com",
+   "titulo": "The NSA's six steps to prepare for post-quantum cryptography",
+   "resumen": "The National Security Agency has urged National Security Systems operators to accelerate their move to post-quantum cryptography immediately. Ars' Dan Goodin covered what's behind the announcement, what remains unclear, and whether there's ",
+   "link": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/"
+  },
+  {
+   "fecha": "2026-12-03T22:46:02.000Z",
+   "categoria": "Sector IT",
+   "fuente": "techcrunch.com",
+   "titulo": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
+   "resumen": "President Trump signaled that he supported a \"strong, tough, and concise\" probe into Nvidia, whose embattled CEO, Jensen Huang, has been a key Trump ally throughout his administration.",
+   "link": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/"
+  },
+  {
+   "fecha": "2026-12-03T22:27:30.000Z",
+   "categoria": "Sector IT",
+   "fuente": "arstechnica.com",
+   "titulo": "Man dies after eating cheesesteak, deepening mystery of tick-linked allergy",
+   "resumen": "One evening in central Missouri, a man in his mid-30s had a cheesesteak sandwich for dinner. The man was in good health generally and, with nothing amiss later that evening, he headed to bed. But in the middle of the night—approximately six",
+   "link": "https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/"
+  },
+  {
+   "fecha": "2026-12-03T22:22:38.000Z",
+   "categoria": "Sector IT",
+   "fuente": "techcrunch.com",
+   "titulo": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+   "resumen": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+   "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/"
+  },
+  {
+   "fecha": "2026-12-03T22:10:01.000Z",
+   "categoria": "Sector IT",
+   "fuente": "techcrunch.com",
+   "titulo": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
+   "resumen": "One bank removed the offending data-collecting code after researchers found that it shared the Social Security number and personal information of bank account applicants with tech and advertising companies.",
+   "link": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/"
+  },
+  {
+   "fecha": "2026-12-03T21:58:21.000Z",
+   "categoria": "Sector IT",
+   "fuente": "techcrunch.com",
+   "titulo": "Tesla and SpaceX aren’t merging yet. ‘We cannot guarantee that we will.’",
+   "resumen": "Tesla and SpaceX aren't close to reaching a deal to merge, Tesla board chair Robin Denholm said.",
+   "link": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/"
+  },
+  {
+   "fecha": "2026-12-03T21:55:37.000Z",
+   "categoria": "Sector IT",
+   "fuente": "theregister.com",
+   "titulo": "Block exec vetted tech fellows by giving them a bunch of AI tokens and telling them to go to town",
+   "resumen": "As AI coding tools proliferate, junior developers are facing a tougher job market, raising concerns about the software engineering talent pipeline. Without them, who will grow into tomorrow's senior leaders? Speaking at Amazon Web Services’",
+   "link": "https://www.theregister.com/devops/2026/12/03/block-exec-vetted-tech-fellows-by-giving-them-a-bunch-of-ai-tokens-and-telling-them-to-go-to-town/5314426"
+  },
+  {
+   "fecha": "2026-12-02T23:14:18.000Z",
+   "categoria": "Sector IT",
+   "fuente": "theregister.com",
+   "titulo": "Waymo promises extra Zen ride with AMD tie-up",
+   "resumen": "If your next ride aboard one of Waymo's robotaxis is particularly Zen, you might have AMD to thank for it. Waymo this week announced a multi-year collaboration with the House of Zen to deploy AMD's embedded compute platform, including x86 p",
+   "link": "https://www.theregister.com/systems/2026/12/02/waymo-promises-extra-zen-ride-with-amd-tie-up/5314119"
+  },
+  {
+   "fecha": "2026-12-02T22:44:41.000Z",
+   "categoria": "Sector IT",
+   "fuente": "techcrunch.com",
+   "titulo": "Apple’s rocky iPhone Duo rollout continues with screen shortage at retail stores",
+   "resumen": "The iPhone Duo's launch hasn't always been smooth, and a reported shortage of replacement parts for phones with cracked screens is the latest hiccup. Still, the Duo is a huge seller, and continues to gain traction in the foldables market.",
+   "link": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/"
+  },
+  {
+   "fecha": "2026-12-02T21:59:12.000Z",
+   "categoria": "Sector IT",
+   "fuente": "arstechnica.com",
+   "titulo": "Our 24 favorite Michael Caine performances",
+   "resumen": "Beloved legendary actor Sir Michael Caine, a two-time Oscar winner, has died at 93 . No cause of death has been disclosed, but the actor had been in poor health in recent years. He is survived by his wife, Shakira Baksh; daughters Dominique",
+   "link": "https://arstechnica.com/features/2026/12/our-24-favorite-michael-caine-performances/"
+  },
+  {
+   "fecha": "2026-12-02T21:59:00.000Z",
+   "categoria": "Sector IT",
+   "fuente": "theregister.com",
+   "titulo": "NSA pushes post-quantum cryptography, but quantum computers not the cause",
+   "resumen": "For years, we've been hearing that powerful quantum computers could make much of today's public-key cryptography obsolete. Now, the US National Security Agency would like to inform you that, given recent AI advances, efforts to adopt post-q",
+   "link": "https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095"
+  },
+  {
+   "fecha": "2026-12-02T21:42:03.000Z",
+   "categoria": "Sector IT",
+   "fuente": "techcrunch.com",
+   "titulo": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
+   "resumen": "The famed founder didn't divulge details on the products Discover Loop hopes to sell, but did say the team built all of its own infrastructure from scratch using agents.",
+   "link": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/"
+  },
+  {
+   "fecha": "2026-12-02T21:41:40.000Z",
+   "categoria": "Sector IT",
+   "fuente": "arstechnica.com",
+   "titulo": "Independent testing shows Army detonation didn’t spread lead through Iowa",
+   "resumen": "Independent environmental scientists in Iowa said on Wednesday that early data from their air monitoring and surface dust sampling suggest that the Army's detonation last week of several tons of deteriorated lead azide did not launch a mile",
+   "link": "https://arstechnica.com/health/2026/12/iowa-scientists-back-up-epa-findings-of-little-to-no-lead-from-army-detonation/"
+  },
+  {
+   "fecha": "2026-12-02T21:41:32.000Z",
+   "categoria": "Sector IT",
+   "fuente": "techcrunch.com",
+   "titulo": "Waymo is opening its robotaxi services to teens in 6 more cities",
+   "resumen": "Teens can now hail Waymo robotaxis in eight cities total.",
+   "link": "https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/"
+  },
+  {
+   "fecha": "2026-12-02T21:28:00.000Z",
+   "categoria": "Sector IT",
+   "fuente": "theregister.com",
+   "titulo": "It only took 13 minutes for miscreants with AI agents to compromise an ISP's servers",
+   "resumen": "Unknown attackers apparently using AI-powered tools compromised three peer servers at an ISP in just 13 minutes, according to Microsoft. Redmond identified seven other intrusions that it suspects involved AI-powered offensive tools. The vic",
+   "link": "https://www.theregister.com/security/2026/12/02/it-only-took-13-minutes-for-miscreants-with-ai-agents-to-compromise-an-isps-servers/5314087"
+  },
+  {
+   "fecha": "2026-12-02T21:00:00.000Z",
+   "categoria": "Sector IT",
+   "fuente": "theregister.com",
+   "titulo": "Ayar and MediaTek say TSMC is all ready to start cranking out next-gen optical engines",
+   "resumen": "Nvidia-backed photonics startup Ayar Labs inched closer than ever to bringing its optical interconnects to market this week, announcing a collaboration with custom XPU and SoC designer MediaTek to tape out a series of optical engines at TSM",
+   "link": "https://www.theregister.com/networks/2026/12/02/ayar-and-mediatek-say-tsmc-is-all-ready-to-start-cranking-out-next-gen-optical-engines/5314080"
+  },
+  {
+   "fecha": "2026-12-01T23:45:58.000Z",
+   "categoria": "Sector IT",
+   "fuente": "techcrunch.com",
+   "titulo": "The unfolding Jensen Huang scandal: a timeline",
+   "resumen": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+   "link": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/"
+  },
+  {
+   "fecha": "2026-12-01T23:43:48.000Z",
+   "categoria": "Sector IT",
+   "fuente": "theregister.com",
+   "titulo": "The Trainium4 choo-choo is still rolling down the track, with bigger promises than before",
+   "resumen": "Amazon's fourth-gen Trainium AI accelerators weren't quite ready in time for this year's re:Invent, but according to AWS CEO Matt Garman, the wait will be worth it. Taking the stage on Tuesday, the exec boasted that the chip will be even mo",
+   "link": "https://www.theregister.com/systems/2026/12/01/the-trainium4-choo-choo-is-still-rolling-down-the-track-with-bigger-promises-than-before/5313830"
+  },
+  {
+   "fecha": "2026-12-01T23:38:28.000Z",
+   "categoria": "Sector IT",
+   "fuente": "theregister.com",
+   "titulo": "OpenAI's latest models compromised a network simulation without human help or a built-in flaw",
+   "resumen": "Two of OpenAI’s latest models, GPT-6 Astra and GPT-6.2 Astra, compromised a hardened network simulation run by the UK-government-backed AI Security Institute (AISI). The research organization says the test shows these advanced models could ",
+   "link": "https://www.theregister.com/security/2026/12/01/openais-latest-models-compromised-a-network-simulation-without-human-help-or-a-built-in-flaw/5313838"
+  },
+  {
+   "fecha": "2026-12-01T23:25:16.000Z",
+   "categoria": "Sector IT",
+   "fuente": "techcrunch.com",
+   "titulo": "You can now use Claude by talking to your Apple Watch",
+   "resumen": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
+   "link": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/"
+  },
+  {
+   "fecha": "2026-12-01T23:00:00.000Z",
+   "categoria": "Sector IT",
+   "fuente": "techcrunch.com",
+   "titulo": "Tariffs and taxes push battery prices up, but maybe not for long",
+   "resumen": "Lithium-ion battery prices rose 5% this year, but they're still down 92% since 2010, a trend that has reshaped energy markets worldwide.",
+   "link": "https://techcrunch.com/2026/12/01/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long/"
+  },
+  {
+   "fecha": "2026-12-01T22:51:08.000Z",
+   "categoria": "Sector IT",
+   "fuente": "arstechnica.com",
+   "titulo": "FAA's root cause analysis of nationwide ground stop may neglect bigger problem",
+   "resumen": "The US Federal Aviation Administration claims to have identified the root cause of the nationwide air traffic ground stop that led to widespread flight cancellations and days of travel delays for millions of airline passengers on November 1",
+   "link": "https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight/"
+  },
+  {
+   "fecha": "2026-12-01T21:34:28.000Z",
+   "categoria": "Sector IT",
+   "fuente": "techcrunch.com",
+   "titulo": "Bolt moves in as Bird pulls scooters from dozens of cities",
+   "resumen": "Bolt, the Estonian transportation company, appears to be stepping in and taking over some of Bird's permits in several U.S. cities.",
+   "link": "https://techcrunch.com/2026/12/01/bolt-moves-in-as-bird-pulls-scooters-from-dozens-of-cities/"
+  },
+  {
+   "fecha": "2026-12-01T21:31:12.000Z",
+   "categoria": "Sector IT",
+   "fuente": "techcrunch.com",
+   "titulo": "SpaceX is planning to launch $19 billion of chips into space every year",
+   "resumen": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
+   "link": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/"
+  },
+  {
+   "fecha": "2026-12-01T21:21:33.000Z",
+   "categoria": "Sector IT",
+   "fuente": "arstechnica.com",
+   "titulo": "German company sets its sights on super heavy rocket after historic launch",
+   "resumen": "Isar Aerospace, the Munich-based startup that achieved Europe's first fully commercial orbital launch three months ago, announced Monday it is developing a significantly larger rocket designed to loft 50 metric tons of payload mass to low-E",
+   "link": "https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/"
+  },
+  {
+   "fecha": "2026-11-30T23:29:26.000Z",
+   "categoria": "Sector IT",
+   "fuente": "arstechnica.com",
+   "titulo": "VMware migration reduces Romanoff Renovations IT costs by 40 percent",
+   "resumen": "One major challenge companies face when moving from VMware's virtualization platform is transitioning away from the technology and processes they've relied on for years. This involves learning new technologies, training staff, and identifyi",
+   "link": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/"
+  },
+  {
+   "fecha": "2026-11-30T23:27:25.000Z",
+   "categoria": "Sector IT",
+   "fuente": "techcrunch.com",
+   "titulo": "Allstate’s tech outage enters second week as some systems come back online",
+   "resumen": "Employees are turning to Reddit for tech support as the insurer has yet to publicly explain what caused the outage.",
+   "link": "https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online/"
+  },
+  {
+   "fecha": "2026-11-30T23:07:44.000Z",
+   "categoria": "Sector IT",
+   "fuente": "theregister.com",
+   "titulo": "For their next big CPU, Nuvacore's founders are putting the ISA on back burner",
+   "resumen": "In the world of CPUs, there are few subjects more hotly contested than ISAs: x86 vs. Arm vs. RISC-V vs. Power, you get the idea. But if you ask Gerard Williams, the CEO of CPU startup Nuvacore, the ISA isn't nearly as important to performan",
+   "link": "https://www.theregister.com/systems/2026/11/30/nuvacore-200m-funding-round-putting-isa-on-the-back-burner/5313515"
+  },
+  {
+   "fecha": "2026-11-30T22:40:40.000Z",
+   "categoria": "Sector IT",
+   "fuente": "techcrunch.com",
+   "titulo": "Nine European gadgets worth gifting this holiday season",
+   "resumen": "While browsing the aisles of consumer gadgets show IFA Berlin, we found some very cool European gadgets that would make great gifts for the tech lovers in your life.",
+   "link": "https://techcrunch.com/2026/11/30/nine-european-gadgets-worth-gifting-this-holiday-season/"
+  },
+  {
+   "fecha": "2026-11-30T22:19:21.000Z",
+   "categoria": "Sector IT",
+   "fuente": "arstechnica.com",
+   "titulo": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
+   "resumen": "Valve has canceled the next edition of its Steam Next Fest demo promotion event, originally scheduled for February 2027, citing \"the recent substantial increase in games... shipping on Steam\" and the delays that increase is causing in Valve",
+   "link": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/"
+  },
+  {
+   "fecha": "2026-11-30T22:07:30.000Z",
+   "categoria": "Sector IT",
+   "fuente": "arstechnica.com",
+   "titulo": "China’s new export rules may block US access to robotics hardware",
+   "resumen": "China announced new restrictions on exports of robots and related robotics hardware and software technologies to take effect by year’s end. The export controls could make it more difficult for foreign customers to access China’s unparallele",
+   "link": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/"
+  },
+  {
+   "fecha": "2026-11-30T21:28:18.000Z",
+   "categoria": "Sector IT",
+   "fuente": "theregister.com",
+   "titulo": "ARTEX may be dangerous, but it's also dumb enough to hack itself",
+   "resumen": "The ARTEX AI agent may be a useful tool for miscreants looking to find bugs, but it's also vulnerable to itself, as security researchers have found out. Researchers at Danish offensive security outfit Baldur explain how easy it was to get A",
+   "link": "https://www.theregister.com/security/2026/11/30/artex-may-be-dangerous-but-its-also-dumb-enough-to-hack-itself/5313498"
+  },
+  {
+   "fecha": "2026-11-30T21:27:12.000Z",
+   "categoria": "Sector IT",
+   "fuente": "arstechnica.com",
+   "titulo": "Apple launches its first (RED) products in three years",
+   "resumen": "After a three-year pause, Apple has released (RED) versions of several of its products, including the Apple Watch Series 12. (RED), also known as (PRODUCT)RED, is an initiative from the nonprofit The ONE Campaign that partners with business",
+   "link": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/"
+  },
+  {
+   "fecha": "2026-11-30T21:17:40.000Z",
+   "categoria": "Sector IT",
+   "fuente": "techcrunch.com",
+   "titulo": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+   "resumen": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
+   "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
+  },
+  {
+   "fecha": "2026-12-04T21:00:00.000Z",
+   "categoria": "Geopolítica",
+   "fuente": "therecord.media",
+   "titulo": "American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days",
+   "resumen": "The ABA said its website has been subject to 'a high volume of AI-powered malicious activity\" since November 24, and has no time frame for restoration.",
+   "link": "https://therecord.media/american-bar-extended-website-outage-ai-attacks"
+  },
+  {
+   "fecha": "2026-12-04T17:30:00.000Z",
+   "categoria": "Geopolítica",
+   "fuente": "therecord.media",
+   "titulo": "DOJ issues guidance on corporate use of AI, saying it will not be a ‘general regulator’ of deployment",
+   "resumen": "The Department of Justice issued guidance on how it expects corporations to handle use of artificial intelligence and comply with existing laws while also making clear that it will not act as a “general regulator” of AI development or deplo",
+   "link": "https://therecord.media/artificial-intelligence-doj-regulation"
+  },
+  {
+   "fecha": "2026-12-04T16:47:00.000Z",
+   "categoria": "Geopolítica",
+   "fuente": "therecord.media",
+   "titulo": "DoorDash says AI tools used to steal user data",
+   "resumen": "DoorDash said cybercriminals stole names, phone numbers and addresses of customers but did not gain access to “full” bank account details, payment card information or passwords.",
+   "link": "https://therecord.media/doordash-data-breach-used-ai-tools"
+  },
+  {
+   "fecha": "2026-12-04T15:00:00.000Z",
+   "categoria": "Geopolítica",
+   "fuente": "therecord.media",
+   "titulo": "Texas investigating cyberattack on state environmental agency",
+   "resumen": "Texas cybersecurity officials are investigating a cyberattack on the Texas Commission on Environmental Quality that has caused outages at the agency’s offices.",
+   "link": "https://therecord.media/texas-cyberattack-environmental-outage"
+  },
+  {
+   "fecha": "2026-12-04T14:13:00.000Z",
+   "categoria": "Geopolítica",
+   "fuente": "therecord.media",
+   "titulo": "Polish public health institute restricts IT access after cyber incident",
+   "resumen": "A November 30 incident forced the Poland's National Public Health Institute to take down connections with some external services.",
+   "link": "https://therecord.media/polish-national-public-health-institute-cyber-disruption"
+  },
+  {
+   "fecha": "2026-12-03T20:18:00.000Z",
+   "categoria": "Geopolítica",
+   "fuente": "therecord.media",
+   "titulo": "European Commission: Meta likely broke the law by allowing scam ads",
+   "resumen": "An initial assessment by European authorities found that Meta repeatedly failed to protect users from scam ads on Instagram and Facebook.",
+   "link": "https://therecord.media/ec-says-meta-likely-broke-law-scam-ads"
+  },
+  {
+   "fecha": "2026-12-03T17:45:00.000Z",
+   "categoria": "Geopolítica",
+   "fuente": "therecord.media",
+   "titulo": "Port of Rotterdam investigating theft of employee data",
+   "resumen": "The Port of Rotterdam said it recently suffered a cyberattack that gave hackers access to the personal information of its employees.",
+   "link": "https://therecord.media/rotterdam-port-cyberattack-data"
+  },
+  {
+   "fecha": "2026-12-03T16:15:00.000Z",
+   "categoria": "Geopolítica",
+   "fuente": "therecord.media",
+   "titulo": "Cyberattack on French bank BRED exposes customer data, disrupts transactions",
+   "resumen": "French cooperative bank BRED Banque Populaire temporarily suspended online banking services and restricted financial transactions following a cyberattack that exposed customers’ personal and banking information.",
+   "link": "https://therecord.media/france-cyberattack-bred-breach"
+  },
+  {
+   "fecha": "2026-12-03T15:15:00.000Z",
+   "categoria": "Geopolítica",
+   "fuente": "therecord.media",
+   "titulo": "UK cyber agency confirms new encryption threat, separate from Anthropic research",
+   "resumen": "Britain’s National Cyber Security Centre said that a new threat to encryption affects algorithms “currently in use” and is independent from the theoretical attack on next-generation cryptography Anthropic warned about this week.",
+   "link": "https://therecord.media/uk-cryptography-cyber-encryption"
+  },
+  {
+   "fecha": "2026-12-03T13:30:00.000Z",
+   "categoria": "Geopolítica",
+   "fuente": "therecord.media",
+   "titulo": "UK moves forward on ransomware ban, waters down reporting requirements",
+   "resumen": "Britain will move forward with a plan to ban hospitals, schools, councils and critical infrastructure operators from making ransomware payments while scaling back previous plans to force victims to report such attacks.",
+   "link": "https://therecord.media/ransomware-united-kingdom-ban"
+  },
+  {
+   "fecha": "2026-12-02T21:30:00.000Z",
+   "categoria": "Geopolítica",
+   "fuente": "therecord.media",
+   "titulo": "Flock announces major staff reduction amid ongoing backlash",
+   "resumen": "Flock Safety on Wednesday said it is dismissing about 28% of its staff as it fights to stay afloat amid mounting public backlash against its automated license plate reader (ALPR) cameras.",
+   "link": "https://therecord.media/flock-safety-cameras-layoffs"
+  },
+  {
+   "fecha": "2026-12-02T19:15:00.000Z",
+   "categoria": "Geopolítica",
+   "fuente": "therecord.media",
+   "titulo": "NSO Group had ‘full access’ to data collected through spyware, Polish PM says",
+   "resumen": "Polish Prime Minister Donald Tusk said the Israel-based manufacturer of powerful zero-click spyware had “full access” to private data former Polish government officials collected from political opponents, including Tusk’s wife, daughter and",
+   "link": "https://therecord.media/spyware-pegasus-poland-israel"
+  },
+  {
+   "fecha": "2026-12-02T18:30:00.000Z",
+   "categoria": "Geopolítica",
+   "fuente": "therecord.media",
+   "titulo": "Accenture, Foxconn confirm breaches after ransomware groups claim attacks",
+   "resumen": "The technology companies Foxconn and Accenture each confirmed separate cybersecurity breaches following claims made by two ransomware gangs about stolen data.",
+   "link": "https://therecord.media/accenture-foxconn-ransomware-cyber"
+  },
+  {
+   "fecha": "2026-12-02T17:55:00.000Z",
+   "categoria": "Geopolítica",
+   "fuente": "therecord.media",
+   "titulo": "Feds: AI firms disclosed ‘recent discoveries’ on cryptography; NSA wants quicker switch to quantum resistance",
+   "resumen": "In a joint statement, the NSA, CISA and the Office of the National Cyber Director said multiple AI companies had disclosed discoveries \"that impact the security of some cryptographic systems currently in use.\"",
+   "link": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance"
+  },
+  {
+   "fecha": "2026-12-02T15:45:00.000Z",
+   "categoria": "Geopolítica",
+   "fuente": "therecord.media",
+   "titulo": "Russian hackers target Kyiv electric utility website amid widespread power outages",
+   "resumen": "Russian hackers targeted the website of Kyiv’s electricity distribution company, disrupting a service that residents rely on to navigate prolonged power outages caused by Russian strikes on Ukraine’s energy infrastructure.",
+   "link": "https://therecord.media/russia-kyiv-cyberattack-electricity"
+  },
+  {
+   "fecha": "2026-12-01T19:30:00.000Z",
+   "categoria": "Geopolítica",
+   "fuente": "therecord.media",
+   "titulo": "Russia’s VK sneaks back onto App Store disguised as an app for dog owners",
+   "resumen": "VKontakte, often described as Russia’s equivalent of Facebook, returned to the App Store disguised as an app for dog owners. The company called it the “biggest update yet.”",
+   "link": "https://therecord.media/vkontakte-sneaks-back-onto-app-store-dog-owner-app"
+  },
+  {
+   "fecha": "2026-12-01T19:25:00.000Z",
+   "categoria": "Geopolítica",
+   "fuente": "therecord.media",
+   "titulo": "Italian security firm fined for alleged secret tracking of workers’ geolocations",
+   "resumen": "Italy's Privacy Guarantor said security provider Sicuritalia broke worker protection laws by automatically detecting their geographic location every two minutes without proper disclosure.",
+   "link": "https://therecord.media/securitalia-italy-security-company-fined-tracking-workers"
+  },
+  {
+   "fecha": "2026-12-01T18:39:00.000Z",
+   "categoria": "Geopolítica",
+   "fuente": "therecord.media",
+   "titulo": "Government systems in Illinois, Alabama taken down after cybersecurity incidents",
+   "resumen": "Cook County Illinois' Circuit Court faced a cyberattack and subsequent disruptions on Thanksgiving, and Alabama's state pension system had to take its site offline.",
+   "link": "https://therecord.media/cyberattacks-at-cook-county-circuit-court-alabama-pension-site"
+  },
+  {
+   "fecha": "2026-12-01T18:09:00.000Z",
+   "categoria": "Geopolítica",
+   "fuente": "therecord.media",
+   "titulo": "Tech startup founders get FBI warning about emerging crypto theft scam",
+   "resumen": "Cryptocurrency fraudsters are targeting tech startup founders by learning from public data about them, earning their trust and then finalizing with a meeting in-person, the FBI says.",
+   "link": "https://therecord.media/tech-startup-founders-crypto-scam-fbi-warning"
+  },
+  {
+   "fecha": "2026-12-01T16:59:00.000Z",
+   "categoria": "Geopolítica",
+   "fuente": "therecord.media",
+   "titulo": "CISA responding to ‘numerous’ AI attacks on federal, state agencies",
+   "resumen": "The federal cyber agency published a brief advisory on agentic offensive frameworks (AOFs), saying it has observed platforms like Artex and Cairn used in a range of attacks on government agencies.",
+   "link": "https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs"
+  },
+  {
+   "fecha": "2026-11-30T21:30:00.000Z",
+   "categoria": "Geopolítica",
+   "fuente": "therecord.media",
+   "titulo": "Google to stop blocking search history for users who opt not to share it for AI training",
+   "resumen": "Since the summer, Google users who didn't want their search results to train AI have lost those results. After protests, the company says it has a new, user-friendly policy.",
+   "link": "https://therecord.media/google-allows-search-history-users-opt-out-ai-training"
+  },
+  {
+   "fecha": "2026-11-30T21:15:00.000Z",
+   "categoria": "Geopolítica",
+   "fuente": "therecord.media",
+   "titulo": "Ghana warns of cyberattacks on financial system amid banking disruptions",
+   "resumen": "Ghana’s financial system is facing multiple cybersecurity incidents that have impacted dozens of banks, the country’s central bank warned.",
+   "link": "https://therecord.media/ghana-cyberattack-financial-system"
+  },
+  {
+   "fecha": "2026-11-30T16:45:00.000Z",
+   "categoria": "Geopolítica",
+   "fuente": "therecord.media",
+   "titulo": "College Board says ‘sophisticated AI tools’ used to breach user accounts",
+   "resumen": "The nonprofit behind the SAT and AP exams suffered a cyberattack involving hackers using “sophisticated AI tools.”",
+   "link": "https://therecord.media/cyberattack-college-board-ai"
+  },
+  {
+   "fecha": "2026-11-30T15:55:00.000Z",
+   "categoria": "Geopolítica",
+   "fuente": "therecord.media",
+   "titulo": "Kazakh education platform has 2nd cyberattack, this time aimed at students",
+   "resumen": "The widely used Kazakh education software BilimClass suffered a breach over the weekend that briefly prompted a shutdown.",
+   "link": "https://therecord.media/kazakhstan-bilimclass-second-breach"
+  },
+  {
+   "fecha": "2026-11-30T15:00:00.000Z",
+   "categoria": "Geopolítica",
+   "fuente": "therecord.media",
+   "titulo": "Moscow court orders psychiatric treatment for programmer behind Russian Post hack",
+   "resumen": "A Moscow court has ordered a computer programmer to undergo mandatory psychiatric treatment for his role in a 2021 cyberattack on Russia’s state-owned postal service.",
+   "link": "https://therecord.media/russia-post-cyberattack-sentencing"
+  },
+  {
+   "fecha": "2026-12-07T03:16:00.000Z",
+   "categoria": "Defensa",
+   "fuente": "defensa.com",
+   "titulo": "Europa pone nota a la \"soberanía\" de la nube, el filtro que también afectará a la IA de defensa",
+   "resumen": "La nube europea tiene un problema de dependencia, y Bruselas quiere medirlo con una escala común. El Consejo de Transporte, Telecomunicaciones y Energía, en su formación de Telecomunicaciones, abordó el 1 de diciembre en Bruselas el estado ",
+   "link": "http://www.defensa.com/otan-y-europa/ue-pone-nota-soberania-nube-filtro-tambien-afectara-ia-defensa"
+  },
+  {
+   "fecha": "2026-12-07T03:14:00.000Z",
+   "categoria": "Defensa",
+   "fuente": "defensa.com",
+   "titulo": "Reino Unido deja en el aire el futuro del averiado HMS Protector, su único buque polar",
+   "resumen": "El Gobierno británico no sabe cuándo decidirá si repara el \"HMS Protector\", el único buque de patrulla polar de la Royal Navy. En una respuesta parlamentaria del 26 de noviembre,&nbsp;el Ministerio de Defensa (MoD) reconoció que la evaluaci",
+   "link": "http://www.defensa.com/defensa-naval/reino-unido-deja-aire-futuro-averiado-hms-protector-unico-buque"
+  },
+  {
+   "fecha": "2026-12-07T03:05:00.000Z",
+   "categoria": "Defensa",
+   "fuente": "defensa.com",
+   "titulo": "La F-110 que Navantia ofrece a la US Navy: la capacidad de ejecución de una fragata con 32 celdas de lanzamiento vertical para el hueco que dejó el fracaso de la Constellation",
+   "resumen": "En Estados Unidos, por vez primera, pese a sus ingentes presupuestos de Defensa, se está mirando el coste de adquirir buques, y no porque no tengan dinero, sino porque quieren dotar a la Navy con una enorme flota.&nbsp; Ahí entra&nbsp; en j",
+   "link": "http://www.defensa.com/defensa-naval/f-110-navantia-ofrece-us-navy-fragata-ya-grada-para-hueco-dejo"
+  },
+  {
+   "fecha": "2026-12-07T03:02:00.000Z",
+   "categoria": "Defensa",
+   "fuente": "defensa.com",
+   "titulo": "Israel proyecta su carro de combate del futuro, la primera vez en 30 años que lidera un diseño completo",
+   "resumen": "Israel ha empezado a rediseñar su carro de combate del futuro, desde el casco hasta las tecnologías centrales, por primera vez en tres décadas.",
+   "link": "http://www.defensa.com/africa-asia-pacifico/israel-redisena-carro-combate-futuro-presenta-blindado-eitan"
+  },
+  {
+   "fecha": "2026-12-06T21:39:05.000Z",
+   "categoria": "Defensa",
+   "fuente": "zona-militar.com",
+   "titulo": "El Gripen y su impacto en Colombia: el offset que puede transformar la industria de defensa del país",
+   "resumen": "Colombia firmó en noviembre de 2025 la compra de 17 cazas Gripen E/F a Saab por unos 3.100 millones de euros, un paquete que incluye 15 aviones Gripen E monoplaza y dos Gripen F biplaza, además de equipamiento, armamento, entrenamiento, ser",
+   "link": "https://www.zona-militar.com/2026/12/06/el-gripen-y-su-impacto-en-colombia-el-offset-que-puede-transformar-la-industria-de-defensa-del-pais/"
+  },
+  {
+   "fecha": "2026-12-06T20:00:00.000Z",
+   "categoria": "Defensa",
+   "fuente": "zona-militar.com",
+   "titulo": "De la agenda estratégica a la cooperación industrial: Chile y Brasil profundizan sus vínculos en defensa",
+   "resumen": "La visita oficial del ministro de Defensa Nacional de Chile, Fernando Barros, a Brasil, desarrollada entre el 24 y el 26 de noviembre, constituye una señal relevante en la agenda de relaciones bilaterales entre ambos países. Más allá de los",
+   "link": "https://www.zona-militar.com/2026/12/06/de-la-agenda-estrategica-a-la-cooperacion-industrial-chile-y-brasil-profundizan-sus-vinculos-en-defensa/"
+  },
+  {
+   "fecha": "2026-12-06T19:00:00.000Z",
+   "categoria": "Defensa",
+   "fuente": "zona-militar.com",
+   "titulo": "En 2006 Chile comenzó a recibir cazas F-16 procedentes de Países Bajos: 16 años después, sus Fighting Falcon MLU alcanzaron las 30.000 horas de vuelo",
+   "resumen": "El recambio generacional de la aviación de combate de Chile tuvo uno de sus hitos en 2006, cuando los primeros cazas F-16 adquiridos a Países Bajos aterrizaron en la Base Aérea Cerro Moreno, en Antofagasta. Para agosto de 2022, los Fighting",
+   "link": "https://www.zona-militar.com/2026/12/06/en-2006-chile-comenzo-a-recibir-cazas-f-16-procedentes-de-paises-bajos-16-anos-despues-sus-fighting-falcon-mlu-alcanzaron-las-30-000-horas-de-vuelo/"
+  },
+  {
+   "fecha": "2026-12-06T18:30:00.000Z",
+   "categoria": "Defensa",
+   "fuente": "zona-militar.com",
+   "titulo": "Por US$ 432 millones, EE.UU. autorizó la venta de los avanzados misiles aire-aire AIM-9X para la Fuerza Aérea de Qatar",
+   "resumen": "El gobierno de los Estados Unidos autorizó la posible venta de misiles aire-aire AIM-9X Sidewinder Block II y equipamiento asociado para equipar a la Fuerza Aérea de Qatar. La operación, valuada en US$ 432 millones, fue notificada por el De",
+   "link": "https://www.zona-militar.com/2026/12/06/por-us-432-millones-ee-uu-autorizo-la-venta-de-los-avanzados-misiles-aire-aire-aim-9x-para-la-fuerza-aerea-de-qatar/"
+  },
+  {
+   "fecha": "2026-12-06T18:00:00.000Z",
+   "categoria": "Defensa",
+   "fuente": "zona-militar.com",
+   "titulo": "Con la presentación de una nueva unidad, la Armada de China elevó a 11 su flota de destructores Tipo 055",
+   "resumen": "Como parte del Airshow China 2026, la Armada del Ejército Popular de Liberación de China presentó públicamente una nueva unidad de sus destructores lanzamisiles Tipo 055, identificada con el numeral 183. La aparición del buque eleva a once ",
+   "link": "https://www.zona-militar.com/2026/12/06/con-la-presentacion-de-una-nueva-unidad-la-armada-de-china-elevo-a-11-su-flota-de-destructores-tipo-055/"
+  },
+  {
+   "fecha": "2026-12-06T17:00:00.000Z",
+   "categoria": "Defensa",
+   "fuente": "zona-militar.com",
+   "titulo": "Lockheed Martin presentó una variante terrestre del misil de crucero JASSM con un alcance superior a los 900 kilómetros",
+   "resumen": "Lockheed Martin presentó una nueva variante de su familia de misiles de crucero Joint Air-to-Surface Standoff Missile (JASSM), denominada JASSM ACE Ground Launched (JASSM ACE GL). El sistema permitirá ejecutar ataques de precisión a distanc",
+   "link": "https://www.zona-militar.com/2026/12/06/lockheed-martin-presento-una-variante-terrestre-del-misil-de-crucero-jassm-con-un-alcance-superior-a-los-900-kilometros/"
+  },
+  {
+   "fecha": "2026-12-05T23:11:25.000Z",
+   "categoria": "Defensa",
+   "fuente": "twz.com",
+   "titulo": "China’s Mysterious Trimaran Is An Ultra-Modular Uncrewed Arsenal Ship",
+   "resumen": "We have just gotten a much clearer idea of the exact configuration of the exotic trimaran vessel caught on satellite at Jiangnan Shipyard in Shanghai last week . We can now say definitively that this is a stealthy uncrewed warship that is b",
+   "link": "https://www.twz.com/sea/mystery-chinese-trimaran-is-a-stealthy-drone-arsenal-ship-built-around-containerized-weapons"
+  },
+  {
+   "fecha": "2026-12-05T22:25:34.000Z",
+   "categoria": "Defensa",
+   "fuente": "breakingdefense.com",
+   "titulo": "Hegseth calls $1.5T ask an ‘absolute requirement’",
+   "resumen": "“Production lines will not expand. Submarine hulls will not hit the water, and missiles, whether they’re defensive or offensive, will not reach our warfighters or allies if this budget is not passed,” Hegseth told an audience.",
+   "link": "https://breakingdefense.com/2026/12/hegseth-calls-1-5t-ask-an-absolute-requirement/"
+  },
+  {
+   "fecha": "2026-12-05T21:36:02.000Z",
+   "categoria": "Defensa",
+   "fuente": "navalnews.com",
+   "titulo": "HII Lays Keel of Aircraft Carrier Doris Miller (CVN 81)",
+   "resumen": "HII’s Newport News Shipbuilding laid the keel for the U.S. Navy aircraft carrier Doris Miller (CVN 81) on Dec. 5, 2026, marking a key construction milestone. HII press release NEWPORT NEWS, Va., Dec. 5, 2026 — HII celebrated the ceremonial ",
+   "link": "https://www.navalnews.com/naval-news/2026/12/hii-lays-keel-of-aircraft-carrier-doris-miller-cvn-81/"
+  },
+  {
+   "fecha": "2026-12-05T21:30:44.000Z",
+   "categoria": "Defensa",
+   "fuente": "zona-militar.com",
+   "titulo": "Hace un año, Argentina recibía sus primeros F-16 e iniciaba uno de los programas de modernización más importantes de su historia",
+   "resumen": "El 5 de diciembre de 2025, la Fuerza Aérea Argentina (FAA) concretaba uno de los hitos más significativos de su historia reciente con la llegada de los primeros seis cazas F-16AM/BM Fighting Falcon al Área Material Río Cuarto, en la provinc",
+   "link": "https://www.zona-militar.com/2026/12/05/hace-un-ano-argentina-recibia-sus-primeros-f-16-e-iniciaba-uno-de-los-programas-de-modernizacion-mas-importantes-de-su-historia/"
+  },
+  {
+   "fecha": "2026-12-05T21:18:11.000Z",
+   "categoria": "Defensa",
+   "fuente": "breakingdefense.com",
+   "titulo": "Laser focused: Caudle urges Pentagon-wide directed energy strategy",
+   "resumen": "Caudle has long advocated for integrating laser weapons on ships more quickly.",
+   "link": "https://breakingdefense.com/2026/12/laser-focused-caudle-urges-pentagon-wide-directed-energy-strategy/"
+  },
+  {
+   "fecha": "2026-12-05T20:53:01.000Z",
+   "categoria": "Defensa",
+   "fuente": "twz.com",
+   "titulo": "New Details On China’s Orbital Missile Interceptor Test From America’s Top General In The Pacific",
+   "resumen": "The commander of U.S. forces in the Pacific on Saturday said he was “surprised by the brazenness of China’s employment of a weapon from space, the first time ever.” His comments came a day after it was reported that the space-based weapon s",
+   "link": "https://www.twz.com/space/new-details-on-chinas-orbital-missile-interceptor-test-from-americas-top-pacific-general"
+  },
+  {
+   "fecha": "2026-12-04T22:40:00.000Z",
+   "categoria": "Defensa",
+   "fuente": "twz.com",
+   "titulo": "Bunker Talk: Let’s Talk About All The Things We Did And Didn’t Cover This Week",
+   "resumen": "Welcome to Bunker Talk. This is a weekend open discussion post for the best commenting crew on the net, in which we can chat about all the stuff that went on this week that we didn’t cover. We can also talk about the stuff we did or whateve",
+   "link": "https://www.twz.com/news-features/bunker-talk-lets-talk-about-all-the-things-we-did-and-didnt-cover-this-week-218"
+  },
+  {
+   "fecha": "2026-12-04T22:07:30.000Z",
+   "categoria": "Defensa",
+   "fuente": "twz.com",
+   "titulo": "This Chinese Satellite Just Fired A Space-Based Anti-Missile Interceptor: Report",
+   "resumen": "The space-based weapon system that China tested earlier this year was an anti-missile interceptor, according to a new report. The Chinese satellite Shiyan-33 is said to have been the launch platform, based in part on an assessment of featur",
+   "link": "https://www.twz.com/space/this-chinese-satellite-just-fired-a-space-based-anti-missile-interceptor-report"
+  },
+  {
+   "fecha": "2026-12-04T22:00:00.000Z",
+   "categoria": "Defensa",
+   "fuente": "zona-militar.com",
+   "titulo": "Es oficial: la Armada Argentina pasa a reserva a su escuadrilla de cazabombarderos Super Étendard",
+   "resumen": "A través de un comunicado oficial fechado el 2 de diciembre, la Armada Argentina confirmó el pase a condición de reserva de la Segunda Escuadrilla Aeronaval de Caza y Ataque, equipada con los cazabombarderos de origen francés Super Étendard",
+   "link": "https://www.zona-militar.com/2026/12/04/es-oficial-la-armada-argentina-pasa-a-reserva-a-su-escuadrilla-de-cazabombarderos-super-etendard/"
+  },
+  {
+   "fecha": "2026-12-04T21:00:00.000Z",
+   "categoria": "Defensa",
+   "fuente": "zona-militar.com",
+   "titulo": "El más avanzado buque de entrenamiento de la Armada de Corea del Sur arribó por primera vez a Chile",
+   "resumen": "El buque escuela ROKS Hansando (ATH-81), perteneciente a la Armada de la República de Corea del Sur, arribó por primera vez a Chile el pasado miércoles 2 de diciembre, cuando amarró en el Molo de Abrigo del puerto de Valparaíso. La unidad l",
+   "link": "https://www.zona-militar.com/2026/12/04/el-mas-avanzado-buque-de-entrenamiento-de-la-armada-de-corea-del-sur-arribo-por-primera-vez-a-chile/"
+  },
+  {
+   "fecha": "2026-12-04T20:37:00.000Z",
+   "categoria": "Defensa",
+   "fuente": "breakingdefense.com",
+   "titulo": "Machina plans new AI-powered robotics factory in Huntsville, with two more to follow",
+   "resumen": "CEO Ed Mehr told Breaking Defense that the forthcoming Alabama facility will initially focus on producing components for the JASSM cruise missile, and that other defense platforms could follow.",
+   "link": "https://breakingdefense.com/2026/12/machina-plans-new-ai-powered-robotics-factory-in-huntsville-with-two-more-to-follow/"
+  },
+  {
+   "fecha": "2026-12-04T20:29:12.000Z",
+   "categoria": "Defensa",
+   "fuente": "twz.com",
+   "titulo": "North Korea’s First Nuclear Submarine In Final Stage Of Construction: South Korean Intel",
+   "resumen": "South Korean military intelligence assesses that North Korea’s nuclear-powered submarine has reached the final stage of external construction, marking a significant development in a program that has been under close scrutiny since the first",
+   "link": "https://www.twz.com/sea/north-koreas-first-nuclear-submarine-in-final-stage-of-construction-south-korean-intel"
+  },
+  {
+   "fecha": "2026-12-03T21:39:13.000Z",
+   "categoria": "Defensa",
+   "fuente": "navalnews.com",
+   "titulo": "Indonesia Conducts First Open-Water Torpedo Test from KSOT Submarine",
+   "resumen": "PT PAL Indonesia conducted the first open-water torpedo test from its KSOT autonomous submarine off East Java with LPD KRI Makassar. On 2 December, Indonesian state-owned shipbuilder PT PAL Indonesia conducted another torpedo-firing test fr",
+   "link": "https://www.navalnews.com/naval-news/2026/12/indonesia-first-open-water-torpedo-test-ksot-submarine/"
+  },
+  {
+   "fecha": "2026-12-03T21:21:25.000Z",
+   "categoria": "Defensa",
+   "fuente": "breakingdefense.com",
+   "titulo": "Army CTO urges industry teamwork to increase interoperability for modeling and simulation products",
+   "resumen": "“Industry, my ask to you, is team with each other, come up with the collaborative solutions so that we can actually design, build, operate together and deploy it as fast as humanly possible to make sure it actually meets our training object",
+   "link": "https://breakingdefense.com/2026/12/army-cto-urges-industry-teamwork-to-increase-interoperability-for-modeling-and-simulation-products/"
+  },
+  {
+   "fecha": "2026-12-03T21:01:06.000Z",
+   "categoria": "Defensa",
+   "fuente": "twz.com",
+   "titulo": "Dozens of VAMPIRE Counter-Drone Laser Rocket Systems Heading To Mideast",
+   "resumen": "The Army says that as a result of savings accrued in a program that replaces arms provided to Ukraine, it is using “emergency” funding to ship of hundreds of drone-killing, laser-guided 70mm Advanced Precision Kill Weapon System (APKWS) roc",
+   "link": "https://www.twz.com/land/dozens-of-vampire-counter-drone-laser-rocket-systems-heading-to-mideast"
+  },
+  {
+   "fecha": "2026-12-03T21:00:00.000Z",
+   "categoria": "Defensa",
+   "fuente": "zona-militar.com",
+   "titulo": "La surcoreana Hanwha pisa fuerte en Chile con la presentación en EXPONAVAL del submarino OCEAN 2000 LAFKEN y la Fragata 4000",
+   "resumen": "En el marco de una nueva edición de EXPONAVAL, la cuál se desarrolla entre los días 1 y 3 de diciembre en Santiago de Chile, la compañía surcoreana Hanwha Ocean está presentando sus propuestas para futuros programas de modernización que enc",
+   "link": "https://www.zona-militar.com/2026/12/03/la-surcoreana-hanwha-pisa-fuerte-en-chile-con-la-presentacion-en-exponaval-del-submarino-ocean-2000-lafken-y-la-fragata-4000/"
+  },
+  {
+   "fecha": "2026-12-03T20:47:00.000Z",
+   "categoria": "Defensa",
+   "fuente": "militaryembedded.com",
+   "titulo": "AI-enabled drone swarm demonstrated by Patria and partners",
+   "resumen": "HELSINKI, Finland. Patria demonstrated new uncrewed aerial systems and introduced its SWARMR drone-swarm concept during a closed test event in Finland, the company announced in a statement.",
+   "link": "https://militaryembedded.com/unmanned/test/ai-enabled-drone-swarm-demonstrated-by-patria-and-partners"
+  },
+  {
+   "fecha": "2026-12-03T20:43:58.000Z",
+   "categoria": "Defensa",
+   "fuente": "navalnews.com",
+   "titulo": "Brazil Conducts First MANSUP-ER Anti-Ship Missile Launch",
+   "resumen": "Brazilian defence firm SIATT ( Sistemas Integrados de Alto Teor Tecnológico ) conducted the first launch of its MANSUP-ER extended-range anti-ship missile on November 27, 2026, from a ground-based launcher at the Brazilian Army’s Evaluation",
+   "link": "https://www.navalnews.com/naval-news/2026/12/brazil-conducts-first-mansup-er-anti-ship-missile-launch/"
+  },
+  {
+   "fecha": "2026-12-02T22:00:00.000Z",
+   "categoria": "Defensa",
+   "fuente": "defensa.com",
+   "titulo": "Damen completa la construcción del navío multifuncional destinado a la Marina de Portugal",
+   "resumen": "La holandesa Damen ha completado la construcción del navío multifuncional destinado a la marina militar de Portugal, \"D. João II\" , que será sometido a pruebas de puerto y mar previas a su llegada a Lisboa, prevista para abril de 2027.",
+   "link": "http://www.defensa.com/defensa-naval/damen-completa-construccion-navio-multifuncional-destinado"
+  },
+  {
+   "fecha": "2026-12-02T21:30:00.000Z",
+   "categoria": "Defensa",
+   "fuente": "breakingdefense.com",
+   "titulo": "NSA urges ‘immediate’ shift to post-quantum encryption for National Security Systems",
+   "resumen": "In the meantime, the NSA and federal partners attempted to reassure the public that AI does not present an “immediate threat” to encryption currently in use.",
+   "link": "https://breakingdefense.com/2026/12/nsa-urges-immediate-shift-to-post-quantum-encryption-for-national-security-systems/"
+  },
+  {
+   "fecha": "2026-12-02T21:17:33.000Z",
+   "categoria": "Defensa",
+   "fuente": "twz.com",
+   "titulo": "China’s FH-97A Loyal Wingman Drone Reappears As A Real Aircraft",
+   "resumen": "China’s Feihong FH-97A combat drone has made a significant new appearance at Airshow China 2026 in Zhuhai. Unlike the aircraft’s previous public appearances, which featured display models , the latest presentation shows what appears to be a",
+   "link": "https://www.twz.com/air/chinas-fh-97a-loyal-wingman-drone-reappears-as-a-real-aircraft"
+  },
+  {
+   "fecha": "2026-12-02T21:09:23.000Z",
+   "categoria": "Defensa",
+   "fuente": "breakingdefense.com",
+   "titulo": "Trading dragons for tanks: Skyral, once aspiring videogame firm, aids British Army virtual training",
+   "resumen": "Skyral co-founder Naomi Hulme told Breaking Defense the company’s realistic simulations should be ready to go by spring.",
+   "link": "https://breakingdefense.com/2026/12/trading-dragons-for-tanks-skyral-once-aspiring-videogame-firm-aids-british-army-virtual-training/"
+  },
+  {
+   "fecha": "2026-12-02T21:00:00.000Z",
+   "categoria": "Defensa",
+   "fuente": "zona-militar.com",
+   "titulo": "Después de 17 años, Argentina prepara su regreso como país anfitrión del Ejercicio Multinacional UNITAS en 2027",
+   "resumen": "De cara a lo que será el comienzo de las operaciones en mayo del año próximo, la Argentina ha puesto en marcha la Conferencia de Planeamiento Inicial para el ejercicio multinacional UNITAS, mismo que vuelve a elegirla como nación anfitriona",
+   "link": "https://www.zona-militar.com/2026/12/02/despues-de-17-anos-argentina-prepara-su-regreso-como-pais-anfitrion-del-ejercicio-multinacional-unitas-en-2027/"
+  },
+  {
+   "fecha": "2026-12-02T20:00:00.000Z",
+   "categoria": "Defensa",
+   "fuente": "zona-militar.com",
+   "titulo": "Leonardo propone potenciar al Guarani 6×6 del Ejército Brasileño con la torre HITFIST 30 UL y misiles antitanque nacionales",
+   "resumen": "Durante la cobertura de la 9.ª Mostra BID Brasil, el corresponsal de Zona Militar en Brasil, Angelo Nicolaci, conversó con el equipo de Leonardo sobre la propuesta de la torre remotamente controlada HITFIST 30 UL para el Ejército Brasileño.",
+   "link": "https://www.zona-militar.com/2026/12/02/leonardo-propone-potenciar-al-guarani-6x6-del-ejercito-brasileno-con-la-torre-hitfist-30-ul-y-misiles-antitanque-nacionales/"
+  },
+  {
+   "fecha": "2026-12-01T23:10:00.000Z",
+   "categoria": "Defensa",
+   "fuente": "defensa.com",
+   "titulo": "El presidente de Chile inaugura Exponaval 2026",
+   "resumen": "La mayor edición hasta la fecha de Exponaval, con 130 expositores y un récord de visitantes, quiere posicionar a Chile como un actor estratégico en el ámbito naval global. Inaugurada por el presidente de Chile, José Antonio Kast Rist , quie",
+   "link": "http://www.defensa.com/exponaval-2026/presidente-chile-inaugura-exponaval-20261"
+  },
+  {
+   "fecha": "2026-12-01T22:40:37.000Z",
+   "categoria": "Defensa",
+   "fuente": "twz.com",
+   "titulo": "Chinese YJ-21E/S Air-Launched Ballistic Missile That Can Be Carried By A Fighter Emerges",
+   "resumen": "A new Chinese air-launched ballistic missile (ALBM), the YJ-21E/S, has emerged in the lead-up to the biennial Zhuhai Airshow. From the displays taking shape now, the new weapon is clearly intended for employment from versions of the J-10C f",
+   "link": "https://www.twz.com/air/chinese-yj-21e-s-air-launched-ballistic-missile-that-can-be-carried-by-a-fighter-emerges"
+  },
+  {
+   "fecha": "2026-12-01T22:02:13.000Z",
+   "categoria": "Defensa",
+   "fuente": "c4isrnet.com",
+   "titulo": "New NATO Arctic force launches inaugural drills with Finnish troops",
+   "resumen": "",
+   "link": "https://www.c4isrnet.com/videos/2026/12/01/new-nato-arctic-force-launches-inaugural-drills-with-finnish-troops/"
+  },
+  {
+   "fecha": "2026-12-01T21:44:37.000Z",
+   "categoria": "Defensa",
+   "fuente": "breakingdefense.com",
+   "titulo": "Military training environments are ‘spotty at best,’ creating cognitive burden: Officials",
+   "resumen": "A lack of interoperability between the services makes it difficult to integrate and standardize training data, officials said.",
+   "link": "https://breakingdefense.com/2026/12/military-training-environments-are-spotty-at-best-creating-cognitive-burden-officials/"
+  },
+  {
+   "fecha": "2026-12-01T21:30:00.000Z",
+   "categoria": "Defensa",
+   "fuente": "zona-militar.com",
+   "titulo": "La Armada recibió la autorización para desplegar Infantes de Marina en Brasil para participar en la Operación Dragón",
+   "resumen": "A través del Decreto de Necesidad y Urgencia 1428/2026, el Gobierno Nacional autorizó el despliegue de personal y medios de la Armada Argentina hacia Brasil para participar en el ejercicio combinado Operación Dragón (Dragão), anteriormente ",
+   "link": "https://www.zona-militar.com/2026/12/01/la-armada-recibio-la-autorizacion-para-desplegar-infantes-de-marina-en-brasil-para-participar-en-la-operacion-dragon/"
+  },
+  {
+   "fecha": "2026-12-01T21:00:00.000Z",
+   "categoria": "Defensa",
+   "fuente": "zona-militar.com",
+   "titulo": "DAMEN suma a empresas locales para dar apoyo al ciclo de vida a la nueva fragata PES de la Armada Colombiana",
+   "resumen": "En lo que representa una importante novedad para el programa de fragatas denominado Plataforma Estratégica de Superficie (PES) encarado por la Armada Colombiana, la empresa neerlandesa DAMEN anunció que sumará a una compañía local para brin",
+   "link": "https://www.zona-militar.com/2026/12/01/damen-suma-a-empresas-locales-para-dar-apoyo-al-ciclo-de-vida-a-la-nueva-fragata-pes-de-la-armada-colombiana/"
+  },
+  {
+   "fecha": "2026-11-30T23:50:00.000Z",
+   "categoria": "Defensa",
+   "fuente": "defensa.com",
+   "titulo": "Reunión de Estado Mayor de las Armadas de Chile y España",
+   "resumen": "Las Armadas de Chile y España celebraron entre el 25 y el 27 de noviembre en Santiago y Valparaíso la cuarta Reunión de Estados Mayores . Las delegaciones, encabezadas por el contraalmirante José Agustín Pájaro y el vicealmirante Ignacio Pa",
+   "link": "http://www.defensa.com/chile/armadas-chile-espana-cierran-iv-reunion-estados-mayores"
+  },
+  {
+   "fecha": "2026-11-30T23:30:00.000Z",
+   "categoria": "Defensa",
+   "fuente": "defensa.com",
+   "titulo": "Nuevo esquema de pintura Ghost Gray para los F-16 agresores de la Fuerza Aérea de Estados Unidos",
+   "resumen": "El 309º Grupo de Mantenimiento y Regeneración Aeroespacial de la Fuerza Aérea de Estados Unidos ha presentado un nuevo esquema de camuflaje pixelado para los F-16 agresores: el Ghost Gray Aggressor.",
+   "link": "http://www.defensa.com/otan-y-europa/nuevo-esquema-pintura-ghost-gray-para-f-16-agresores-fuerza"
+  },
+  {
+   "fecha": "2026-11-30T23:10:00.000Z",
+   "categoria": "Defensa",
+   "fuente": "defensa.com",
+   "titulo": "Inicio de la campaña antártica argentina",
+   "resumen": "La Campaña Antártica de Verano 2026-2027 comenzó el 28 de noviembre con la zarpada del rompehielos ARA \"Almirante Irízar\" de la Armada Argentina y tendrá una duración aproximada de 120 días.&nbsp;",
+   "link": "http://www.defensa.com/argentina/inicio-de-la-campana-antartica"
+  },
+  {
+   "fecha": "2026-11-30T22:40:37.000Z",
+   "categoria": "Defensa",
+   "fuente": "twz.com",
+   "titulo": "New Exotic Chinese Trimaran Naval Ship Caught On Satellite Imagery",
+   "resumen": "We now have satellite imagery of what appears to be a trimaran naval vessel with a highly exotic design at a shipyard in the Chinese city of Shanghai, which Naval News first reported on earlier today. From what can be seen so far, it might ",
+   "link": "https://www.twz.com/news-features/new-exotic-chinese-trimaran-naval-ship-caught-on-satellite-imagery"
+  },
+  {
+   "fecha": "2026-11-30T22:12:58.000Z",
+   "categoria": "Defensa",
+   "fuente": "twz.com",
+   "titulo": "Pentagon Needs Billions For Munitions Storage Bunkers For All The New Weapons It’s Building",
+   "resumen": "As the military ramps up production of missiles , bombs and other munitions in an effort to restore and expand its stockpiles, the Pentagon says it will take billions of dollars to fix or replace existing storage facilities and build new on",
+   "link": "https://www.twz.com/air/pentagon-needs-billions-for-munitions-storage-bunkers-for-all-the-new-weapons-its-building"
+  },
+  {
+   "fecha": "2026-11-30T22:00:00.000Z",
+   "categoria": "Defensa",
+   "fuente": "zona-militar.com",
+   "titulo": "“El Sentinela es el primer radar naval desarrollado en Brasil”: Omnisys destacó en BID el nuevo hito de la industria de defensa brasileña",
+   "resumen": "La expansión de la capacidad industrial, el desarrollo de tecnologías en Brasil y la búsqueda de nuevos mercados internacionales forman parte de la estrategia de Omnisys. Durante la 9.ª Mostra BID Brasil, en Brasilia, estos movimientos suma",
+   "link": "https://www.zona-militar.com/2026/11/30/el-sentinela-es-el-primer-radar-naval-desarrollado-en-brasil-omnisys-destaco-en-bid-el-nuevo-hito-de-la-industria-de-defensa-brasilena/"
+  },
+  {
+   "fecha": "2026-12-06T21:20:00.000Z",
+   "categoria": "Argentina",
+   "fuente": "iprofesional.com",
+   "titulo": "Cómo entregar tu iPhone usado a otra persona sin riesgos para tus datos",
+   "resumen": "Cuanto más antiguo es el equipo, más atención requiere su seguridad. Estos son los ajustes que conviene revisar antes de pasarlo a un familiar (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).",
+   "link": "https://www.iprofesional.com/tecnologia/471043-como-entregar-tu-iphone-usado-a-otra-persona-sin-riesgos-para-tus-datos"
+  },
+  {
+   "fecha": "2026-12-06T09:16:00.000Z",
+   "categoria": "Argentina",
+   "fuente": "iprofesional.com",
+   "titulo": "Galaxy Z Fold 9: cuánto costaría el nuevo celular plegable de Samsung",
+   "resumen": "Por primera vez, la compañía surcoreana ofrecería tres variantes del mismo modelo plegable tipo libro, cada una apuntada a un bolsillo distinto. (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]",
+   "link": "https://www.iprofesional.com/tecnologia/470454-galaxy-z-fold-9-cuanto-costaria-el-nuevo-celular-plegable-de-samsung"
+  },
+  {
+   "fecha": "2026-12-06T08:11:00.000Z",
+   "categoria": "Argentina",
+   "fuente": "ambito.com",
+   "titulo": "Dólar blue hoy: a cuánto opera este domingo 6 de diciembre",
+   "resumen": "Conocé las cotizaciones dólar blue, el oficial, el MEP y el CCL.",
+   "link": "https://www.ambito.com/finanzas/dolar-blue-hoy-cuanto-opera-este-domingo-6-diciembre-n6353021"
+  },
+  {
+   "fecha": "2026-12-06T08:11:00.000Z",
+   "categoria": "Argentina",
+   "fuente": "ambito.com",
+   "titulo": "Dólar hoy: a cuánto cotiza este domingo 6 de diciembre",
+   "resumen": "Conocé las cotizaciones dólar blue, el oficial, el MEP y el CCL.",
+   "link": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-domingo-6-diciembre-n6353020"
+  },
+  {
+   "fecha": "2026-12-05T20:25:00.000Z",
+   "categoria": "Argentina",
+   "fuente": "iprofesional.com",
+   "titulo": "Google planea anuncios en Gemini con datos de chats",
+   "resumen": "La empresa prepara avisos comerciales dentro de las charlas privadas de su asistente para compensar la desaceleración de su negocio publicitario (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]",
+   "link": "https://www.iprofesional.com/tecnologia/470774-gemini-sumara-anuncios-en-sus-chats"
+  },
+  {
+   "fecha": "2026-12-05T20:25:00.000Z",
+   "categoria": "Argentina",
+   "fuente": "iprofesional.com",
+   "titulo": "Google revela el impacto de su inteligencia artificial en el tráfico de la web",
+   "resumen": "El buscador transparenta los clics de sus respuestas sintéticas y unifica las preferencias de los usuarios en una sola herramienta (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(argumen",
+   "link": "https://www.iprofesional.com/tecnologia/470784-google-anade-metricas-de-ia-y-favoritos-en-search-console"
+  },
+  {
+   "fecha": "2026-12-05T20:25:00.000Z",
+   "categoria": "Argentina",
+   "fuente": "iprofesional.com",
+   "titulo": "Starlink renueva su esquema de precios en Argentina y deja atrás la multa de entrada",
+   "resumen": "Starlink no pide contrato de permanencia por la compra del equipo, así que comprarlo en un distribuidor y activarlo después no implica ninguna atadura (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r]",
+   "link": "https://www.iprofesional.com/tecnologia/470924-starlink-dejo-de-cobrar-la-multa-por-alta-demanda-y-ahora-el-precio-cambia-segun-la-zona"
+  },
+  {
+   "fecha": "2026-12-05T20:00:00.000Z",
+   "categoria": "Argentina",
+   "fuente": "iprofesional.com",
+   "titulo": "Google planea reemplazar los enlaces de su buscador con un agente autónomo",
+   "resumen": "Un plan confidencial proyecta reemplazar la lista de enlaces por un asistente autónomo con acceso a tus correos, pagos y rutinas diarias. (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(",
+   "link": "https://www.iprofesional.com/tecnologia/470763-google-search-sera-un-agente-personal-en-2027"
+  },
+  {
+   "fecha": "2026-12-05T14:06:00.000Z",
+   "categoria": "Argentina",
+   "fuente": "ambito.com",
+   "titulo": "Dólar blue hoy: a cuánto opera este sábado 5 de diciembre",
+   "resumen": "Conocé las cotizaciones dólar blue, el oficial, el MEP y el CCL.",
+   "link": "https://www.ambito.com/finanzas/dolar-blue-hoy-cuanto-opera-este-sabado-5-diciembre-n6352871"
+  },
+  {
+   "fecha": "2026-12-05T14:05:00.000Z",
+   "categoria": "Argentina",
+   "fuente": "ambito.com",
+   "titulo": "Dólar hoy: a cuánto cotiza este sábado 5 de diciembre",
+   "resumen": "Conocé las cotizaciones dólar blue, el oficial, el MEP y el CCL.",
+   "link": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-sabado-5-diciembre-n6352870"
+  },
+  {
+   "fecha": "2026-12-04T23:57:00.000Z",
+   "categoria": "Argentina",
+   "fuente": "ambito.com",
+   "titulo": "Dólar: los gurúes de la city elevaron sus estimaciones y ya lo ven por encima de los $2.000 en 2027",
+   "resumen": "Tras la suba del 5% del dólar oficial en noviembre, los analistas del REM del Banco Central elevaron sus proyecciones cambiarias. Para el año electoral, anticipan que el tipo de cambio volverá a ganarle a la inflación.",
+   "link": "https://www.ambito.com/finanzas/dolar-los-gurues-la-city-elevaron-sus-estimaciones-y-ya-lo-ven-encima-los-2000-2027-n6352842"
+  },
+  {
+   "fecha": "2026-12-04T22:49:00.000Z",
+   "categoria": "Argentina",
+   "fuente": "iprofesional.com",
+   "titulo": "Las 3 famosas que le prohiberon usar el celular a sus hijos y por qué",
+   "resumen": "Cada vez más figuras del espectáculo optan por postergar el acceso de sus hijos a la tecnología y establecer mayores límites. Los motivos (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(",
+   "link": "https://www.iprofesional.com/tecnologia/471156-quienes-son-las-3-famosas-que-prohiberon-usar-el-celular-a-sus-hijos-y-por-que"
+  },
+  {
+   "fecha": "2026-12-04T22:05:00.000Z",
+   "categoria": "Argentina",
+   "fuente": "iprofesional.com",
+   "titulo": "Propina con QR y tarjeta: las claves para no pagar de más en restaurantes",
+   "resumen": "Qué opciones hay, cómo se usa hoy la versión digital de la propina y la clave para no gastar más de la cuenta. El error más común (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(argument",
+   "link": "https://www.iprofesional.com/economia/471147-propina-con-qr-y-tarjeta-claves-para-no-pagar-de-mas-en-restaurantes"
+  },
+  {
+   "fecha": "2026-12-04T21:24:00.000Z",
+   "categoria": "Argentina",
+   "fuente": "ambito.com",
+   "titulo": "El BCRA compró casi u$s250 millones en la semana, el monto más importante desde octubre",
+   "resumen": "Logró sumar u$s30 millones y encadenó tres jornadas consecutivas de intervención positiva, con un saldo de u$s129 millones en lo que va de diciembre. Las tenencias internacionales volvieron a superar los u$s49.000 millones. Y el dólar mayor",
+   "link": "https://www.ambito.com/finanzas/el-bcra-compro-casi-us250-millones-la-semana-el-monto-mas-importante-octubre-n6352799"
+  },
+  {
+   "fecha": "2026-12-04T21:18:00.000Z",
+   "categoria": "Argentina",
+   "fuente": "ambito.com",
+   "titulo": "El dólar blue retrocedió en la primera semana de diciembre, tras un rally de $130 en noviembre",
+   "resumen": "El tipo de cambio informal perdió impulso y retrocedió $35 pesos en el comienzo del último mes del año. La brecha con el dólar oficial se achicó.",
+   "link": "https://www.ambito.com/finanzas/el-dolar-blue-cayo-la-primera-semana-diciembre-un-rally-130-noviembre-n6352800"
+  },
+  {
+   "fecha": "2026-12-04T19:37:00.000Z",
+   "categoria": "Argentina",
+   "fuente": "iprofesional.com",
+   "titulo": "Los nuevos celulares premium que llegan al país para competir con Samsung y Apple",
+   "resumen": "Distintas marcas asiáticas llegan al país para disputar el segmento Premium que, hasta ahora, está dominado por Apple y Samsung (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)",
+   "link": "https://www.iprofesional.com/tecnologia/471123-los-nuevos-celulares-premium-que-llegan-al-pais-para-competir-con-samsung-y-apple"
+  },
+  {
+   "fecha": "2026-12-03T21:27:00.000Z",
+   "categoria": "Argentina",
+   "fuente": "ambito.com",
+   "titulo": "El BCRA compró casi u$s100 millones en el mes y las reservas volvieron a superar los u$s49.000 millones",
+   "resumen": "Encadenó dos ruedas con adquisiciones y elevó a u$s16.584 millones el saldo positivo acumulado en 2026. Las tenencias internacionales aumentaron u$s363 millones, favorecidas por el repunte del oro, mientras el dólar mayorista registró una l",
+   "link": "https://www.ambito.com/finanzas/el-bcra-compro-casi-us100-millones-el-mes-y-las-reservas-volvieron-superar-los-us49000-millones-n6352342"
+  },
+  {
+   "fecha": "2026-12-03T20:23:00.000Z",
+   "categoria": "Argentina",
+   "fuente": "iprofesional.com",
+   "titulo": "¿Cuál es el último lanzamiento que busca reemplazar al celular?",
+   "resumen": "Meta lanzó Muse Charm y reveló a partir de qué fecha estará disponible en el mercado. Cuánto costará y otros detalles del lanzamiento",
+   "link": "https://www.iprofesional.com/tecnologia/470995-cual-es-el-ultimo-lanzamiento-que-busca-reemplazar-al-celular"
+  },
+  {
+   "fecha": "2026-12-03T20:08:00.000Z",
+   "categoria": "Argentina",
+   "fuente": "ambito.com",
+   "titulo": "El dólar blue cedió $5 y la brecha perforó el 3% ante un nuevo récord del oficial",
+   "resumen": "El paralelo terminó en $1.665 para la venta y revirtió el avance de la jornada previa. En tanto, el mayorista alcanzó $1.618 y redujo la distancia entre ambas cotizaciones a alrededor de 2,9%.",
+   "link": "https://www.ambito.com/finanzas/el-dolar-blue-cedio-5-y-la-brecha-perforo-el-3-un-nuevo-record-del-oficia-n6352306"
+  },
+  {
+   "fecha": "2026-12-03T19:30:14.000Z",
+   "categoria": "Argentina",
+   "fuente": "ambito.com",
+   "titulo": "Dólar blue hoy: a cuánto cerró este jueves 3 de diciembre",
+   "resumen": "Conocé las cotizaciones dólar blue, el oficial, el MEP y el CCL.",
+   "link": "https://www.ambito.com/finanzas/dolar-blue-hoy-cuanto-cerro-este-jueves-3-diciembre-n6352295"
+  },
+  {
+   "fecha": "2026-12-03T19:30:08.000Z",
+   "categoria": "Argentina",
+   "fuente": "ambito.com",
+   "titulo": "Dólar hoy: a cuánto cerró este jueves 3 de diciembre",
+   "resumen": "Conocé las cotizaciones dólar blue, el oficial, el MEP y el CCL.",
+   "link": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cerro-este-jueves-3-diciembre-n6352294"
+  },
+  {
+   "fecha": "2026-12-03T18:50:00.000Z",
+   "categoria": "Argentina",
+   "fuente": "iprofesional.com",
+   "titulo": "Derrumbe de Bitcoin arrastra a criptos y hay temor entre inversores: qué alertan expertos",
+   "resumen": "La principal criptomoneda del mundo se hunde más del 10% este jueves y toca mínimos en más de dos años. Los factores detrás del derrumbe",
+   "link": "https://www.iprofesional.com/economia/470970-bitcoin-sufrio-desplome-feroz-encendio-alarmas-mercado-cripto-diciembre-2026"
+  },
+  {
+   "fecha": "2026-12-02T22:37:00.000Z",
+   "categoria": "Argentina",
+   "fuente": "ambito.com",
+   "titulo": "El dólar blue rebotó tras sufrir su peor caída diaria en más de un año",
+   "resumen": "La divisa informal recuperó apenas una parte de la caída registrada el martes y se mantuvo por debajo de los $1.700.",
+   "link": "https://www.ambito.com/finanzas/el-dolar-blue-reboto-sufrir-su-peor-caida-diaria-mas-un-ano-n6351906"
+  },
+  {
+   "fecha": "2026-12-02T22:09:00.000Z",
+   "categoria": "Argentina",
+   "fuente": "ambito.com",
+   "titulo": "El BCRA retomó las compras a ritmo moderado y ya acumuló más de u$s16.500 millones en el año",
+   "resumen": "La autoridad monetaria adquirió u$s38 millones, con una participación cercana al 6% del volumen negociado en el mercado oficial. Sin embargo, las tenencias internacionales retrocedieron u$s570 millones, pese a la recuperación del oro, mient",
+   "link": "https://www.ambito.com/finanzas/el-bcra-retomo-las-compras-ritmo-moderado-y-ya-acumulo-mas-us16500-millones-el-ano-n6351882"
+  },
+  {
+   "fecha": "2026-12-02T19:29:29.000Z",
+   "categoria": "Argentina",
+   "fuente": "ambito.com",
+   "titulo": "Dólar hoy: a cuánto cerró este miércoles 2 de diciembre",
+   "resumen": "Conocé las cotizaciones dólar blue, el oficial, el MEP y el CCL.",
+   "link": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cerro-este-miercoles-2-diciembre-n6351845"
+  },
+  {
+   "fecha": "2026-12-02T19:29:20.000Z",
+   "categoria": "Argentina",
+   "fuente": "ambito.com",
+   "titulo": "Dólar blue hoy: a cuánto cerró este miércoles 2 de diciembre",
+   "resumen": "Conocé las cotizaciones dólar blue, el oficial, el MEP y el CCL.",
+   "link": "https://www.ambito.com/finanzas/dolar-blue-hoy-cuanto-cerro-este-miercoles-2-diciembre-n6351846"
+  },
+  {
+   "fecha": "2026-12-02T15:59:00.000Z",
+   "categoria": "Argentina",
+   "fuente": "ambito.com",
+   "titulo": "Aguinaldo: cómo invertirlo para ganarle a la inflación, cubrirse del dólar o cancelar deudas",
+   "resumen": "Los especialistas recomiendan evitar que los pesos del aguinaldo queden inmovilizados y elegir instrumentos según el horizonte temporal en el que se necesitará el dinero.",
+   "link": "https://www.ambito.com/finanzas/aguinaldo-como-invertirlo-ganarle-la-inflacion-cubrirse-del-dolar-o-cancelar-deudas-n6351683"
+  },
+  {
+   "fecha": "2026-12-02T14:03:00.000Z",
+   "categoria": "Argentina",
+   "fuente": "iprofesional.com",
+   "titulo": "Mercado Pago será banco y pagará sueldos y jubilaciones: la historia de garage de Marcos Galperin",
+   "resumen": "Los momentos más memorables y las apuestas clave que llevaron a Marcos Galperin a ser uno de los CEO más exitosos de la historia del continente",
+   "link": "https://www.iprofesional.com/management/429002-la-trayectoria-de-marcos-galperin-hitos-mas-importantes-del-ceo-de-mercado-libre"
+  },
+  {
+   "fecha": "2026-12-01T23:52:00.000Z",
+   "categoria": "Argentina",
+   "fuente": "iprofesional.com",
+   "titulo": "Camuzzi lanza en Vaca Muerta un servicio de GNC para reducir costos y emisiones en pozo",
+   "resumen": "La firma proyecta abastecer sets de fractura desde el segundo semestre de 2027 con una planta compresora y logística de GNC para Vaca Muerta",
+   "link": "https://www.iprofesional.com/energia/470718-camuzzi-lanza-servicio-de-gnc-en-vaca-muerta-para-bajar-costos-y-emisiones"
+  },
+  {
+   "fecha": "2026-12-01T22:32:00.000Z",
+   "categoria": "Argentina",
+   "fuente": "ambito.com",
+   "titulo": "El BCRA salió a evitar un nuevo apretón de liquidez y la city se pregunta qué pasará con las tasas en diciembre",
+   "resumen": "Con el motivo de evitar una disparada en las tasas cortas, el BCRA intervino para inyectar liquidez. Pese a ello, en las ruedas de pases siguió retirando pesos de circulación.",
+   "link": "https://www.ambito.com/finanzas/el-bcra-salio-evitar-un-nuevo-apreton-liquidez-y-la-city-se-pregunta-que-pasara-las-tasas-diciembre-n6351328"
+  },
+  {
+   "fecha": "2026-12-01T22:04:00.000Z",
+   "categoria": "Argentina",
+   "fuente": "ambito.com",
+   "titulo": "El riesgo país dio un giro sobre el cierre y terminó debajo de los 1.000 puntos, pero ADRs perdieron hasta 7,3%",
+   "resumen": "Los títulos públicos en dólares reaccionaron sobre el final de la rueda al anuncio de un programa de financiamiento del BID por u$s6.000 millones para 2027. En Wall Street, las acciones bancarias lideraron las pérdidas, mientras que YPF tre",
+   "link": "https://www.ambito.com/finanzas/los-bonos-dolares-operan-dispares-el-inicio-diciembre-los-globales-caen-07-n6351162"
+  },
+  {
+   "fecha": "2026-12-01T20:24:00.000Z",
+   "categoria": "Argentina",
+   "fuente": "ambito.com",
+   "titulo": "El BCRA arrancó diciembre sin comprar dólares, pero las reservas volvieron a acercarse a los u$s50.000 millones",
+   "resumen": "Las tenencias internacionales de la autoridad monetaria aumentaron u$s1.937 millones en una jornada marcada por la ausencia de intervención oficial y una nueva caída del oro. En paralelo, la demanda de cobertura mantuvo la presión sobre el ",
+   "link": "https://www.ambito.com/finanzas/el-bcra-arranco-diciembre-comprar-dolares-pero-las-reservas-volvieron-acercarse-los-us50000-millones-n6351414"
+  },
+  {
+   "fecha": "2026-12-01T20:17:00.000Z",
+   "categoria": "Argentina",
+   "fuente": "ambito.com",
+   "titulo": "El dólar blue tuvo la mayor baja diaria en más de un año y se alejó de los $1.700",
+   "resumen": "El paralelo retrocedió $30 hasta $1.665 para la venta y corrigió parte de la escalada acumulada durante noviembre. En contraste, el mayorista avanzó hasta un nuevo récord nominal y redujo la brecha entre ambas cotizaciones a alrededor de 3%",
+   "link": "https://www.ambito.com/finanzas/el-dolar-blue-tuvo-la-mayor-baja-diaria-mas-un-ano-y-se-alejo-los-1700-n6351391"
+  },
+  {
+   "fecha": "2026-12-01T19:52:00.000Z",
+   "categoria": "Argentina",
+   "fuente": "ambito.com",
+   "titulo": "El dólar oficial quebró un nuevo récord nominal y alcanzó los $1.640 en el Banco Nación",
+   "resumen": "Los inversores siguen de cerca la evolución de la brecha cambiaria, la demanda de cobertura y las reservas del BCRA. El dólar mayorista viene de acumular una suba de casi 5% mensual.",
+   "link": "https://www.ambito.com/finanzas/el-dolar-comienza-diciembre-presion-cerrar-noviembre-su-maximo-nominal-historico-n6351082"
+  },
+  {
+   "fecha": "2026-11-30T23:22:00.000Z",
+   "categoria": "Argentina",
+   "fuente": "iprofesional.com",
+   "titulo": "Anthropic frenó el entrenamiento de su próximo modelo de IA \"para reforzar la seguridad\"",
+   "resumen": "Una detención inesperada en el avance de modelos generativos reabre debates sobre encriptación y posibles brechas en protección digital avanzada",
+   "link": "https://www.iprofesional.com/tecnologia/470555-anthropic-freno-el-entrenamiento-de-su-proximo-modelo-de-ia-para-reforzar-la-seguridad"
+  },
+  {
+   "fecha": "2026-11-30T22:52:00.000Z",
+   "categoria": "Argentina",
+   "fuente": "iprofesional.com",
+   "titulo": "Nvidia endurece controles para evitar que sus chips lleguen a China, tras el caso Huang",
+   "resumen": "La compañía ajusta su política de exportación tras conocerse desvíos de componentes tecnológicos y mientras las autoridades investigan el caso",
+   "link": "https://www.iprofesional.com/tecnologia/470550-nvidia-endurece-controles-para-evitar-que-sus-chips-lleguen-a-china-tras-el-caso-huang"
+  },
+  {
+   "fecha": "2026-11-30T21:11:00.000Z",
+   "categoria": "Argentina",
+   "fuente": "ambito.com",
+   "titulo": "El BCRA aceleró las compras de dólares, pero cerró noviembre con el segundo peor saldo del año",
+   "resumen": "La autoridad monetaria adquirió u$s517 millones durante el mes, menos de la mitad que en octubre, pese a que las operaciones de las últimas dos jornadas permitieron mejorar el resultado. En paralelo, las reservas sufrieron una fuerte caída ",
+   "link": "https://www.ambito.com/finanzas/el-bcra-acelero-las-compras-dolares-pero-cerro-noviembre-el-segundo-peor-saldo-del-ano-n6350957"
+  },
+  {
+   "fecha": "2026-11-30T21:05:00.000Z",
+   "categoria": "Argentina",
+   "fuente": "iprofesional.com",
+   "titulo": "Te ayuda en todo pero te apaga la mitad de tu cerebro: el lado oscuro de ChatGPT",
+   "resumen": "Un estudio del MIT puso nombre al costo oculto de delegar el pensamiento en la IA. De acuerdo a los resultados, se convierte en asunto de Estado",
+   "link": "https://www.iprofesional.com/tecnologia/470381-te-ayuda-en-todo-pero-te-apaga-la-mitad-de-tu-cerebro-el-lado-oscuro-de-chatgpt"
+  },
+  {
+   "fecha": "2026-11-30T19:08:49.000Z",
+   "categoria": "Argentina",
+   "fuente": "ambito.com",
+   "titulo": "Dólar hoy: a cuánto cerró este lunes 30 de noviembre",
+   "resumen": "Conocé las cotizaciones dólar blue, el oficial, el MEP y el CCL.",
+   "link": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cerro-este-lunes-30-noviembre-n6350904"
+  },
+  {
+   "fecha": "2026-11-30T19:08:42.000Z",
+   "categoria": "Argentina",
+   "fuente": "ambito.com",
+   "titulo": "Dólar blue hoy: a cuánto cerró este lunes 30 de noviembre",
+   "resumen": "Conocé las cotizaciones dólar blue, el oficial, el MEP y el CCL.",
+   "link": "https://www.ambito.com/finanzas/dolar-blue-hoy-cuanto-cerro-este-lunes-30-noviembre-n6350905"
+  }
+ ]
+}
