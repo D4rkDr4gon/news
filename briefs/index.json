@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-07",
+    "title": "Semana del 07/12",
+    "headlines": [
+      "🛡️ CVE-2026-139281: falla de 21 años en el kernel de Linux (IPv6), parches listos",
+      "💼 Campaña de dispositivos falsos en 305 organizaciones con Entra ID: revisá registros",
+      "🤖 OpenAI y Anthropic hallan debilidades en criptografía: migrar a post-cuántica",
+      "🇦🇷 Presupuesto 2027: el Senado lo trata el 17/12 con cambios en universidades",
+      "🏙️ Colectivos y subte +4,2% desde el 1/12; patentes bajan en el Presupuesto 2027"
+    ]
+  },
+  {
     "date": "2026-11-30",
     "title": "Semana del 30/11",
     "headlines": [
